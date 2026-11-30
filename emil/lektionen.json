@@ -2769,6 +2769,324 @@
      "sDe": "Du hast wahrscheinlich recht."
     }
    ]
+  },
+  {
+   "id": "lighthouse-unit-2-s-221",
+   "name": "Lighthouse – Unit 2 – S. 221",
+   "words": [
+    {
+     "id": "lighthouse-unit-2-s-221--confidence",
+     "en": "confidence",
+     "de": "das (Selbst-)Vertrauen, die Zuversicht",
+     "sEn": "You need a lot of confidence to sing in front of the whole school.",
+     "sDe": "Man braucht viel Selbstvertrauen, um vor der ganzen Schule zu singen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--confident",
+     "en": "confident",
+     "de": "selbstbewusst, zuversichtlich",
+     "sEn": "Mia is very confident when she talks to new people.",
+     "sDe": "Mia ist sehr selbstbewusst, wenn sie mit neuen Leuten spricht."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--myself",
+     "en": "myself",
+     "de": "mir, mich (selbst)",
+     "sEn": "I'm trying to teach myself the guitar.",
+     "sDe": "Ich versuche, mir selbst Gitarre beizubringen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--yourself",
+     "en": "yourself",
+     "de": "dir, dich (selbst)",
+     "sEn": "Be careful with that knife or you might cut yourself.",
+     "sDe": "Sei vorsichtig mit dem Messer, sonst schneidest du dich vielleicht."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--himself",
+     "en": "himself",
+     "de": "sich (er)",
+     "sEn": "Tom looked at himself in the mirror.",
+     "sDe": "Tom sah sich im Spiegel an."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--herself",
+     "en": "herself",
+     "de": "sich (sie)",
+     "sEn": "My sister should have more confidence in herself.",
+     "sDe": "Meine Schwester sollte mehr Vertrauen in sich selbst haben."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--itself",
+     "en": "itself",
+     "de": "sich (es)",
+     "sEn": "The cat fell off a tree and hurt itself.",
+     "sDe": "Die Katze fiel von einem Baum und verletzte sich."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--ourselves",
+     "en": "ourselves",
+     "de": "uns (selbst)",
+     "sEn": "Our team is great – we can be proud of ourselves!",
+     "sDe": "Unser Team ist toll – wir können stolz auf uns sein!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--yourselves",
+     "en": "yourselves",
+     "de": "euch (selbst)",
+     "sEn": "You must believe in yourselves, kids!",
+     "sDe": "Ihr müsst an euch glauben, Kinder!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--themselves",
+     "en": "themselves",
+     "de": "sich (sie, Plural)",
+     "sEn": "Small children can't look after themselves.",
+     "sDe": "Kleine Kinder können nicht auf sich selbst aufpassen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--enjoy-yourselves",
+     "en": "Enjoy yourselves!",
+     "de": "Viel Spaß!, Amüsiert euch gut!",
+     "sEn": "Have a great party. Enjoy yourselves!",
+     "sDe": "Habt eine tolle Party. Viel Spaß!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--microphone",
+     "en": "microphone",
+     "de": "das Mikrofon",
+     "sEn": "The singer dropped the microphone on the stage.",
+     "sDe": "Die Sängerin ließ das Mikrofon auf der Bühne fallen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--to-switch-on",
+     "en": "to switch on",
+     "de": "einschalten",
+     "sEn": "Can you switch on the light, please?",
+     "sDe": "Kannst du bitte das Licht einschalten?"
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--to-switch-off",
+     "en": "to switch off",
+     "de": "ausschalten",
+     "sEn": "Please switch off the lights when you leave the house.",
+     "sDe": "Bitte schalte das Licht aus, wenn du das Haus verlässt."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--switch",
+     "en": "switch",
+     "de": "der Schalter",
+     "sEn": "I couldn't find the light switch in the dark.",
+     "sDe": "Ich konnte den Lichtschalter im Dunkeln nicht finden."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--that-s-why",
+     "en": "that's why",
+     "de": "deshalb, darum",
+     "sEn": "Sam was alone. That's why she felt sad.",
+     "sDe": "Sam war allein. Deshalb war sie traurig."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--role-model",
+     "en": "role model",
+     "de": "das Vorbild",
+     "sEn": "My big brother is my role model.",
+     "sDe": "Mein großer Bruder ist mein Vorbild."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--certainly",
+     "en": "certainly",
+     "de": "sicher(lich), gewiss",
+     "sEn": "This is certainly no easy job, but I'll do my best.",
+     "sDe": "Das ist sicher keine leichte Aufgabe, aber ich gebe mein Bestes."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--to-keep-busy",
+     "en": "to keep busy",
+     "de": "sich beschäftigen, auf Trab bleiben",
+     "sEn": "In the holidays I try to keep busy with sport and music.",
+     "sDe": "In den Ferien versuche ich, mich mit Sport und Musik zu beschäftigen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--to-keep",
+     "en": "to keep",
+     "de": "halten, behalten, aufbewahren",
+     "sEn": "Can I keep your pencil until tomorrow?",
+     "sDe": "Kann ich deinen Bleistift bis morgen behalten?",
+     "forms": [
+      "keep",
+      "kept",
+      "kept"
+     ]
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--to-keep-doing",
+     "en": "to keep doing",
+     "de": "etwas immer weiter tun",
+     "sEn": "Keep doing your best, even when it's hard!",
+     "sDe": "Gib immer weiter dein Bestes, auch wenn es schwer ist!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--to-keep-sb-busy",
+     "en": "to keep sb. busy",
+     "de": "jn. beschäftigen, auf Trab halten",
+     "sEn": "Here's a list of activities to keep the children busy.",
+     "sDe": "Hier ist eine Liste mit Aktivitäten, um die Kinder zu beschäftigen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--penalty",
+     "en": "penalty",
+     "de": "der Strafstoß, der Elfmeter",
+     "sEn": "Our goalkeeper saved the penalty in the last minute.",
+     "sDe": "Unser Torwart hielt den Elfmeter in der letzten Minute."
+    },
+    {
+     "id": "lighthouse-unit-2-s-221--to-miss-a-penalty",
+     "en": "to miss a penalty",
+     "de": "einen Elfmeter verschießen",
+     "sEn": "It's terrible to miss a penalty in a final.",
+     "sDe": "Es ist schrecklich, in einem Finale einen Elfmeter zu verschießen."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-unit-2-s-222",
+   "name": "Lighthouse – Unit 2 – S. 222",
+   "words": [
+    {
+     "id": "lighthouse-unit-2-s-222--nasty",
+     "en": "nasty",
+     "de": "gemein, fies, schlimm, scheußlich",
+     "sEn": "It's really nasty to bully other students.",
+     "sDe": "Es ist richtig gemein, andere Schüler zu mobben."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--whenever",
+     "en": "whenever",
+     "de": "wann (auch) immer",
+     "sEn": "You can come and visit us whenever you like.",
+     "sDe": "Du kannst uns besuchen, wann immer du willst."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--wherever",
+     "en": "wherever",
+     "de": "wo (auch) immer, egal wo(hin)",
+     "sEn": "Wherever you go, take care!",
+     "sDe": "Egal wohin du gehst, pass auf dich auf!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--poverty",
+     "en": "poverty",
+     "de": "die Armut",
+     "sEn": "Many children in the world live in poverty.",
+     "sDe": "Viele Kinder auf der Welt leben in Armut."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--poor",
+     "en": "poor",
+     "de": "arm",
+     "sEn": "The family was too poor to buy new clothes.",
+     "sDe": "Die Familie war zu arm, um neue Kleidung zu kaufen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--to-appear",
+     "en": "to appear",
+     "de": "erscheinen, auftauchen, zu sein scheinen",
+     "sEn": "In the story, ghosts only appear at night.",
+     "sDe": "In der Geschichte erscheinen Geister nur nachts."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--to-slouch",
+     "en": "to slouch",
+     "de": "sich lümmeln, krumm sitzen/stehen",
+     "sEn": "Don't slouch on the sofa – sit up straight!",
+     "sDe": "Lümmel dich nicht auf dem Sofa – sitz gerade!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--classmate",
+     "en": "classmate",
+     "de": "der Mitschüler, die Mitschülerin",
+     "sEn": "Leon is my classmate and my best friend.",
+     "sDe": "Leon ist mein Mitschüler und mein bester Freund."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--compliment",
+     "en": "compliment",
+     "de": "das Kompliment",
+     "sEn": "Thanks for the compliment!",
+     "sDe": "Danke für das Kompliment!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--to-pay-a-compliment",
+     "en": "to pay a compliment",
+     "de": "jm. ein Kompliment machen",
+     "sEn": "It's nice to pay a compliment to a friend.",
+     "sDe": "Es ist schön, einem Freund ein Kompliment zu machen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--nervous",
+     "en": "nervous",
+     "de": "nervös, aufgeregt",
+     "sEn": "I'm always nervous before a test.",
+     "sDe": "Vor einem Test bin ich immer nervös."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--conflict",
+     "en": "conflict",
+     "de": "der Konflikt, die Auseinandersetzung, der Streit",
+     "sEn": "The two friends had a conflict about the football match.",
+     "sDe": "Die beiden Freunde hatten einen Streit wegen des Fußballspiels."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--no-way",
+     "en": "No way!",
+     "de": "Auf keinen Fall!",
+     "sEn": "Do you want green hair? – No way!",
+     "sDe": "Willst du grüne Haare? – Auf keinen Fall!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--come-on",
+     "en": "Come on!",
+     "de": "Komm(t) schon!, Na los!",
+     "sEn": "Come on! We're late!",
+     "sDe": "Na los! Wir sind spät dran!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--to-admire",
+     "en": "to admire",
+     "de": "bewundern",
+     "sEn": "We stopped at the lake to admire the view.",
+     "sDe": "Wir hielten am See an, um die Aussicht zu bewundern."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--queue",
+     "en": "queue",
+     "de": "die (Warte-)Schlange",
+     "sEn": "There was a long queue at the cinema.",
+     "sDe": "Am Kino gab es eine lange Schlange."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--to-queue",
+     "en": "to queue",
+     "de": "Schlange stehen, sich anstellen",
+     "sEn": "We had to queue for an hour.",
+     "sDe": "Wir mussten eine Stunde Schlange stehen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--pitch",
+     "en": "pitch",
+     "de": "der Platz (Sport), das Spielfeld",
+     "sEn": "The players ran onto the pitch.",
+     "sDe": "Die Spieler liefen auf das Spielfeld."
+    },
+    {
+     "id": "lighthouse-unit-2-s-222--to-ping",
+     "en": "to ping",
+     "de": "pingen (elektronisch anklopfen)",
+     "sEn": "I heard my phone ping in my bag.",
+     "sDe": "Ich hörte mein Handy in meiner Tasche pingen."
+    }
+   ]
   }
  ]
 }

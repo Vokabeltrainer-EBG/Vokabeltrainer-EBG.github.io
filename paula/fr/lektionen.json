@@ -1,0 +1,602 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "id": "a-toi-unite-1-s-114",
+   "name": "À toi ! – Unité 1 – S. 114",
+   "words": [
+    {
+     "id": "a-toi-unite-1-s-114--tu-t-appelles-comment",
+     "en": "Tu t'appelles comment ?",
+     "de": "Wie heißt du?",
+     "sEn": "Salut ! Tu t'appelles comment ?",
+     "sDe": "Hallo! Wie heißt du?"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--comment",
+     "en": "comment",
+     "de": "wie (Fragewort)",
+     "sEn": "Et toi, tu t'appelles comment ?",
+     "sDe": "Und du, wie heißt du?"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--salut",
+     "en": "Salut !",
+     "de": "Hallo!, Tschüss!",
+     "sEn": "Salut ! Je m'appelle Léa.",
+     "sDe": "Hallo! Ich heiße Léa."
+    },
+    {
+     "id": "a-toi-unite-1-s-114--je-m-appelle",
+     "en": "je m'appelle",
+     "de": "ich heiße",
+     "sEn": "Je m'appelle Paula.",
+     "sDe": "Ich heiße Paula."
+    },
+    {
+     "id": "a-toi-unite-1-s-114--et-toi",
+     "en": "Et toi ?",
+     "de": "Und du?",
+     "sEn": "Je m'appelle Tom. Et toi ?",
+     "sDe": "Ich heiße Tom. Und du?"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--a-plus",
+     "en": "À plus !",
+     "de": "Bis später!",
+     "sEn": "Salut, Léa ! À plus !",
+     "sDe": "Tschüss, Léa! Bis später!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--ca-va",
+     "en": "Ça va ?",
+     "de": "Wie geht's?, Geht's dir gut?",
+     "sEn": "Salut, Tom ! Ça va ?",
+     "sDe": "Hallo, Tom! Wie geht's?"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--ca-va-2",
+     "en": "Ça va.",
+     "de": "Es geht mir gut.",
+     "sEn": "Ça va ? – Oui, ça va.",
+     "sDe": "Wie geht's? – Gut."
+    },
+    {
+     "id": "a-toi-unite-1-s-114--bof",
+     "en": "Bof.",
+     "de": "Na ja., Es geht so.",
+     "sEn": "Ça va ? – Bof.",
+     "sDe": "Wie geht's? – Es geht so."
+    },
+    {
+     "id": "a-toi-unite-1-s-114--super",
+     "en": "super",
+     "de": "super, toll",
+     "sEn": "Paris, c'est super !",
+     "sDe": "Paris ist super!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--ah",
+     "en": "ah",
+     "de": "ach, ach so",
+     "sEn": "Ah, tu t'appelles Léo !",
+     "sDe": "Ach, du heißt Léo!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--ca-sonne",
+     "en": "Ça sonne !",
+     "de": "Es klingelt!",
+     "sEn": "Ça sonne ! À demain !",
+     "sDe": "Es klingelt! Bis morgen!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--a-demain",
+     "en": "À demain !",
+     "de": "Bis morgen!",
+     "sEn": "Salut, Tom ! À demain !",
+     "sDe": "Tschüss, Tom! Bis morgen!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--bonjour",
+     "en": "Bonjour !",
+     "de": "Guten Tag!, Guten Morgen!",
+     "sEn": "Bonjour ! Ça va ?",
+     "sDe": "Guten Tag! Wie geht's?"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--la-classe",
+     "en": "la classe",
+     "de": "die Klasse",
+     "sEn": "Bonjour, la classe !",
+     "sDe": "Guten Morgen, Klasse!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--madame",
+     "en": "Madame",
+     "de": "Frau (Anrede)",
+     "sEn": "Bonjour, Madame !",
+     "sDe": "Guten Tag, Frau …!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--monsieur",
+     "en": "Monsieur",
+     "de": "Herr (Anrede)",
+     "sEn": "Bonjour, Monsieur !",
+     "sDe": "Guten Tag, Herr …!"
+    },
+    {
+     "id": "a-toi-unite-1-s-114--au-revoir",
+     "en": "Au revoir !",
+     "de": "Auf Wiedersehen!",
+     "sEn": "Au revoir ! À demain !",
+     "sDe": "Auf Wiedersehen! Bis morgen!"
+    }
+   ]
+  },
+  {
+   "id": "a-toi-unite-1-s-115",
+   "name": "À toi ! – Unité 1 – S. 115",
+   "words": [
+    {
+     "id": "a-toi-unite-1-s-115--tu-as-quel-age",
+     "en": "Tu as quel âge ?",
+     "de": "Wie alt bist du?",
+     "sEn": "Salut ! Tu as quel âge ?",
+     "sDe": "Hallo! Wie alt bist du?"
+    },
+    {
+     "id": "a-toi-unite-1-s-115--j-ai-douze-ans",
+     "en": "j'ai douze ans",
+     "de": "ich bin zwölf Jahre alt",
+     "sEn": "J'ai douze ans. Et toi ?",
+     "sDe": "Ich bin zwölf. Und du?"
+    },
+    {
+     "id": "a-toi-unite-1-s-115--tu-habites-ou",
+     "en": "Tu habites où ?",
+     "de": "Wo wohnst du?",
+     "sEn": "Et toi, Marine, tu habites où ?",
+     "sDe": "Und du, Marine, wo wohnst du?"
+    },
+    {
+     "id": "a-toi-unite-1-s-115--j-habite",
+     "en": "j'habite",
+     "de": "ich wohne",
+     "sEn": "J'habite à Paris.",
+     "sDe": "Ich wohne in Paris."
+    },
+    {
+     "id": "a-toi-unite-1-s-115--en-france",
+     "en": "en France",
+     "de": "in Frankreich",
+     "sEn": "J'habite en France !",
+     "sDe": "Ich wohne in Frankreich!"
+    },
+    {
+     "id": "a-toi-unite-1-s-115--a-paris",
+     "en": "à Paris",
+     "de": "in Paris",
+     "sEn": "Léa habite à Paris.",
+     "sDe": "Léa wohnt in Paris."
+    },
+    {
+     "id": "a-toi-unite-1-s-115--l-allemagne",
+     "en": "l'Allemagne",
+     "de": "Deutschland",
+     "sEn": "J'habite en Allemagne.",
+     "sDe": "Ich wohne in Deutschland."
+    },
+    {
+     "id": "a-toi-unite-1-s-115--la-france",
+     "en": "la France",
+     "de": "Frankreich",
+     "sEn": "La France, c'est super !",
+     "sDe": "Frankreich ist super!"
+    },
+    {
+     "id": "a-toi-unite-1-s-115--moi-aussi",
+     "en": "moi aussi",
+     "de": "ich auch",
+     "sEn": "J'ai douze ans. – Moi aussi.",
+     "sDe": "Ich bin zwölf. – Ich auch."
+    },
+    {
+     "id": "a-toi-unite-1-s-115--moi",
+     "en": "moi",
+     "de": "ich (betont)",
+     "sEn": "C'est qui ? – C'est moi !",
+     "sDe": "Wer ist das? – Das bin ich!"
+    },
+    {
+     "id": "a-toi-unite-1-s-115--aussi",
+     "en": "aussi",
+     "de": "auch",
+     "sEn": "Elle est aussi de Paris.",
+     "sDe": "Sie ist auch aus Paris."
+    }
+   ]
+  },
+  {
+   "id": "a-toi-unite-1-zahlen-0-20-s-115",
+   "name": "À toi ! – Unité 1 – Zahlen 0–20 (S. 115)",
+   "words": [
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--zero",
+     "en": "zéro",
+     "de": "null",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--un",
+     "en": "un",
+     "de": "eins",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--deux",
+     "en": "deux",
+     "de": "zwei",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--trois",
+     "en": "trois",
+     "de": "drei",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--quatre",
+     "en": "quatre",
+     "de": "vier",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--cinq",
+     "en": "cinq",
+     "de": "fünf",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--six",
+     "en": "six",
+     "de": "sechs",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--sept",
+     "en": "sept",
+     "de": "sieben",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--huit",
+     "en": "huit",
+     "de": "acht",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--neuf",
+     "en": "neuf",
+     "de": "neun",
+     "sEn": "",
+     "sDe": ""
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--dix",
+     "en": "dix",
+     "de": "zehn",
+     "sEn": "J'ai dix ans.",
+     "sDe": "Ich bin zehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--onze",
+     "en": "onze",
+     "de": "elf",
+     "sEn": "J'ai onze ans.",
+     "sDe": "Ich bin elf Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--douze",
+     "en": "douze",
+     "de": "zwölf",
+     "sEn": "J'ai douze ans.",
+     "sDe": "Ich bin zwölf Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--treize",
+     "en": "treize",
+     "de": "dreizehn",
+     "sEn": "J'ai treize ans.",
+     "sDe": "Ich bin dreizehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--quatorze",
+     "en": "quatorze",
+     "de": "vierzehn",
+     "sEn": "J'ai quatorze ans.",
+     "sDe": "Ich bin vierzehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--quinze",
+     "en": "quinze",
+     "de": "fünfzehn",
+     "sEn": "J'ai quinze ans.",
+     "sDe": "Ich bin fünfzehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--seize",
+     "en": "seize",
+     "de": "sechzehn",
+     "sEn": "J'ai seize ans.",
+     "sDe": "Ich bin sechzehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--dix-sept",
+     "en": "dix-sept",
+     "de": "siebzehn",
+     "sEn": "J'ai dix-sept ans.",
+     "sDe": "Ich bin siebzehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--dix-huit",
+     "en": "dix-huit",
+     "de": "achtzehn",
+     "sEn": "J'ai dix-huit ans.",
+     "sDe": "Ich bin achtzehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--dix-neuf",
+     "en": "dix-neuf",
+     "de": "neunzehn",
+     "sEn": "J'ai dix-neuf ans.",
+     "sDe": "Ich bin neunzehn Jahre alt."
+    },
+    {
+     "id": "a-toi-unite-1-zahlen-0-20-s-115--vingt",
+     "en": "vingt",
+     "de": "zwanzig",
+     "sEn": "J'ai vingt ans.",
+     "sDe": "Ich bin zwanzig Jahre alt."
+    }
+   ]
+  },
+  {
+   "id": "a-toi-unite-1-s-116",
+   "name": "À toi ! – Unité 1 – S. 116",
+   "words": [
+    {
+     "id": "a-toi-unite-1-s-116--tu-es-en-cinquieme",
+     "en": "Tu es en cinquième ?",
+     "de": "Bist du in der 7. Klasse?",
+     "sEn": "Tu es en cinquième ? – Oui.",
+     "sDe": "Bist du in der 7. Klasse? – Ja."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--la-cinquieme",
+     "en": "la cinquième",
+     "de": "die siebte Klasse",
+     "sEn": "Mon frère est en cinquième.",
+     "sDe": "Mein Bruder ist in der 7. Klasse."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--la-sixieme",
+     "en": "la sixième",
+     "de": "die sechste Klasse",
+     "sEn": "Je suis en sixième.",
+     "sDe": "Ich bin in der 6. Klasse."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--oui",
+     "en": "oui",
+     "de": "ja",
+     "sEn": "Tu es en sixième ? – Oui.",
+     "sDe": "Bist du in der 6. Klasse? – Ja."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--non",
+     "en": "non",
+     "de": "nein",
+     "sEn": "Tu habites à Paris ? – Non.",
+     "sDe": "Wohnst du in Paris? – Nein."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--d-accord",
+     "en": "d'accord",
+     "de": "okay, einverstanden",
+     "sEn": "À demain ? – D'accord !",
+     "sDe": "Bis morgen? – Okay!"
+    },
+    {
+     "id": "a-toi-unite-1-s-116--tu-parles-quelles-langues",
+     "en": "Tu parles quelles langues ?",
+     "de": "Welche Sprachen sprichst du?",
+     "sEn": "Salut ! Tu parles quelles langues ?",
+     "sDe": "Hallo! Welche Sprachen sprichst du?"
+    },
+    {
+     "id": "a-toi-unite-1-s-116--je-parle",
+     "en": "je parle",
+     "de": "ich spreche",
+     "sEn": "Je parle allemand et anglais.",
+     "sDe": "Ich spreche Deutsch und Englisch."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--un-peu",
+     "en": "un peu",
+     "de": "ein bisschen",
+     "sEn": "Je parle un peu français.",
+     "sDe": "Ich spreche ein bisschen Französisch."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--le-francais",
+     "en": "le français",
+     "de": "Französisch (die französische Sprache)",
+     "sEn": "Tu parles français ?",
+     "sDe": "Sprichst du Französisch?"
+    },
+    {
+     "id": "a-toi-unite-1-s-116--l-anglais",
+     "en": "l'anglais",
+     "de": "Englisch (die englische Sprache)",
+     "sEn": "Je parle anglais.",
+     "sDe": "Ich spreche Englisch."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--l-arabe",
+     "en": "l'arabe",
+     "de": "Arabisch (die arabische Sprache)",
+     "sEn": "Je parle un peu arabe.",
+     "sDe": "Ich spreche ein bisschen Arabisch."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--l-allemand",
+     "en": "l'allemand",
+     "de": "Deutsch (die deutsche Sprache)",
+     "sEn": "J'habite en Allemagne et je parle allemand.",
+     "sDe": "Ich wohne in Deutschland und spreche Deutsch."
+    },
+    {
+     "id": "a-toi-unite-1-s-116--l-espagnol",
+     "en": "l'espagnol",
+     "de": "Spanisch (die spanische Sprache)",
+     "sEn": "Tu parles espagnol ?",
+     "sDe": "Sprichst du Spanisch?"
+    },
+    {
+     "id": "a-toi-unite-1-s-116--la-langue",
+     "en": "la langue",
+     "de": "die Sprache",
+     "sEn": "Le français, c'est une langue super !",
+     "sDe": "Französisch ist eine super Sprache!"
+    },
+    {
+     "id": "a-toi-unite-1-s-116--c-est-super",
+     "en": "C'est super !",
+     "de": "Das ist super!",
+     "sEn": "Tu parles arabe ? C'est super !",
+     "sDe": "Du sprichst Arabisch? Das ist super!"
+    }
+   ]
+  },
+  {
+   "id": "a-toi-unite-1-s-117",
+   "name": "À toi ! – Unité 1 – S. 117",
+   "words": [
+    {
+     "id": "a-toi-unite-1-s-117--j-aime",
+     "en": "j'aime",
+     "de": "ich mag",
+     "sEn": "J'aime le chocolat.",
+     "sDe": "Ich mag Schokolade."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--je-n-aime-pas",
+     "en": "je n'aime pas",
+     "de": "ich mag … nicht",
+     "sEn": "Je n'aime pas la salade.",
+     "sDe": "Ich mag keinen Salat."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--mais",
+     "en": "mais",
+     "de": "aber",
+     "sEn": "Mais moi, j'aime les chats.",
+     "sDe": "Aber ich mag Katzen."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--les-jeux-video",
+     "en": "les jeux vidéo",
+     "de": "die Videospiele",
+     "sEn": "J'aime les jeux vidéo.",
+     "sDe": "Ich mag Videospiele."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--le-sport",
+     "en": "le sport",
+     "de": "der Sport",
+     "sEn": "J'aime le sport et la musique.",
+     "sDe": "Ich mag Sport und Musik."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--la-musique",
+     "en": "la musique",
+     "de": "die Musik",
+     "sEn": "Tu aimes la musique ?",
+     "sDe": "Magst du Musik?"
+    },
+    {
+     "id": "a-toi-unite-1-s-117--le-chocolat",
+     "en": "le chocolat",
+     "de": "die Schokolade",
+     "sEn": "Le chocolat, c'est super !",
+     "sDe": "Schokolade ist super!"
+    },
+    {
+     "id": "a-toi-unite-1-s-117--la-pizza",
+     "en": "la pizza",
+     "de": "die Pizza",
+     "sEn": "J'aime la pizza.",
+     "sDe": "Ich mag Pizza."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--la-salade",
+     "en": "la salade",
+     "de": "der Salat",
+     "sEn": "Tu aimes la salade ?",
+     "sDe": "Magst du Salat?"
+    },
+    {
+     "id": "a-toi-unite-1-s-117--le-rouge",
+     "en": "le rouge",
+     "de": "Rot, die rote Farbe",
+     "sEn": "J'aime le rouge.",
+     "sDe": "Ich mag Rot."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--le-bleu",
+     "en": "le bleu",
+     "de": "Blau, die blaue Farbe",
+     "sEn": "Tu aimes le bleu ?",
+     "sDe": "Magst du Blau?"
+    },
+    {
+     "id": "a-toi-unite-1-s-117--le-noir",
+     "en": "le noir",
+     "de": "Schwarz, die schwarze Farbe",
+     "sEn": "Je n'aime pas le noir.",
+     "sDe": "Ich mag kein Schwarz."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--les-chats",
+     "en": "les chats",
+     "de": "die Katzen",
+     "sEn": "J'aime les chats, mais pas les rats.",
+     "sDe": "Ich mag Katzen, aber keine Ratten."
+    },
+    {
+     "id": "a-toi-unite-1-s-117--les-chiens",
+     "en": "les chiens",
+     "de": "die Hunde",
+     "sEn": "Tu aimes les chiens ?",
+     "sDe": "Magst du Hunde?"
+    },
+    {
+     "id": "a-toi-unite-1-s-117--les-rats",
+     "en": "les rats",
+     "de": "die Ratten",
+     "sEn": "Je n'aime pas les rats !",
+     "sDe": "Ich mag keine Ratten!"
+    }
+   ]
+  }
+ ]
+}

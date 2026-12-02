@@ -95,3 +95,116 @@ even if ; selbst wenn ; I'll go out, even if it rains. ; Ich gehe raus, selbst w
 not even ; nicht einmal ; She did not even say hello. ; Sie hat nicht einmal Hallo gesagt.
 boyfriend ; der (feste) Freund ; Her boyfriend lives in the next village. ; Ihr Freund wohnt im nächsten Dorf.
 street musician ; der Straßenmusiker, die Straßenmusikerin ; A street musician played the guitar outside the station. ; Ein Straßenmusiker spielte vor dem Bahnhof Gitarre.
+
+# Lektion: Lighthouse 1 – S. 219
+mistake ; der Fehler ; I made a mistake in my test. ; Ich habe im Test einen Fehler gemacht.
+by mistake ; aus Versehen ; Sorry, I took your pen by mistake. ; Entschuldigung, ich habe aus Versehen deinen Stift genommen.
+to cut out ; ausschneiden, weglassen ; Cut out the pictures and put them in your book. ; Schneide die Bilder aus und klebe sie in dein Heft. ; cut - cut - cut
+hero ; der Held, die Heldin (Plural: heroes) ; She always helps others. She's a hero! ; Sie hilft immer anderen. Sie ist eine Heldin!
+head student ; der Schulsprecher, die Schulsprecherin ; Ann wants to be head student this year. ; Ann will dieses Jahr Schulsprecherin werden.
+hair ; das Haar, die Haare ; Your hair is very long. ; Deine Haare sind sehr lang.
+braces ; die Zahnspange ; A lot of kids in my class wear braces. ; Viele Kinder in meiner Klasse tragen eine Zahnspange.
+glasses ; die Brille ; I need my glasses. Where are they? ; Ich brauche meine Brille. Wo ist sie?
+curly ; lockig ; My cousin has red curly hair. ; Mein Cousin hat rote lockige Haare.
+curl ; die Locke ; This curl is always in my face. ; Diese Locke hängt mir immer ins Gesicht.
+straight ; gerade, (Haare) glatt ; My best friend has long straight hair. ; Meine beste Freundin hat lange glatte Haare.
+blond ; blond ; The twins both have blond hair. ; Die Zwillinge haben beide blonde Haare.
+
+# Lektion: Lighthouse 1 – S. 220
+hard-working ; fleißig ; Tom is very hard-working. He always does his homework. ; Tom ist sehr fleißig. Er macht immer seine Hausaufgaben.
+confident ; selbstsicher, zuversichtlich ; You're a great person. Why aren't you more confident? ; Du bist ein toller Mensch. Warum bist du nicht selbstsicherer?
+to make sb. do sth. ; jn. dazu bringen, etwas zu tun ; Music always makes me feel good. ; Musik sorgt immer dafür, dass ich mich gut fühle.
+to laugh ; lachen ; It's fun to laugh with friends. ; Es macht Spaß, mit Freunden zu lachen.
+to laugh at ; lachen über, jn. auslachen ; It's not fair to laugh at him. ; Es ist nicht fair, ihn auszulachen.
+strong ; stark ; My dad is very strong. ; Mein Vater ist sehr stark.
+tall ; groß (Person), hoch (Gebäude) ; My brother is very tall. ; Mein Bruder ist sehr groß.
+short ; klein (Person) ; My grandma is short, but very fast. ; Meine Oma ist klein, aber sehr schnell.
+reliable ; verlässlich, zuverlässig ; My best friend is very reliable. She's always there for me. ; Meine beste Freundin ist sehr zuverlässig. Sie ist immer für mich da.
+patient ; geduldig ; Be patient – the bus is coming soon. ; Sei geduldig – der Bus kommt gleich.
+impatient ; ungeduldig ; Don't be so impatient! ; Sei nicht so ungeduldig!
+shy ; scheu, schüchtern ; My little brother is very shy. ; Mein kleiner Bruder ist sehr schüchtern.
+personality ; die Persönlichkeit, der Charakter ; Ann has the perfect personality to be head student. ; Ann hat den perfekten Charakter für eine Schulsprecherin.
+yourself ; du/dir/dich (selbst) ; Write a short text about yourself. ; Schreib einen kurzen Text über dich.
+no one / nobody ; niemand ; Nobody is at home. The house is very quiet. ; Niemand ist zu Hause. Das Haus ist sehr still.
+no one else ; niemand anders, niemand sonst ; No one else wanted to go to the beach, so we stayed at home. ; Niemand sonst wollte an den Strand, also sind wir zu Hause geblieben.
+everybody else ; alle anderen ; Why can't I have a pet? Everybody else has a pet. ; Warum darf ich kein Haustier haben? Alle anderen haben eins.
+somebody else ; jemand anders ; I'm so tired. Somebody else must make dinner today. ; Ich bin so müde. Jemand anders muss heute das Abendessen machen.
+anything else ; sonst (noch) etwas ; Thank you. I don't need anything else. ; Danke. Ich brauche sonst nichts.
+what else ; was (sonst) noch ; What else do you want to know? ; Was willst du noch wissen?
+to think of ; an jn./etwas denken, sich etwas ausdenken ; I often think of my grandma. ; Ich denke oft an meine Oma.
+right ; rechts, nach rechts, richtig ; Turn right at the school. ; Bieg an der Schule rechts ab.
+left ; links, nach links ; Turn left at the church. ; Bieg an der Kirche links ab.
+on the left ; links, auf der linken Seite ; The school is on the left. ; Die Schule ist auf der linken Seite.
+on the right ; rechts, auf der rechten Seite ; The park is on the right. ; Der Park ist auf der rechten Seite.
+
+# Lektion: Lighthouse 1 – S. 221
+moon ; der Mond ; Look, the moon is over the sea! ; Schau, der Mond steht über dem Meer!
+to save ; retten, sparen, sichern (Daten) ; There's a cat in the water! Can we save it? ; Da ist eine Katze im Wasser! Können wir sie retten?
+life ; das Leben (Plural: lives) ; Life on a farm is great. ; Das Leben auf einem Bauernhof ist toll.
+underwater ; unter Wasser, Unterwasser- ; We took photos with an underwater camera. ; Wir haben mit einer Unterwasserkamera Fotos gemacht.
+to hurt ; verletzen, wehtun ; Did you hurt your hand? ; Hast du dir die Hand verletzt? ; hurt - hurt - hurt
+to leave ; lassen, verlassen, zurücklassen ; Don't leave your bag on the bus. ; Lass deine Tasche nicht im Bus liegen. ; leave - left - left
+to leave sb. alone ; jn. allein lassen, jn. in Ruhe lassen ; Just go away and leave me alone! ; Geh einfach weg und lass mich in Ruhe!
+to marry ; heiraten ; Jack wants to marry Alex. ; Jack will Alex heiraten.
+to get married ; heiraten ; They want to get married in May. ; Sie wollen im Mai heiraten.
+to grow up ; aufwachsen, erwachsen werden ; Children grow up so fast! ; Kinder werden so schnell groß! ; grow up - grew up - grown up
+to grow ; wachsen ; Plants need water to grow. ; Pflanzen brauchen Wasser, um zu wachsen. ; grow - grew - grown
+who ; wer, wen, wem ; Who did you meet in town? ; Wen hast du in der Stadt getroffen?
+to finish ; enden, beenden, zu Ende machen ; We finish school at five past three. ; Wir haben um fünf nach drei Schulschluss.
+
+# Lektion: Lighthouse 1 – S. 222
+off ; weg von, hinunter von ; Get off the table, cat! ; Runter vom Tisch, Katze!
+to come off ; abgehen, sich lösen ; Be careful, the wheel can come off! ; Vorsicht, das Rad kann abgehen! ; come off - came off - come off
+to fall off ; herunterfallen ; Be careful, don't fall off the wall! ; Pass auf, fall nicht von der Mauer! ; fall off - fell off - fallen off
+to get off ; absteigen, aussteigen ; Be careful when you get off the bus. ; Sei vorsichtig, wenn du aus dem Bus aussteigst. ; get off - got off - got off
+activist ; der Aktivist, die Aktivistin ; Greta is a famous climate activist. ; Greta ist eine berühmte Klimaaktivistin.
+artist ; der Künstler, die Künstlerin ; My aunt is an artist. She paints pictures. ; Meine Tante ist Künstlerin. Sie malt Bilder.
+opposite ; das Gegenteil, gegensätzlich ; The opposite of 'shy' is 'confident'. ; Das Gegenteil von „schüchtern“ ist „selbstsicher“.
+lazy ; faul ; My brother is lazy – he often sleeps late. ; Mein Bruder ist faul – er schläft oft lange.
+to spend ; Zeit verbringen (mit), Geld ausgeben (für) ; I spend a lot of time with my friends. ; Ich verbringe viel Zeit mit meinen Freunden. ; spend - spent - spent
+positive ; positiv ; Try to stay positive! ; Versuch, positiv zu bleiben!
+negative ; negativ ; Don't be so negative! ; Sei nicht so negativ!
+to take notes ; (sich) Notizen machen ; Please take notes while you listen. ; Mach dir bitte Notizen, während du zuhörst.
+I was born ; ich wurde geboren, ich bin geboren ; I was born in 2014. ; Ich bin 2014 geboren.
+When were you born? ; Wann bist du geboren? ; When were you born? – In 2013. ; Wann bist du geboren? – 2013.
+earth ; die Erde ; There is a lot of water on earth. ; Auf der Erde gibt es viel Wasser.
+to become ; werden ; My cousin wants to become a singer. ; Meine Cousine will Sängerin werden. ; become - became - become
+power ; die Kraft, die Macht, die Energie, der Strom ; Do we have the power to change things? ; Haben wir die Macht, Dinge zu ändern?
+superpower ; die Superkraft ; My superpower is reading very fast. ; Meine Superkraft ist sehr schnelles Lesen.
+
+# Lektion: Lighthouse 1 – S. 223
+planet ; der Planet ; Earth is our planet. ; Die Erde ist unser Planet.
+far ; weit (entfernt) ; Peru is very far away. ; Peru ist sehr weit weg.
+near ; nah ; My school is near my house. ; Meine Schule ist nah an meinem Haus.
+any ; (irgend)welche, jede(r/s) beliebige ; Do you have any pets? ; Hast du (irgendwelche) Haustiere?
+metal ; das Metall, aus Metall ; This box is made of metal. ; Diese Kiste ist aus Metall.
+body ; der Körper ; Sport is good for your body. ; Sport ist gut für deinen Körper.
+boot ; der Stiefel ; I can't find my other boot. ; Ich finde meinen anderen Stiefel nicht.
+walking boots ; die Wanderstiefel ; We need walking boots for the mountains. ; Für die Berge brauchen wir Wanderstiefel.
+helmet ; der Helm ; Always wear a helmet on your bike. ; Trag auf dem Fahrrad immer einen Helm.
+dare ; die Mutprobe ; He jumped into the cold lake for a dare. ; Er sprang als Mutprobe in den kalten See.
+face ; das Gesicht ; Wash your face, please. ; Wasch dir bitte das Gesicht.
+leg ; das Bein ; I hurt my leg at football. ; Ich habe mir beim Fußball das Bein verletzt.
+nose ; die Nase ; The clown has a red nose. ; Der Clown hat eine rote Nase.
+to know sb. by ; jn./etwas erkennen an ; I always know my dog by his bark. ; Ich erkenne meinen Hund immer an seinem Bellen.
+trousers ; die Hose ; Your trousers are cool! ; Deine Hose ist cool!
+dolphin ; der Delfin ; We saw a dolphin in the sea. ; Wir haben einen Delfin im Meer gesehen.
+chemical ; die Chemikalie, chemisch ; Be careful when you work with this chemical. ; Sei vorsichtig, wenn du mit dieser Chemikalie arbeitest.
+land ; das Land (Grund und Boden) ; The farmer has a lot of land. ; Der Bauer hat viel Land.
+normal ; normal ; It was a normal day at school. ; Es war ein normaler Schultag.
+
+# Lektion: Lighthouse 1 – S. 224
+ear ; das Ohr ; Our dog has one black ear. ; Unser Hund hat ein schwarzes Ohr.
+swimsuit ; der Badeanzug ; Don't forget your swimsuit! ; Vergiss deinen Badeanzug nicht!
+to climb ; klettern (auf) ; Let's climb that tree! ; Lass uns auf den Baum klettern!
+climber ; der Kletterer, die Kletterin ; She's a very good climber. ; Sie ist eine sehr gute Kletterin.
+to kill ; töten ; Plastic in the sea can kill animals. ; Plastik im Meer kann Tiere töten.
+to fight ; kämpfen (für), bekämpfen ; Activists fight for our planet. ; Aktivisten kämpfen für unseren Planeten. ; fight - fought - fought
+fight ; der Kampf ; There was a fight in the schoolyard. ; Auf dem Schulhof gab es eine Schlägerei.
+dress ; das Kleid ; She has a nice red dress. ; Sie hat ein schönes rotes Kleid.
+accident ; der Unfall, der Zufall ; Finn had an accident. He was hurt. ; Finn hatte einen Unfall. Er war verletzt.
+by accident ; zufällig, versehentlich ; I met her by accident at the station. ; Ich habe sie zufällig am Bahnhof getroffen.
+ambulance ; der Krankenwagen ; The ambulance came very fast. ; Der Krankenwagen kam sehr schnell.
+to fall ; fallen, hinfallen ; I don't want to fall into the water! ; Ich will nicht ins Wasser fallen! ; fall - fell - fallen
+to jump ; springen ; Can you jump into the lake from here? ; Kannst du von hier in den See springen?
+side ; die Seite (z. B. Straßenseite) ; How can I get to the other side of the river? ; Wie komme ich auf die andere Seite des Flusses?

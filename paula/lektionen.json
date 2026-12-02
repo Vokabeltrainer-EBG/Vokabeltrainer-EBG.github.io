@@ -2057,6 +2057,809 @@
      "sDe": "Ein Straßenmusiker spielte vor dem Bahnhof Gitarre."
     }
    ]
+  },
+  {
+   "id": "lighthouse-1-s-219",
+   "name": "Lighthouse 1 – S. 219",
+   "words": [
+    {
+     "id": "lighthouse-1-s-219--mistake",
+     "en": "mistake",
+     "de": "der Fehler",
+     "sEn": "I made a mistake in my test.",
+     "sDe": "Ich habe im Test einen Fehler gemacht."
+    },
+    {
+     "id": "lighthouse-1-s-219--by-mistake",
+     "en": "by mistake",
+     "de": "aus Versehen",
+     "sEn": "Sorry, I took your pen by mistake.",
+     "sDe": "Entschuldigung, ich habe aus Versehen deinen Stift genommen."
+    },
+    {
+     "id": "lighthouse-1-s-219--to-cut-out",
+     "en": "to cut out",
+     "de": "ausschneiden, weglassen",
+     "sEn": "Cut out the pictures and put them in your book.",
+     "sDe": "Schneide die Bilder aus und klebe sie in dein Heft.",
+     "forms": [
+      "cut",
+      "cut",
+      "cut"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-219--hero",
+     "en": "hero",
+     "de": "der Held, die Heldin (Plural: heroes)",
+     "sEn": "She always helps others. She's a hero!",
+     "sDe": "Sie hilft immer anderen. Sie ist eine Heldin!"
+    },
+    {
+     "id": "lighthouse-1-s-219--head-student",
+     "en": "head student",
+     "de": "der Schulsprecher, die Schulsprecherin",
+     "sEn": "Ann wants to be head student this year.",
+     "sDe": "Ann will dieses Jahr Schulsprecherin werden."
+    },
+    {
+     "id": "lighthouse-1-s-219--hair",
+     "en": "hair",
+     "de": "das Haar, die Haare",
+     "sEn": "Your hair is very long.",
+     "sDe": "Deine Haare sind sehr lang."
+    },
+    {
+     "id": "lighthouse-1-s-219--braces",
+     "en": "braces",
+     "de": "die Zahnspange",
+     "sEn": "A lot of kids in my class wear braces.",
+     "sDe": "Viele Kinder in meiner Klasse tragen eine Zahnspange."
+    },
+    {
+     "id": "lighthouse-1-s-219--glasses",
+     "en": "glasses",
+     "de": "die Brille",
+     "sEn": "I need my glasses. Where are they?",
+     "sDe": "Ich brauche meine Brille. Wo ist sie?"
+    },
+    {
+     "id": "lighthouse-1-s-219--curly",
+     "en": "curly",
+     "de": "lockig",
+     "sEn": "My cousin has red curly hair.",
+     "sDe": "Mein Cousin hat rote lockige Haare."
+    },
+    {
+     "id": "lighthouse-1-s-219--curl",
+     "en": "curl",
+     "de": "die Locke",
+     "sEn": "This curl is always in my face.",
+     "sDe": "Diese Locke hängt mir immer ins Gesicht."
+    },
+    {
+     "id": "lighthouse-1-s-219--straight",
+     "en": "straight",
+     "de": "gerade, (Haare) glatt",
+     "sEn": "My best friend has long straight hair.",
+     "sDe": "Meine beste Freundin hat lange glatte Haare."
+    },
+    {
+     "id": "lighthouse-1-s-219--blond",
+     "en": "blond",
+     "de": "blond",
+     "sEn": "The twins both have blond hair.",
+     "sDe": "Die Zwillinge haben beide blonde Haare."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-1-s-220",
+   "name": "Lighthouse 1 – S. 220",
+   "words": [
+    {
+     "id": "lighthouse-1-s-220--hard-working",
+     "en": "hard-working",
+     "de": "fleißig",
+     "sEn": "Tom is very hard-working. He always does his homework.",
+     "sDe": "Tom ist sehr fleißig. Er macht immer seine Hausaufgaben."
+    },
+    {
+     "id": "lighthouse-1-s-220--confident",
+     "en": "confident",
+     "de": "selbstsicher, zuversichtlich",
+     "sEn": "You're a great person. Why aren't you more confident?",
+     "sDe": "Du bist ein toller Mensch. Warum bist du nicht selbstsicherer?"
+    },
+    {
+     "id": "lighthouse-1-s-220--to-make-sb-do-sth",
+     "en": "to make sb. do sth.",
+     "de": "jn. dazu bringen, etwas zu tun",
+     "sEn": "Music always makes me feel good.",
+     "sDe": "Musik sorgt immer dafür, dass ich mich gut fühle."
+    },
+    {
+     "id": "lighthouse-1-s-220--to-laugh",
+     "en": "to laugh",
+     "de": "lachen",
+     "sEn": "It's fun to laugh with friends.",
+     "sDe": "Es macht Spaß, mit Freunden zu lachen."
+    },
+    {
+     "id": "lighthouse-1-s-220--to-laugh-at",
+     "en": "to laugh at",
+     "de": "lachen über, jn. auslachen",
+     "sEn": "It's not fair to laugh at him.",
+     "sDe": "Es ist nicht fair, ihn auszulachen."
+    },
+    {
+     "id": "lighthouse-1-s-220--strong",
+     "en": "strong",
+     "de": "stark",
+     "sEn": "My dad is very strong.",
+     "sDe": "Mein Vater ist sehr stark."
+    },
+    {
+     "id": "lighthouse-1-s-220--tall",
+     "en": "tall",
+     "de": "groß (Person), hoch (Gebäude)",
+     "sEn": "My brother is very tall.",
+     "sDe": "Mein Bruder ist sehr groß."
+    },
+    {
+     "id": "lighthouse-1-s-220--short",
+     "en": "short",
+     "de": "klein (Person)",
+     "sEn": "My grandma is short, but very fast.",
+     "sDe": "Meine Oma ist klein, aber sehr schnell."
+    },
+    {
+     "id": "lighthouse-1-s-220--reliable",
+     "en": "reliable",
+     "de": "verlässlich, zuverlässig",
+     "sEn": "My best friend is very reliable. She's always there for me.",
+     "sDe": "Meine beste Freundin ist sehr zuverlässig. Sie ist immer für mich da."
+    },
+    {
+     "id": "lighthouse-1-s-220--patient",
+     "en": "patient",
+     "de": "geduldig",
+     "sEn": "Be patient – the bus is coming soon.",
+     "sDe": "Sei geduldig – der Bus kommt gleich."
+    },
+    {
+     "id": "lighthouse-1-s-220--impatient",
+     "en": "impatient",
+     "de": "ungeduldig",
+     "sEn": "Don't be so impatient!",
+     "sDe": "Sei nicht so ungeduldig!"
+    },
+    {
+     "id": "lighthouse-1-s-220--shy",
+     "en": "shy",
+     "de": "scheu, schüchtern",
+     "sEn": "My little brother is very shy.",
+     "sDe": "Mein kleiner Bruder ist sehr schüchtern."
+    },
+    {
+     "id": "lighthouse-1-s-220--personality",
+     "en": "personality",
+     "de": "die Persönlichkeit, der Charakter",
+     "sEn": "Ann has the perfect personality to be head student.",
+     "sDe": "Ann hat den perfekten Charakter für eine Schulsprecherin."
+    },
+    {
+     "id": "lighthouse-1-s-220--yourself",
+     "en": "yourself",
+     "de": "du/dir/dich (selbst)",
+     "sEn": "Write a short text about yourself.",
+     "sDe": "Schreib einen kurzen Text über dich."
+    },
+    {
+     "id": "lighthouse-1-s-220--no-one",
+     "en": "no one / nobody",
+     "de": "niemand",
+     "sEn": "Nobody is at home. The house is very quiet.",
+     "sDe": "Niemand ist zu Hause. Das Haus ist sehr still."
+    },
+    {
+     "id": "lighthouse-1-s-220--no-one-else",
+     "en": "no one else",
+     "de": "niemand anders, niemand sonst",
+     "sEn": "No one else wanted to go to the beach, so we stayed at home.",
+     "sDe": "Niemand sonst wollte an den Strand, also sind wir zu Hause geblieben."
+    },
+    {
+     "id": "lighthouse-1-s-220--everybody-else",
+     "en": "everybody else",
+     "de": "alle anderen",
+     "sEn": "Why can't I have a pet? Everybody else has a pet.",
+     "sDe": "Warum darf ich kein Haustier haben? Alle anderen haben eins."
+    },
+    {
+     "id": "lighthouse-1-s-220--somebody-else",
+     "en": "somebody else",
+     "de": "jemand anders",
+     "sEn": "I'm so tired. Somebody else must make dinner today.",
+     "sDe": "Ich bin so müde. Jemand anders muss heute das Abendessen machen."
+    },
+    {
+     "id": "lighthouse-1-s-220--anything-else",
+     "en": "anything else",
+     "de": "sonst (noch) etwas",
+     "sEn": "Thank you. I don't need anything else.",
+     "sDe": "Danke. Ich brauche sonst nichts."
+    },
+    {
+     "id": "lighthouse-1-s-220--what-else",
+     "en": "what else",
+     "de": "was (sonst) noch",
+     "sEn": "What else do you want to know?",
+     "sDe": "Was willst du noch wissen?"
+    },
+    {
+     "id": "lighthouse-1-s-220--to-think-of",
+     "en": "to think of",
+     "de": "an jn./etwas denken, sich etwas ausdenken",
+     "sEn": "I often think of my grandma.",
+     "sDe": "Ich denke oft an meine Oma."
+    },
+    {
+     "id": "lighthouse-1-s-220--right",
+     "en": "right",
+     "de": "rechts, nach rechts, richtig",
+     "sEn": "Turn right at the school.",
+     "sDe": "Bieg an der Schule rechts ab."
+    },
+    {
+     "id": "lighthouse-1-s-220--left",
+     "en": "left",
+     "de": "links, nach links",
+     "sEn": "Turn left at the church.",
+     "sDe": "Bieg an der Kirche links ab."
+    },
+    {
+     "id": "lighthouse-1-s-220--on-the-left",
+     "en": "on the left",
+     "de": "links, auf der linken Seite",
+     "sEn": "The school is on the left.",
+     "sDe": "Die Schule ist auf der linken Seite."
+    },
+    {
+     "id": "lighthouse-1-s-220--on-the-right",
+     "en": "on the right",
+     "de": "rechts, auf der rechten Seite",
+     "sEn": "The park is on the right.",
+     "sDe": "Der Park ist auf der rechten Seite."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-1-s-221",
+   "name": "Lighthouse 1 – S. 221",
+   "words": [
+    {
+     "id": "lighthouse-1-s-221--moon",
+     "en": "moon",
+     "de": "der Mond",
+     "sEn": "Look, the moon is over the sea!",
+     "sDe": "Schau, der Mond steht über dem Meer!"
+    },
+    {
+     "id": "lighthouse-1-s-221--to-save",
+     "en": "to save",
+     "de": "retten, sparen, sichern (Daten)",
+     "sEn": "There's a cat in the water! Can we save it?",
+     "sDe": "Da ist eine Katze im Wasser! Können wir sie retten?"
+    },
+    {
+     "id": "lighthouse-1-s-221--life",
+     "en": "life",
+     "de": "das Leben (Plural: lives)",
+     "sEn": "Life on a farm is great.",
+     "sDe": "Das Leben auf einem Bauernhof ist toll."
+    },
+    {
+     "id": "lighthouse-1-s-221--underwater",
+     "en": "underwater",
+     "de": "unter Wasser, Unterwasser-",
+     "sEn": "We took photos with an underwater camera.",
+     "sDe": "Wir haben mit einer Unterwasserkamera Fotos gemacht."
+    },
+    {
+     "id": "lighthouse-1-s-221--to-hurt",
+     "en": "to hurt",
+     "de": "verletzen, wehtun",
+     "sEn": "Did you hurt your hand?",
+     "sDe": "Hast du dir die Hand verletzt?",
+     "forms": [
+      "hurt",
+      "hurt",
+      "hurt"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-221--to-leave",
+     "en": "to leave",
+     "de": "lassen, verlassen, zurücklassen",
+     "sEn": "Don't leave your bag on the bus.",
+     "sDe": "Lass deine Tasche nicht im Bus liegen.",
+     "forms": [
+      "leave",
+      "left",
+      "left"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-221--to-leave-sb-alone",
+     "en": "to leave sb. alone",
+     "de": "jn. allein lassen, jn. in Ruhe lassen",
+     "sEn": "Just go away and leave me alone!",
+     "sDe": "Geh einfach weg und lass mich in Ruhe!"
+    },
+    {
+     "id": "lighthouse-1-s-221--to-marry",
+     "en": "to marry",
+     "de": "heiraten",
+     "sEn": "Jack wants to marry Alex.",
+     "sDe": "Jack will Alex heiraten."
+    },
+    {
+     "id": "lighthouse-1-s-221--to-get-married",
+     "en": "to get married",
+     "de": "heiraten",
+     "sEn": "They want to get married in May.",
+     "sDe": "Sie wollen im Mai heiraten."
+    },
+    {
+     "id": "lighthouse-1-s-221--to-grow-up",
+     "en": "to grow up",
+     "de": "aufwachsen, erwachsen werden",
+     "sEn": "Children grow up so fast!",
+     "sDe": "Kinder werden so schnell groß!",
+     "forms": [
+      "grow up",
+      "grew up",
+      "grown up"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-221--to-grow",
+     "en": "to grow",
+     "de": "wachsen",
+     "sEn": "Plants need water to grow.",
+     "sDe": "Pflanzen brauchen Wasser, um zu wachsen.",
+     "forms": [
+      "grow",
+      "grew",
+      "grown"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-221--who",
+     "en": "who",
+     "de": "wer, wen, wem",
+     "sEn": "Who did you meet in town?",
+     "sDe": "Wen hast du in der Stadt getroffen?"
+    },
+    {
+     "id": "lighthouse-1-s-221--to-finish",
+     "en": "to finish",
+     "de": "enden, beenden, zu Ende machen",
+     "sEn": "We finish school at five past three.",
+     "sDe": "Wir haben um fünf nach drei Schulschluss."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-1-s-222",
+   "name": "Lighthouse 1 – S. 222",
+   "words": [
+    {
+     "id": "lighthouse-1-s-222--off",
+     "en": "off",
+     "de": "weg von, hinunter von",
+     "sEn": "Get off the table, cat!",
+     "sDe": "Runter vom Tisch, Katze!"
+    },
+    {
+     "id": "lighthouse-1-s-222--to-come-off",
+     "en": "to come off",
+     "de": "abgehen, sich lösen",
+     "sEn": "Be careful, the wheel can come off!",
+     "sDe": "Vorsicht, das Rad kann abgehen!",
+     "forms": [
+      "come off",
+      "came off",
+      "come off"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-222--to-fall-off",
+     "en": "to fall off",
+     "de": "herunterfallen",
+     "sEn": "Be careful, don't fall off the wall!",
+     "sDe": "Pass auf, fall nicht von der Mauer!",
+     "forms": [
+      "fall off",
+      "fell off",
+      "fallen off"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-222--to-get-off",
+     "en": "to get off",
+     "de": "absteigen, aussteigen",
+     "sEn": "Be careful when you get off the bus.",
+     "sDe": "Sei vorsichtig, wenn du aus dem Bus aussteigst.",
+     "forms": [
+      "get off",
+      "got off",
+      "got off"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-222--activist",
+     "en": "activist",
+     "de": "der Aktivist, die Aktivistin",
+     "sEn": "Greta is a famous climate activist.",
+     "sDe": "Greta ist eine berühmte Klimaaktivistin."
+    },
+    {
+     "id": "lighthouse-1-s-222--artist",
+     "en": "artist",
+     "de": "der Künstler, die Künstlerin",
+     "sEn": "My aunt is an artist. She paints pictures.",
+     "sDe": "Meine Tante ist Künstlerin. Sie malt Bilder."
+    },
+    {
+     "id": "lighthouse-1-s-222--opposite",
+     "en": "opposite",
+     "de": "das Gegenteil, gegensätzlich",
+     "sEn": "The opposite of 'shy' is 'confident'.",
+     "sDe": "Das Gegenteil von „schüchtern“ ist „selbstsicher“."
+    },
+    {
+     "id": "lighthouse-1-s-222--lazy",
+     "en": "lazy",
+     "de": "faul",
+     "sEn": "My brother is lazy – he often sleeps late.",
+     "sDe": "Mein Bruder ist faul – er schläft oft lange."
+    },
+    {
+     "id": "lighthouse-1-s-222--to-spend",
+     "en": "to spend",
+     "de": "Zeit verbringen (mit), Geld ausgeben (für)",
+     "sEn": "I spend a lot of time with my friends.",
+     "sDe": "Ich verbringe viel Zeit mit meinen Freunden.",
+     "forms": [
+      "spend",
+      "spent",
+      "spent"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-222--positive",
+     "en": "positive",
+     "de": "positiv",
+     "sEn": "Try to stay positive!",
+     "sDe": "Versuch, positiv zu bleiben!"
+    },
+    {
+     "id": "lighthouse-1-s-222--negative",
+     "en": "negative",
+     "de": "negativ",
+     "sEn": "Don't be so negative!",
+     "sDe": "Sei nicht so negativ!"
+    },
+    {
+     "id": "lighthouse-1-s-222--to-take-notes",
+     "en": "to take notes",
+     "de": "(sich) Notizen machen",
+     "sEn": "Please take notes while you listen.",
+     "sDe": "Mach dir bitte Notizen, während du zuhörst."
+    },
+    {
+     "id": "lighthouse-1-s-222--i-was-born",
+     "en": "I was born",
+     "de": "ich wurde geboren, ich bin geboren",
+     "sEn": "I was born in 2014.",
+     "sDe": "Ich bin 2014 geboren."
+    },
+    {
+     "id": "lighthouse-1-s-222--when-were-you-born",
+     "en": "When were you born?",
+     "de": "Wann bist du geboren?",
+     "sEn": "When were you born? – In 2013.",
+     "sDe": "Wann bist du geboren? – 2013."
+    },
+    {
+     "id": "lighthouse-1-s-222--earth",
+     "en": "earth",
+     "de": "die Erde",
+     "sEn": "There is a lot of water on earth.",
+     "sDe": "Auf der Erde gibt es viel Wasser."
+    },
+    {
+     "id": "lighthouse-1-s-222--to-become",
+     "en": "to become",
+     "de": "werden",
+     "sEn": "My cousin wants to become a singer.",
+     "sDe": "Meine Cousine will Sängerin werden.",
+     "forms": [
+      "become",
+      "became",
+      "become"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-222--power",
+     "en": "power",
+     "de": "die Kraft, die Macht, die Energie, der Strom",
+     "sEn": "Do we have the power to change things?",
+     "sDe": "Haben wir die Macht, Dinge zu ändern?"
+    },
+    {
+     "id": "lighthouse-1-s-222--superpower",
+     "en": "superpower",
+     "de": "die Superkraft",
+     "sEn": "My superpower is reading very fast.",
+     "sDe": "Meine Superkraft ist sehr schnelles Lesen."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-1-s-223",
+   "name": "Lighthouse 1 – S. 223",
+   "words": [
+    {
+     "id": "lighthouse-1-s-223--planet",
+     "en": "planet",
+     "de": "der Planet",
+     "sEn": "Earth is our planet.",
+     "sDe": "Die Erde ist unser Planet."
+    },
+    {
+     "id": "lighthouse-1-s-223--far",
+     "en": "far",
+     "de": "weit (entfernt)",
+     "sEn": "Peru is very far away.",
+     "sDe": "Peru ist sehr weit weg."
+    },
+    {
+     "id": "lighthouse-1-s-223--near",
+     "en": "near",
+     "de": "nah",
+     "sEn": "My school is near my house.",
+     "sDe": "Meine Schule ist nah an meinem Haus."
+    },
+    {
+     "id": "lighthouse-1-s-223--any",
+     "en": "any",
+     "de": "(irgend)welche, jede(r/s) beliebige",
+     "sEn": "Do you have any pets?",
+     "sDe": "Hast du (irgendwelche) Haustiere?"
+    },
+    {
+     "id": "lighthouse-1-s-223--metal",
+     "en": "metal",
+     "de": "das Metall, aus Metall",
+     "sEn": "This box is made of metal.",
+     "sDe": "Diese Kiste ist aus Metall."
+    },
+    {
+     "id": "lighthouse-1-s-223--body",
+     "en": "body",
+     "de": "der Körper",
+     "sEn": "Sport is good for your body.",
+     "sDe": "Sport ist gut für deinen Körper."
+    },
+    {
+     "id": "lighthouse-1-s-223--boot",
+     "en": "boot",
+     "de": "der Stiefel",
+     "sEn": "I can't find my other boot.",
+     "sDe": "Ich finde meinen anderen Stiefel nicht."
+    },
+    {
+     "id": "lighthouse-1-s-223--walking-boots",
+     "en": "walking boots",
+     "de": "die Wanderstiefel",
+     "sEn": "We need walking boots for the mountains.",
+     "sDe": "Für die Berge brauchen wir Wanderstiefel."
+    },
+    {
+     "id": "lighthouse-1-s-223--helmet",
+     "en": "helmet",
+     "de": "der Helm",
+     "sEn": "Always wear a helmet on your bike.",
+     "sDe": "Trag auf dem Fahrrad immer einen Helm."
+    },
+    {
+     "id": "lighthouse-1-s-223--dare",
+     "en": "dare",
+     "de": "die Mutprobe",
+     "sEn": "He jumped into the cold lake for a dare.",
+     "sDe": "Er sprang als Mutprobe in den kalten See."
+    },
+    {
+     "id": "lighthouse-1-s-223--face",
+     "en": "face",
+     "de": "das Gesicht",
+     "sEn": "Wash your face, please.",
+     "sDe": "Wasch dir bitte das Gesicht."
+    },
+    {
+     "id": "lighthouse-1-s-223--leg",
+     "en": "leg",
+     "de": "das Bein",
+     "sEn": "I hurt my leg at football.",
+     "sDe": "Ich habe mir beim Fußball das Bein verletzt."
+    },
+    {
+     "id": "lighthouse-1-s-223--nose",
+     "en": "nose",
+     "de": "die Nase",
+     "sEn": "The clown has a red nose.",
+     "sDe": "Der Clown hat eine rote Nase."
+    },
+    {
+     "id": "lighthouse-1-s-223--to-know-sb-by",
+     "en": "to know sb. by",
+     "de": "jn./etwas erkennen an",
+     "sEn": "I always know my dog by his bark.",
+     "sDe": "Ich erkenne meinen Hund immer an seinem Bellen."
+    },
+    {
+     "id": "lighthouse-1-s-223--trousers",
+     "en": "trousers",
+     "de": "die Hose",
+     "sEn": "Your trousers are cool!",
+     "sDe": "Deine Hose ist cool!"
+    },
+    {
+     "id": "lighthouse-1-s-223--dolphin",
+     "en": "dolphin",
+     "de": "der Delfin",
+     "sEn": "We saw a dolphin in the sea.",
+     "sDe": "Wir haben einen Delfin im Meer gesehen."
+    },
+    {
+     "id": "lighthouse-1-s-223--chemical",
+     "en": "chemical",
+     "de": "die Chemikalie, chemisch",
+     "sEn": "Be careful when you work with this chemical.",
+     "sDe": "Sei vorsichtig, wenn du mit dieser Chemikalie arbeitest."
+    },
+    {
+     "id": "lighthouse-1-s-223--land",
+     "en": "land",
+     "de": "das Land (Grund und Boden)",
+     "sEn": "The farmer has a lot of land.",
+     "sDe": "Der Bauer hat viel Land."
+    },
+    {
+     "id": "lighthouse-1-s-223--normal",
+     "en": "normal",
+     "de": "normal",
+     "sEn": "It was a normal day at school.",
+     "sDe": "Es war ein normaler Schultag."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-1-s-224",
+   "name": "Lighthouse 1 – S. 224",
+   "words": [
+    {
+     "id": "lighthouse-1-s-224--ear",
+     "en": "ear",
+     "de": "das Ohr",
+     "sEn": "Our dog has one black ear.",
+     "sDe": "Unser Hund hat ein schwarzes Ohr."
+    },
+    {
+     "id": "lighthouse-1-s-224--swimsuit",
+     "en": "swimsuit",
+     "de": "der Badeanzug",
+     "sEn": "Don't forget your swimsuit!",
+     "sDe": "Vergiss deinen Badeanzug nicht!"
+    },
+    {
+     "id": "lighthouse-1-s-224--to-climb",
+     "en": "to climb",
+     "de": "klettern (auf)",
+     "sEn": "Let's climb that tree!",
+     "sDe": "Lass uns auf den Baum klettern!"
+    },
+    {
+     "id": "lighthouse-1-s-224--climber",
+     "en": "climber",
+     "de": "der Kletterer, die Kletterin",
+     "sEn": "She's a very good climber.",
+     "sDe": "Sie ist eine sehr gute Kletterin."
+    },
+    {
+     "id": "lighthouse-1-s-224--to-kill",
+     "en": "to kill",
+     "de": "töten",
+     "sEn": "Plastic in the sea can kill animals.",
+     "sDe": "Plastik im Meer kann Tiere töten."
+    },
+    {
+     "id": "lighthouse-1-s-224--to-fight",
+     "en": "to fight",
+     "de": "kämpfen (für), bekämpfen",
+     "sEn": "Activists fight for our planet.",
+     "sDe": "Aktivisten kämpfen für unseren Planeten.",
+     "forms": [
+      "fight",
+      "fought",
+      "fought"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-224--fight",
+     "en": "fight",
+     "de": "der Kampf",
+     "sEn": "There was a fight in the schoolyard.",
+     "sDe": "Auf dem Schulhof gab es eine Schlägerei."
+    },
+    {
+     "id": "lighthouse-1-s-224--dress",
+     "en": "dress",
+     "de": "das Kleid",
+     "sEn": "She has a nice red dress.",
+     "sDe": "Sie hat ein schönes rotes Kleid."
+    },
+    {
+     "id": "lighthouse-1-s-224--accident",
+     "en": "accident",
+     "de": "der Unfall, der Zufall",
+     "sEn": "Finn had an accident. He was hurt.",
+     "sDe": "Finn hatte einen Unfall. Er war verletzt."
+    },
+    {
+     "id": "lighthouse-1-s-224--by-accident",
+     "en": "by accident",
+     "de": "zufällig, versehentlich",
+     "sEn": "I met her by accident at the station.",
+     "sDe": "Ich habe sie zufällig am Bahnhof getroffen."
+    },
+    {
+     "id": "lighthouse-1-s-224--ambulance",
+     "en": "ambulance",
+     "de": "der Krankenwagen",
+     "sEn": "The ambulance came very fast.",
+     "sDe": "Der Krankenwagen kam sehr schnell."
+    },
+    {
+     "id": "lighthouse-1-s-224--to-fall",
+     "en": "to fall",
+     "de": "fallen, hinfallen",
+     "sEn": "I don't want to fall into the water!",
+     "sDe": "Ich will nicht ins Wasser fallen!",
+     "forms": [
+      "fall",
+      "fell",
+      "fallen"
+     ]
+    },
+    {
+     "id": "lighthouse-1-s-224--to-jump",
+     "en": "to jump",
+     "de": "springen",
+     "sEn": "Can you jump into the lake from here?",
+     "sDe": "Kannst du von hier in den See springen?"
+    },
+    {
+     "id": "lighthouse-1-s-224--side",
+     "en": "side",
+     "de": "die Seite (z. B. Straßenseite)",
+     "sEn": "How can I get to the other side of the river?",
+     "sDe": "Wie komme ich auf die andere Seite des Flusses?"
+    }
+   ]
   }
  ]
 }

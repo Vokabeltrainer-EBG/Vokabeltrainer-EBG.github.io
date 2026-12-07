@@ -417,31 +417,55 @@ function spread(items){
   return out;
 }
 function buildDaily(){
+  // Reihenfolge: 1. neue Wörter anfangen (nur leichte Modi), 2. Wiederholung, 3. Festigen (neu freigeschaltete schwere Modi)
   const t=today(),rev=[],neu=new Map(),rank={},cnt={};
+  const li={};S.lessons.forEach((l,i)=>li[l.id]=i);
   S.words.forEach(w=>{if(isBasis(w.lesson)){cnt[w.lesson]=(cnt[w.lesson]||0)+1;rank[w.id]=cnt[w.lesson]}});
-  for(const w of S.words){
+  S.words.forEach((w,wi)=>{
     const isNew=!started(w);
     for(const m of MODES){
       if(!available(w,m.id)||!unlocked(w,m.id)) continue;
       if(TURBO&&m.id==="hoeren") continue;
       const p=P(w.id,m.id);
       if(p.box>0&&p.due<=t) rev.push({w:w.id,m:m.id,box:p.box,due:p.due});
-      else if(p.box===0){if(!neu.has(w.id))neu.set(w.id,{isNew,basis:isBasis(w.lesson),rank:rank[w.id]||0,items:[]});neu.get(w.id).items.push({w:w.id,m:m.id,box:0,isNew})}
+      else if(p.box===0){if(!neu.has(w.id))neu.set(w.id,{isNew,basis:isBasis(w.lesson),rank:rank[w.id]||0,li:li[w.lesson]??999,wi,items:[]});neu.get(w.id).items.push({w:w.id,m:m.id,box:0,isNew})}
     }
-  }
-  rev.sort((a,b)=>a.due-b.due||a.box-b.box);
-  let items=rev.slice(0,S.perDay);
-  const space=S.perDay-items.length;
+  });
   const groups=[...neu.values()];
-  if(space>0){
-    const partial=groups.filter(g=>!g.isNew).flatMap(g=>g.items);
-    const fresh=TURBO?[]:groups.filter(g=>g.isNew&&!g.basis).slice(0,NEW_PER_ROUND).flatMap(g=>g.items);
-    items=items.concat(partial.concat(fresh).slice(0,space));
-  }
-  // zusätzlich bis zu 2 neue Grundwortschatz-Wörter pro Tag, abwechselnd aus den Gruppen
+  // 1. neue Buchwörter in Buchreihenfolge, danach bis zu 2 Grundwortschatz-Wörter pro Tag
+  let freshG=TURBO?[]:groups.filter(g=>g.isNew&&!g.basis).sort((a,b)=>a.li-b.li||a.wi-b.wi).slice(0,NEW_PER_ROUND);
   const quota=TURBO?0:Math.max(0,BASIS_NEW-basisStartedToday());
-  if(quota) items=items.concat(groups.filter(g=>g.isNew&&g.basis).sort((a,b)=>a.rank-b.rank).slice(0,quota).flatMap(g=>g.items));
-  return spread(shuffle(items));
+  if(quota) freshG=freshG.concat(groups.filter(g=>g.isNew&&g.basis).sort((a,b)=>a.rank-b.rank).slice(0,quota));
+  const fi=freshG.flatMap(g=>g.items.filter(x=>LIGHT.includes(x.m)));
+  const block=fi.filter(x=>x.m==="karte").concat(shuffle(fi.filter(x=>x.m==="mc")),fi.filter(x=>x.m==="paare"));
+  // 2. Wiederholung
+  rev.sort((a,b)=>a.due-b.due||a.box-b.box);
+  const revI=rev.slice(0,S.perDay);
+  // 3. Festigen: neu freigeschaltete Modi angefangener Wörter, solange noch Platz ist
+  const space=Math.max(0,S.perDay-revI.length);
+  const part=groups.filter(g=>!g.isNew).flatMap(g=>g.items).slice(0,space);
+  return block.concat(spread(shuffle(revI)),spread(shuffle(part)));
+}
+/* ---------- Wochenziel: mindestens eine Seite pro Woche anfangen ---------- */
+function weekGoal(){
+  const t=today(), dow=(new Date().getDay()+6)%7, ws=t-dow;
+  const first={}; for(const e of S.log){if(!(e.w in first))first[e.w]=dayNum(e.t)}
+  const book=S.lessons.filter(l=>!isBasis(l.id)&&l.id!=="own");
+  const newThisWeek=S.words.filter(w=>!isBasis(w.lesson)&&first[w.id]>=ws).length;
+  const pages=book.filter(l=>{const ww=S.words.filter(w=>w.lesson===l.id);return ww.length&&ww.every(w=>w.id in first)&&ww.some(w=>first[w.id]>=ws)});
+  const next=book.find(l=>S.words.some(w=>w.lesson===l.id&&!(w.id in first)));
+  const nextLeft=next?S.words.filter(w=>w.lesson===next.id&&!(w.id in first)).length:0;
+  return {done:pages.length>=1,pages,newThisWeek,next,nextLeft,allStarted:!next};
+}
+function weekCard(parent){
+  if(TURBO) return "";
+  const g=weekGoal(); if(g.allStarted&&!g.pages.length) return "";
+  return `<section class="card"><div class="eyebrow">Wochenziel · mindestens 1 Seite anfangen</div>
+    <b>${g.done?"✓ Geschafft":"Noch offen"}</b>
+    <p class="small">${g.pages.length?`Diese Woche angefangen: ${g.pages.map(l=>esc(l.name)).join(", ")}.`:`Diese Woche ${g.newThisWeek} neue Wörter angefangen.`}
+    ${g.next?` Als Nächstes: <b>${esc(g.next.name)}</b> (noch ${g.nextLeft} ${g.nextLeft===1?"Wort":"Wörter"}).`:" Alle Seiten sind angefangen – jetzt wird gefestigt."}</p>
+    ${parent?"":`<p class="small muted">Jede Runde fängt mit neuen Wörtern an, danach kommt die Wiederholung.</p>`}
+  </section>`;
 }
 function buildPractice(){
   const {lesson,mode}=ui.practice;
@@ -656,6 +680,7 @@ function vHome(){
   return `
   <header class="top"><div class="brand">${PROF.langs.length>1?`<i class="langsw" data-act="lang" role="button" aria-label="Sprache wechseln">${L.code}</i>`:`<i>${L.code}</i>`}${esc(PROF.title)}</div><button class="btn ghost" data-act="go-lock">Eltern</button></header>
   ${turboCard(false)}
+  ${weekCard(false)}
   ${newsCard()}
   ${migrateCard()}
   ${storageOk?"":`<div class="warn">Dieser Browser blockiert das Speichern. Der Lernstand geht beim Schließen verloren.</div>`}
@@ -973,7 +998,7 @@ function vParent(){
 function pOverview(){
   const st=stats(), mx=Math.max(60000,...st.days.map(d=>d.ms));
   const kids=S.words.filter(w=>w.src==="kind");
-  return `${turboCard(true)}
+  return `${turboCard(true)}${weekCard(true)}
   <div class="kpis">
     <div class="kpi"><b>${st.secure}<small style="font-size:16px;color:var(--muted)">/${st.total}</small></b><span>Wörter sicher</span></div>
     <div class="kpi"><b>${st.acc7==null?"–":st.acc7+" %"}</b><span>Trefferquote 7 Tage</span></div>
@@ -1067,7 +1092,7 @@ function pSettings(){
   const armedR=ui.confirm==="reset", armedB=ui.confirm==="restore";
   return `<section class="card"><h3>Lernrunde</h3>
     <label class="f">Übungen pro Tag<select class="in" data-change="perday">${[10,15,20,30,40].map(n=>`<option ${S.perDay===n?"selected":""}>${n}</option>`).join("")}</select></label>
-    <p class="small muted">Pro Runde kommen höchstens ${NEW_PER_ROUND} ganz neue Wörter aus dem Buch dazu. Zusätzlich kommen pro Tag bis zu ${BASIS_NEW} neue Wörter aus dem Grundwortschatz.</p>
+    <p class="small muted">Jede Runde beginnt mit bis zu ${NEW_PER_ROUND} neuen Wörtern aus dem Buch (in Buchreihenfolge), danach kommt die Wiederholung. Zusätzlich kommen pro Tag bis zu ${BASIS_NEW} neue Wörter aus dem Grundwortschatz.</p>
   </section>
   <section class="card"><h3>Profil</h3><p class="small muted">Dieses iPad ist für ${esc(PROF.name)} eingerichtet. Beim Abmelden bleibt der Lernstand gespeichert. Danach fragt die App wieder nach dem Code.</p>
     <button class="btn ${ui.confirm==="logout"?"danger armed":""}" data-act="logout">${ui.confirm==="logout"?"Wirklich abmelden?":"Abmelden"}</button></section>

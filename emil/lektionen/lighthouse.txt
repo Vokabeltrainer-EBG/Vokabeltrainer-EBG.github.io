@@ -141,6 +141,29 @@ to queue ; Schlange stehen, sich anstellen ; We had to queue for an hour. ; Wir 
 pitch ; der Platz (Sport), das Spielfeld ; The players ran onto the pitch. ; Die Spieler liefen auf das Spielfeld.
 to ping ; pingen (elektronisch anklopfen) ; I heard my phone ping in my bag. ; Ich hörte mein Handy in meiner Tasche pingen.
 
+# Lektion: Lighthouse – Unit 2 – S. 223
+half-time ; die Halbzeit(pause) ; The score was 1:0 at half-time. ; Zur Halbzeit stand es 1:0.
+half ; die Hälfte (Plural: halves) ; We scored two goals in the first half. ; In der ersten Halbzeit haben wir zwei Tore geschossen.
+half an hour ; eine halbe Stunde ; The bus comes in half an hour. ; Der Bus kommt in einer halben Stunde.
+chance ; die Chance, die Gelegenheit ; If you have the chance, you should visit the British Museum. ; Wenn du die Gelegenheit hast, solltest du das British Museum besuchen.
+goalkeeper ; der Torwart, die Torhüterin ; Our goalkeeper saved three shots. ; Unser Torwart hat drei Schüsse gehalten.
+net ; das Netz (Sport) ; The ball hit the back of the net. ; Der Ball landete hinten im Netz.
+to cheer ; jubeln, (Sportler/innen) anfeuern ; Everyone started to cheer when our team scored. ; Alle fingen an zu jubeln, als unser Team ein Tor schoss.
+additional ; zusätzliche(r, s) ; I'd like some additional information about the trip. ; Ich hätte gern zusätzliche Informationen über den Ausflug.
+additional time ; die Nachspielzeit (Fußball) ; They scored in additional time. ; Sie haben in der Nachspielzeit ein Tor geschossen.
+finger ; der Finger ; You have ten fingers – five on each hand. Show me your little finger! ; Du hast zehn Finger – fünf an jeder Hand. Zeig mir deinen kleinen Finger!
+to cross your fingers ; die Daumen drücken ; I have a test tomorrow – please cross your fingers for me! ; Ich habe morgen einen Test – bitte drück mir die Daumen!
+to clap ; (in die Hände) klatschen ; At the end of the concert, everyone started to clap. ; Am Ende des Konzerts fingen alle an zu klatschen.
+to call sb. names ; jn. beschimpfen ; It's nasty to call people names. ; Es ist gemein, Leute zu beschimpfen.
+to tell sb. to do sth. ; jn. auffordern, etwas zu tun ; The teacher told the students to be quiet. ; Die Lehrerin forderte die Schüler auf, leise zu sein. ; tell - told - told
+further ; weiter (entfernt) ; The station is further than I thought. ; Der Bahnhof ist weiter weg, als ich dachte.
+further on ; (etwas) weiter entfernt ; The café is a bit further on, on the left. ; Das Café ist etwas weiter vorne auf der linken Seite.
+racist ; der Rassist, die Rassistin, rassistisch ; That joke was racist and not funny at all. ; Der Witz war rassistisch und überhaupt nicht lustig.
+racism ; der Rassismus ; We talked about racism in our English lesson. ; Wir haben im Englischunterricht über Rassismus gesprochen.
+to pull ; ziehen ; Don't pull my hair! ; Zieh nicht an meinen Haaren!
+straight ; direkt, gleich, geradewegs ; After school we went straight home. ; Nach der Schule sind wir direkt nach Hause gegangen.
+straight on ; geradeaus weiter ; Go straight on till you get to the bridge. ; Geh geradeaus weiter, bis du zur Brücke kommst.
+
 # Lektion: Lighthouse – Unit 2 – S. 224
 to disagree ; nicht zustimmen, widersprechen ; Sorry, but I disagree with you. I think you're wrong. ; Tut mir leid, aber ich bin anderer Meinung. Ich glaube, du liegst falsch.
 to agree ; zustimmen, einer Meinung sein ; I agree with you – it's a great idea. ; Ich stimme dir zu – das ist eine tolle Idee.

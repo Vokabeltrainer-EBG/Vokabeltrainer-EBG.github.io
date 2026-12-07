@@ -3089,6 +3089,164 @@
    ]
   },
   {
+   "id": "lighthouse-unit-2-s-223",
+   "name": "Lighthouse – Unit 2 – S. 223",
+   "words": [
+    {
+     "id": "lighthouse-unit-2-s-223--half-time",
+     "en": "half-time",
+     "de": "die Halbzeit(pause)",
+     "sEn": "The score was 1:0 at half-time.",
+     "sDe": "Zur Halbzeit stand es 1:0."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--half",
+     "en": "half",
+     "de": "die Hälfte (Plural: halves)",
+     "sEn": "We scored two goals in the first half.",
+     "sDe": "In der ersten Halbzeit haben wir zwei Tore geschossen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--half-an-hour",
+     "en": "half an hour",
+     "de": "eine halbe Stunde",
+     "sEn": "The bus comes in half an hour.",
+     "sDe": "Der Bus kommt in einer halben Stunde."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--chance",
+     "en": "chance",
+     "de": "die Chance, die Gelegenheit",
+     "sEn": "If you have the chance, you should visit the British Museum.",
+     "sDe": "Wenn du die Gelegenheit hast, solltest du das British Museum besuchen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--goalkeeper",
+     "en": "goalkeeper",
+     "de": "der Torwart, die Torhüterin",
+     "sEn": "Our goalkeeper saved three shots.",
+     "sDe": "Unser Torwart hat drei Schüsse gehalten."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--net",
+     "en": "net",
+     "de": "das Netz (Sport)",
+     "sEn": "The ball hit the back of the net.",
+     "sDe": "Der Ball landete hinten im Netz."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--to-cheer",
+     "en": "to cheer",
+     "de": "jubeln, (Sportler/innen) anfeuern",
+     "sEn": "Everyone started to cheer when our team scored.",
+     "sDe": "Alle fingen an zu jubeln, als unser Team ein Tor schoss."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--additional",
+     "en": "additional",
+     "de": "zusätzliche(r, s)",
+     "sEn": "I'd like some additional information about the trip.",
+     "sDe": "Ich hätte gern zusätzliche Informationen über den Ausflug."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--additional-time",
+     "en": "additional time",
+     "de": "die Nachspielzeit (Fußball)",
+     "sEn": "They scored in additional time.",
+     "sDe": "Sie haben in der Nachspielzeit ein Tor geschossen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--finger",
+     "en": "finger",
+     "de": "der Finger",
+     "sEn": "You have ten fingers – five on each hand. Show me your little finger!",
+     "sDe": "Du hast zehn Finger – fünf an jeder Hand. Zeig mir deinen kleinen Finger!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--to-cross-your-fingers",
+     "en": "to cross your fingers",
+     "de": "die Daumen drücken",
+     "sEn": "I have a test tomorrow – please cross your fingers for me!",
+     "sDe": "Ich habe morgen einen Test – bitte drück mir die Daumen!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--to-clap",
+     "en": "to clap",
+     "de": "(in die Hände) klatschen",
+     "sEn": "At the end of the concert, everyone started to clap.",
+     "sDe": "Am Ende des Konzerts fingen alle an zu klatschen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--to-call-sb-names",
+     "en": "to call sb. names",
+     "de": "jn. beschimpfen",
+     "sEn": "It's nasty to call people names.",
+     "sDe": "Es ist gemein, Leute zu beschimpfen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--to-tell-sb-to-do-sth",
+     "en": "to tell sb. to do sth.",
+     "de": "jn. auffordern, etwas zu tun",
+     "sEn": "The teacher told the students to be quiet.",
+     "sDe": "Die Lehrerin forderte die Schüler auf, leise zu sein.",
+     "forms": [
+      "tell",
+      "told",
+      "told"
+     ]
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--further",
+     "en": "further",
+     "de": "weiter (entfernt)",
+     "sEn": "The station is further than I thought.",
+     "sDe": "Der Bahnhof ist weiter weg, als ich dachte."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--further-on",
+     "en": "further on",
+     "de": "(etwas) weiter entfernt",
+     "sEn": "The café is a bit further on, on the left.",
+     "sDe": "Das Café ist etwas weiter vorne auf der linken Seite."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--racist",
+     "en": "racist",
+     "de": "der Rassist, die Rassistin, rassistisch",
+     "sEn": "That joke was racist and not funny at all.",
+     "sDe": "Der Witz war rassistisch und überhaupt nicht lustig."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--racism",
+     "en": "racism",
+     "de": "der Rassismus",
+     "sEn": "We talked about racism in our English lesson.",
+     "sDe": "Wir haben im Englischunterricht über Rassismus gesprochen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--to-pull",
+     "en": "to pull",
+     "de": "ziehen",
+     "sEn": "Don't pull my hair!",
+     "sDe": "Zieh nicht an meinen Haaren!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--straight",
+     "en": "straight",
+     "de": "direkt, gleich, geradewegs",
+     "sEn": "After school we went straight home.",
+     "sDe": "Nach der Schule sind wir direkt nach Hause gegangen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-223--straight-on",
+     "en": "straight on",
+     "de": "geradeaus weiter",
+     "sEn": "Go straight on till you get to the bridge.",
+     "sDe": "Geh geradeaus weiter, bis du zur Brücke kommst."
+    }
+   ]
+  },
+  {
    "id": "lighthouse-unit-2-s-224",
    "name": "Lighthouse – Unit 2 – S. 224",
    "words": [

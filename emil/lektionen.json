@@ -3087,6 +3087,234 @@
      "sDe": "Ich hörte mein Handy in meiner Tasche pingen."
     }
    ]
+  },
+  {
+   "id": "lighthouse-unit-2-s-224",
+   "name": "Lighthouse – Unit 2 – S. 224",
+   "words": [
+    {
+     "id": "lighthouse-unit-2-s-224--to-disagree",
+     "en": "to disagree",
+     "de": "nicht zustimmen, widersprechen",
+     "sEn": "Sorry, but I disagree with you. I think you're wrong.",
+     "sDe": "Tut mir leid, aber ich bin anderer Meinung. Ich glaube, du liegst falsch."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--to-agree",
+     "en": "to agree",
+     "de": "zustimmen, einer Meinung sein",
+     "sEn": "I agree with you – it's a great idea.",
+     "sDe": "Ich stimme dir zu – das ist eine tolle Idee."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--to-interrupt",
+     "en": "to interrupt",
+     "de": "unterbrechen",
+     "sEn": "It's rude to interrupt people when they're talking.",
+     "sDe": "Es ist unhöflich, Leute zu unterbrechen, wenn sie reden."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--pose",
+     "en": "pose",
+     "de": "die Pose, die Haltung",
+     "sEn": "This yoga pose is called \"the snake\".",
+     "sDe": "Diese Yoga-Haltung heißt „die Schlange“."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--power-pose",
+     "en": "power pose",
+     "de": "die Machtpose",
+     "sEn": "Try a power pose before your presentation.",
+     "sDe": "Probier vor deinem Vortrag eine Machtpose aus."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--coach",
+     "en": "coach",
+     "de": "der (Reise-)Bus",
+     "sEn": "We went to London by coach.",
+     "sDe": "Wir sind mit dem Reisebus nach London gefahren."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--tyre",
+     "en": "tyre",
+     "de": "der Reifen",
+     "sEn": "My bike has a flat tyre.",
+     "sDe": "Mein Fahrrad hat einen platten Reifen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--service-station",
+     "en": "service station",
+     "de": "die Tankstelle, die (Autobahn-)Raststätte",
+     "sEn": "We stopped at a service station to buy some snacks.",
+     "sDe": "Wir haben an einer Raststätte angehalten, um Snacks zu kaufen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--pineapple",
+     "en": "pineapple",
+     "de": "die Ananas",
+     "sEn": "I'd like some pineapple on my pizza, please.",
+     "sDe": "Ich hätte gern etwas Ananas auf meiner Pizza, bitte."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--savoury",
+     "en": "savoury",
+     "de": "pikant, herzhaft",
+     "sEn": "I'll have something savoury first, and then something sweet for dessert.",
+     "sDe": "Ich esse zuerst etwas Herzhaftes und dann etwas Süßes zum Nachtisch."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--completely",
+     "en": "completely",
+     "de": "völlig, absolut",
+     "sEn": "My clothes needn't be completely new.",
+     "sDe": "Meine Kleidung muss nicht völlig neu sein."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--to-complete",
+     "en": "to complete",
+     "de": "vervollständigen, beenden",
+     "sEn": "Please complete the list.",
+     "sDe": "Bitte vervollständige die Liste."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--complete",
+     "en": "complete",
+     "de": "vollständig, komplett",
+     "sEn": "Is the list complete now?",
+     "sDe": "Ist die Liste jetzt vollständig?"
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--point",
+     "en": "point",
+     "de": "das Argument, der Standpunkt",
+     "sEn": "That's a good point!",
+     "sDe": "Das ist ein gutes Argument!"
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--to-make-your-point",
+     "en": "to make your point",
+     "de": "ein Argument vorbringen, seinen Standpunkt darlegen",
+     "sEn": "You have one minute to make your point.",
+     "sDe": "Du hast eine Minute, um deinen Standpunkt darzulegen."
+    },
+    {
+     "id": "lighthouse-unit-2-s-224--i-take-your-point",
+     "en": "I take your point.",
+     "de": "Ich verstehe, was du sagen willst.",
+     "sEn": "OK, I take your point. Let's do it your way.",
+     "sDe": "Okay, ich verstehe, was du meinst. Machen wir es auf deine Art."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-unit-2-s-225",
+   "name": "Lighthouse – Unit 2 – S. 225",
+   "words": [
+    {
+     "id": "lighthouse-unit-2-s-225--to-argue",
+     "en": "to argue",
+     "de": "argumentieren, sich (für/gegen etwas) aussprechen, sich streiten",
+     "sEn": "My brothers always argue about the TV.",
+     "sDe": "Meine Brüder streiten sich immer über den Fernseher."
+    },
+    {
+     "id": "lighthouse-unit-2-s-225--to-argue-an-opinion",
+     "en": "to argue an opinion",
+     "de": "eine Meinung vertreten",
+     "sEn": "In the debate, you have to argue an opinion.",
+     "sDe": "In der Debatte musst du eine Meinung vertreten."
+    },
+    {
+     "id": "lighthouse-unit-2-s-225--argument",
+     "en": "argument",
+     "de": "das Argument, der Streit",
+     "sEn": "We had an argument about the football match.",
+     "sDe": "Wir hatten einen Streit wegen des Fußballspiels."
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-unit-3-s-225",
+   "name": "Lighthouse – Unit 3 – S. 225",
+   "words": [
+    {
+     "id": "lighthouse-unit-3-s-225--kayak",
+     "en": "kayak",
+     "de": "der/das Kajak",
+     "sEn": "We paddled along the river in a kayak.",
+     "sDe": "Wir sind in einem Kajak den Fluss entlang gepaddelt."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--kayaking",
+     "en": "kayaking",
+     "de": "das Kajakfahren",
+     "sEn": "Kayaking is my favourite water sport.",
+     "sDe": "Kajakfahren ist mein Lieblingswassersport."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--kayaker",
+     "en": "kayaker",
+     "de": "der Kajakfahrer, die Kajakfahrerin",
+     "sEn": "The kayaker was very fast.",
+     "sDe": "Der Kajakfahrer war sehr schnell."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--coast",
+     "en": "coast",
+     "de": "die Küste",
+     "sEn": "We spent our holidays on the coast of Scotland.",
+     "sDe": "Wir haben unsere Ferien an der Küste Schottlands verbracht."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--to-carry",
+     "en": "to carry",
+     "de": "tragen, bei sich haben, befördern",
+     "sEn": "Let me help you carry those bags!",
+     "sDe": "Lass mich dir helfen, die Taschen zu tragen!"
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--legend",
+     "en": "legend",
+     "de": "die Legende, die Sage",
+     "sEn": "There's an old legend about a monster in the lake.",
+     "sDe": "Es gibt eine alte Sage über ein Monster im See."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--to-include",
+     "en": "to include",
+     "de": "(mit) einschließen",
+     "sEn": "Does the price include breakfast?",
+     "sDe": "Ist das Frühstück im Preis inbegriffen?"
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--including",
+     "en": "including",
+     "de": "einschließlich, inklusive",
+     "sEn": "It's £80 for everything, including breakfast.",
+     "sDe": "Es kostet 80 Pfund für alles, inklusive Frühstück."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--mermaid",
+     "en": "mermaid",
+     "de": "die Nixe, die Meerjungfrau",
+     "sEn": "The film is about a mermaid who wants to live on land.",
+     "sDe": "Der Film handelt von einer Meerjungfrau, die an Land leben will."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--merman",
+     "en": "merman",
+     "de": "der Nix, der Wassermann (Plural: mermen)",
+     "sEn": "In the legend, a merman lives under the sea.",
+     "sDe": "In der Sage lebt ein Wassermann unter dem Meer."
+    },
+    {
+     "id": "lighthouse-unit-3-s-225--creature",
+     "en": "creature",
+     "de": "das Geschöpf, das (Lebe-)Wesen",
+     "sEn": "The Loch Ness monster is a famous creature from Scotland.",
+     "sDe": "Das Ungeheuer von Loch Ness ist ein berühmtes Wesen aus Schottland."
+    }
+   ]
   }
  ]
 }

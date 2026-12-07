@@ -140,3 +140,39 @@ queue ; die (Warte-)Schlange ; There was a long queue at the cinema. ; Am Kino g
 to queue ; Schlange stehen, sich anstellen ; We had to queue for an hour. ; Wir mussten eine Stunde Schlange stehen.
 pitch ; der Platz (Sport), das Spielfeld ; The players ran onto the pitch. ; Die Spieler liefen auf das Spielfeld.
 to ping ; pingen (elektronisch anklopfen) ; I heard my phone ping in my bag. ; Ich hörte mein Handy in meiner Tasche pingen.
+
+# Lektion: Lighthouse – Unit 2 – S. 224
+to disagree ; nicht zustimmen, widersprechen ; Sorry, but I disagree with you. I think you're wrong. ; Tut mir leid, aber ich bin anderer Meinung. Ich glaube, du liegst falsch.
+to agree ; zustimmen, einer Meinung sein ; I agree with you – it's a great idea. ; Ich stimme dir zu – das ist eine tolle Idee.
+to interrupt ; unterbrechen ; It's rude to interrupt people when they're talking. ; Es ist unhöflich, Leute zu unterbrechen, wenn sie reden.
+pose ; die Pose, die Haltung ; This yoga pose is called "the snake". ; Diese Yoga-Haltung heißt „die Schlange“.
+power pose ; die Machtpose ; Try a power pose before your presentation. ; Probier vor deinem Vortrag eine Machtpose aus.
+coach ; der (Reise-)Bus ; We went to London by coach. ; Wir sind mit dem Reisebus nach London gefahren.
+tyre ; der Reifen ; My bike has a flat tyre. ; Mein Fahrrad hat einen platten Reifen.
+service station ; die Tankstelle, die (Autobahn-)Raststätte ; We stopped at a service station to buy some snacks. ; Wir haben an einer Raststätte angehalten, um Snacks zu kaufen.
+pineapple ; die Ananas ; I'd like some pineapple on my pizza, please. ; Ich hätte gern etwas Ananas auf meiner Pizza, bitte.
+savoury ; pikant, herzhaft ; I'll have something savoury first, and then something sweet for dessert. ; Ich esse zuerst etwas Herzhaftes und dann etwas Süßes zum Nachtisch.
+completely ; völlig, absolut ; My clothes needn't be completely new. ; Meine Kleidung muss nicht völlig neu sein.
+to complete ; vervollständigen, beenden ; Please complete the list. ; Bitte vervollständige die Liste.
+complete ; vollständig, komplett ; Is the list complete now? ; Ist die Liste jetzt vollständig?
+point ; das Argument, der Standpunkt ; That's a good point! ; Das ist ein gutes Argument!
+to make your point ; ein Argument vorbringen, seinen Standpunkt darlegen ; You have one minute to make your point. ; Du hast eine Minute, um deinen Standpunkt darzulegen.
+I take your point. ; Ich verstehe, was du sagen willst. ; OK, I take your point. Let's do it your way. ; Okay, ich verstehe, was du meinst. Machen wir es auf deine Art.
+
+# Lektion: Lighthouse – Unit 2 – S. 225
+to argue ; argumentieren, sich (für/gegen etwas) aussprechen, sich streiten ; My brothers always argue about the TV. ; Meine Brüder streiten sich immer über den Fernseher.
+to argue an opinion ; eine Meinung vertreten ; In the debate, you have to argue an opinion. ; In der Debatte musst du eine Meinung vertreten.
+argument ; das Argument, der Streit ; We had an argument about the football match. ; Wir hatten einen Streit wegen des Fußballspiels.
+
+# Lektion: Lighthouse – Unit 3 – S. 225
+kayak ; der/das Kajak ; We paddled along the river in a kayak. ; Wir sind in einem Kajak den Fluss entlang gepaddelt.
+kayaking ; das Kajakfahren ; Kayaking is my favourite water sport. ; Kajakfahren ist mein Lieblingswassersport.
+kayaker ; der Kajakfahrer, die Kajakfahrerin ; The kayaker was very fast. ; Der Kajakfahrer war sehr schnell.
+coast ; die Küste ; We spent our holidays on the coast of Scotland. ; Wir haben unsere Ferien an der Küste Schottlands verbracht.
+to carry ; tragen, bei sich haben, befördern ; Let me help you carry those bags! ; Lass mich dir helfen, die Taschen zu tragen!
+legend ; die Legende, die Sage ; There's an old legend about a monster in the lake. ; Es gibt eine alte Sage über ein Monster im See.
+to include ; (mit) einschließen ; Does the price include breakfast? ; Ist das Frühstück im Preis inbegriffen?
+including ; einschließlich, inklusive ; It's £80 for everything, including breakfast. ; Es kostet 80 Pfund für alles, inklusive Frühstück.
+mermaid ; die Nixe, die Meerjungfrau ; The film is about a mermaid who wants to live on land. ; Der Film handelt von einer Meerjungfrau, die an Land leben will.
+merman ; der Nix, der Wassermann (Plural: mermen) ; In the legend, a merman lives under the sea. ; In der Sage lebt ein Wassermann unter dem Meer.
+creature ; das Geschöpf, das (Lebe-)Wesen ; The Loch Ness monster is a famous creature from Scotland. ; Das Ungeheuer von Loch Ness ist ein berühmtes Wesen aus Schottland.

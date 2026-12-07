@@ -436,6 +436,7 @@ function buildDaily(){
     const isNew=!started(w);
     for(const m of MODES){
       if(!available(w,m.id)||!unlocked(w,m.id)) continue;
+      if(TURBO&&m.id==="hoeren") continue;
       const p=P(w.id,m.id);
       if(p.box>0&&p.due<=t) rev.push({w:w.id,m:m.id,box:p.box,due:p.due});
       else if(p.box===0){if(!neu.has(w.id))neu.set(w.id,{isNew,basis:isBasis(w.lesson),rank:rank[w.id]||0,items:[]});neu.get(w.id).items.push({w:w.id,m:m.id,box:0,isNew})}
@@ -492,11 +493,13 @@ function buildTurbo(){
   const pool=ph===2?ws.filter(w=>!tSafe(w)).sort((a,b)=>tS(b.id).x-tS(a.id).x||tS(a.id).t-tS(b.id).t):shuffle(tWackel().concat(ws)).filter((w,i,a)=>a.indexOf(w)===i);
   const pick=pool.slice(0,10);
   pick.forEach(w=>{
+    items.push({w:w.id,m:"karte",tq:2});
     items.push({w:w.id,m:"tippen",tq:2});
-    if(available(w,"luecke"))items.push({w:w.id,m:"luecke",tq:2});else if(available(w,"hoeren"))items.push({w:w.id,m:"hoeren",tq:2});
+    if(available(w,"luecke"))items.push({w:w.id,m:"luecke",tq:2});
     if(available(w,"formen"))items.push({w:w.id,m:"formen",tq:2});
   });
-  return spread(shuffle(items));
+  const kart=items.filter(x=>x.m==="karte"), rest=spread(shuffle(items.filter(x=>x.m!=="karte")));
+  return kart.concat(rest);
 }
 function turboMark(it,ok){
   if(!TURBO||!it.tq)return; const s=tS(it.w);

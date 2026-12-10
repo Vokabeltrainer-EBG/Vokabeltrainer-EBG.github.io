@@ -241,7 +241,7 @@ label.btn{user-select:none;-webkit-user-select:none}
 "use strict";
 const PROFILES = {
   emil:  {name:"Emil",  title:"Emils Wortkasten",  short:"Emils Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",match:"Unit 2",until:"2026-12-11"}},
-  paula: {name:"Paula", title:"Paulas Wortkasten", short:"Paulas Wörter", langs:["en","fr"]}
+  paula: {name:"Paula", title:"Paulas Wortkasten", short:"Paulas Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",ids:["lighthouse-1-s-219","lighthouse-1-s-220","lighthouse-1-s-221","lighthouse-1-s-222","lighthouse-1-s-223","lighthouse-1-s-224"],until:"2026-12-14"}}
 };
 const LANGS = {
   en: {code:"EN", name:"Englisch",    adj:"englisch",    voice:/en[-_]GB/i, voice2:/^en/i, tts:"en-GB", dir:"",    formsDir:"Grundform → Past-Formen"},
@@ -483,7 +483,7 @@ function streak(){
 
 /* ---------- Turbo: einmaliges Schnell-Lernen bis zu einem Datum ---------- */
 const TURBO = (PROF.turbo&&LANG==="en"&&today()<=dayNum(new Date(PROF.turbo.until+"T12:00:00").getTime()))?PROF.turbo:null;
-const tLessons = ()=>TURBO?S.lessons.filter(l=>l.name.includes(TURBO.match)).map(l=>l.id):[];
+const tLessons = ()=>TURBO?S.lessons.filter(l=>TURBO.ids?TURBO.ids.includes(l.id):l.name.includes(TURBO.match)).map(l=>l.id):[];
 const tWords = ()=>{const ls=tLessons();return S.words.filter(w=>ls.includes(w.lesson)&&w.de&&w.en)};
 const tS = id=>{S.turbo=S.turbo||{};return S.turbo[id]||(S.turbo[id]={e:0,t:0,x:0})};
 const tKnown = w=>secure(w)||P(w.id,"tippen").box>=2;
@@ -530,9 +530,9 @@ function turboCard(parent){
     <div class="tbar"><span>Kennengelernt</span><div class="fbar"><i style="width:${pct(met)}%"></i></div><span class="tnum">${met}/${n}</span></div>
     <div class="tbar"><span>Sicher</span><div class="fbar"><i style="width:${pct(safe)}%"></i></div><span class="tnum">${safe}/${n}</span></div>
     ${wk.length?`<p class="small">Wackelkandidaten: ${parent?wk.map(w=>`<b>${esc(w.en)}</b> (${esc(w.de)})`).join(", "):wk.length}</p>`:""}
-    ${parent?`<p class="small muted">Wörter, die Emil schon sicher kann, zählen sofort als erledigt. Grundwortschatz und Französisch sind bis dahin pausiert.</p>`:`<div class="row">
+    ${parent?`<p class="small muted">Wörter, die ${esc(PROF.name)} schon sicher kann, zählen sofort als erledigt. Grundwortschatz und Französisch sind bis dahin pausiert.</p>`:`<div class="row">
       <button class="btn primary" data-act="turbo-go">${ph===1?"Nächste 10 Wörter":ph===2?"10 Wörter schreiben":"Wackelkandidaten üben"}</button>
-      ${ph>=2?`<button class="btn" data-act="turbo-test">Probetest Unit 2</button>`:""}</div>`}
+      ${ph>=2?`<button class="btn" data-act="turbo-test">Probetest ${esc(TURBO.title.replace(/^Turbo\s*/,""))}</button>`:""}</div>`}
   </section>`;
 }
 

@@ -34,6 +34,16 @@
 :root[data-kid="emil"][data-theme="dark"]{
   --bg:#10180f; --surface:#182417; --surface2:#141e13; --ink:#e5f0e2; --muted:#98ae94; --line:#2b3b29;
   --accent:#7fd27a; --accent-ink:#0a2108; --accent-soft:#1c3a1a; --b0:#344a33}
+/* Profil Benno: Blau */
+:root[data-kid="benno"]{
+  --bg:#eaf1fb; --surface2:#f3f7fd; --ink:#14213a; --muted:#51607a; --line:#cfdcef;
+  --accent:#1f63c6; --accent-ink:#ffffff; --accent-soft:#dbe7f8; --b0:#c6d5ea}
+@media (prefers-color-scheme: dark){:root[data-kid="benno"]:not([data-theme="light"]){
+  --bg:#0e1522; --surface:#16203a; --surface2:#121b2f; --ink:#e3eafa; --muted:#96a6c4; --line:#283652;
+  --accent:#7fb0ff; --accent-ink:#071733; --accent-soft:#1a2d55; --b0:#33415e}}
+:root[data-kid="benno"][data-theme="dark"]{
+  --bg:#0e1522; --surface:#16203a; --surface2:#121b2f; --ink:#e3eafa; --muted:#96a6c4; --line:#283652;
+  --accent:#7fb0ff; --accent-ink:#071733; --accent-soft:#1a2d55; --b0:#33415e}
 .brand i.langsw{cursor:pointer;position:relative}
 .brand i.langsw::after{content:"⇄";position:absolute;right:-9px;bottom:-7px;font-size:11px;background:var(--surface);color:var(--muted);border-radius:50%;width:15px;height:15px;display:grid;place-items:center;border:1px solid var(--line);transform:rotate(4deg)}
 :root[data-lang="fr"] .brand i{background:#1d4ed8;color:#fff}
@@ -245,7 +255,11 @@ label.btn{user-select:none;-webkit-user-select:none}
 "use strict";
 const PROFILES = {
   emil:  {name:"Emil",  title:"Emils Wortkasten",  short:"Emils Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",match:"Unit 2",until:"2026-12-11"}, gram:["present-simple","present-progressive","present-vs-progressive","simple-past","was-were","past-progressive","present-perfect","past-vs-perfect","going-to","will-future","if-1","plural","pronouns","possessive","reflexive","relative","comparison","adverbs","some-any","quantity","modals","have-to"]},
-  paula: {name:"Paula", title:"Paulas Wortkasten", short:"Paulas Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",ids:["lighthouse-1-s-219","lighthouse-1-s-220","lighthouse-1-s-221","lighthouse-1-s-222","lighthouse-1-s-223","lighthouse-1-s-224"],until:"2026-12-14"}, gram:["present-simple","present-progressive","present-vs-progressive","simple-past","was-were","going-to","plural","pronouns","possessive","comparison","some-any","modals"]}
+  paula: {name:"Paula", title:"Paulas Wortkasten", short:"Paulas Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",ids:["lighthouse-1-s-219","lighthouse-1-s-220","lighthouse-1-s-221","lighthouse-1-s-222","lighthouse-1-s-223","lighthouse-1-s-224"],until:"2026-12-14"}, gram:["present-simple","present-progressive","present-vs-progressive","simple-past","was-were","going-to","plural","pronouns","possessive","comparison","some-any","modals"]},
+  benno: {name:"Benno", title:"Bennos Wortkasten", short:"Bennos Wörter", langs:["en"], modes:["karte","mc","paare","hoeren","tippen"], newPer:4, perDay:10, test:false, noMigrate:true,
+          basis:{title:"Fit für Klasse 5", perDay:2, inOrder:true, fill:true,
+                 parent:"Grundwortschatz für den Start in Klasse 5 (Zahlen, Farben, Familie, Schulsachen, Classroom English …). Pro Tag kommen bis zu 2 neue Wörter dazu; sind alle Playway-Wörter angefangen, füllt dieser Bereich die neuen Wörter auf.",
+                 kid:"Damit bist du fit für Klasse 5. Jeden Tag kommen ein paar neue Wörter in deine Runde."}}
 };
 const LANGS = {
   en: {code:"EN", name:"Englisch",    adj:"englisch",    voice:/en[-_]GB/i, voice2:/^en/i, tts:"en-GB", dir:"",    formsDir:"Grundform → Past-Formen"},
@@ -299,7 +313,7 @@ const MODES0 = [
   {id:"satzbau",  name:"Satzbau",           dir:"Deutsch → Englisch", group:"schwer", needs:"satz"},
   {id:"formen",   name:"Formen eintippen",  dir:"Grundform → Past-Formen", group:"schwer", needs:"forms"}
 ];
-const MODES = MODES0.map(m=>Object.assign({},m,{dir:m.id==="formen"?L.formsDir:m.dir.replace("Englisch",L.name)}));
+const MODES = MODES0.filter(m=>!PROF.modes||PROF.modes.includes(m.id)).map(m=>Object.assign({},m,{dir:m.id==="formen"?L.formsDir:m.dir.replace("Englisch",L.name)}));
 const MODE = Object.fromEntries(MODES.map(m=>[m.id,m]));
 const LIGHT = ["karte","mc","paare"];
 const INTERVAL = [0,1,2,4,7,14];
@@ -314,7 +328,7 @@ const today = ()=>dayNum(Date.now());
 const esc = s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const shuffle = a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const alts = en=>String(en).split("/").map(s=>s.trim()).filter(Boolean);
-const norm = s=>String(s).toLowerCase().replace(/[’`´]/g,"'").replace(/[.,!?;:"„“”()]/g," ").replace(/\s+/g," ").trim();
+const norm = s=>String(s).toLowerCase().replace(/[’`´]/g,"'").replace(/[.,!?;:"„“”()…]/g," ").replace(/\s+/g," ").trim();
 const splitForms = t=>String(t||"").split(/\s*[–-]\s*/).map(x=>x.trim()).filter(Boolean);
 const deacc = s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/œ/g,"oe").replace(/æ/g,"ae");
 const ART_RE = /^(le |la |les |l'|un |une |des |du |de la |de l')/i;
@@ -325,7 +339,7 @@ function lev(a,b){const m=a.length,n=b.length;const d=Array.from({length:m+1},(_
 
 /* ---------- storage ---------- */
 function seed(){
-  return {v:1,pin:null,perDay:20,lessons:[{id:"own",name:"Meine Wörter"}],words:[],prog:{},log:[],sessions:[],removed:[]};
+  return {v:1,pin:null,perDay:PROF.perDay||20,lessons:[{id:"own",name:"Meine Wörter"}],words:[],prog:{},log:[],sessions:[],removed:[]};
 }
 let storageOk=true;
 function load(){
@@ -361,6 +375,7 @@ function findTarget(w){
   return null;
 }
 function available(w,mid){
+  if(!MODE[mid]) return false;
   const n=MODE[mid].needs;
   if(n==="satz") return hasSentence(w);
   if(n==="luecke") return !!findTarget(w);
@@ -374,8 +389,9 @@ const wordModes = w=>MODES.filter(m=>available(w,m.id));
 const secure = w=>{const ms=wordModes(w);return ms.length>0&&ms.every(m=>P(w.id,m.id).box>=4)};
 const started = w=>MODES.some(m=>P(w.id,m.id).box>0);
 /* Grundwortschatz: Lektionen "Basis – …" (IDs beginnen mit basis-) laufen nebenbei mit */
-const BASIS_NEW = 2;
-const NEW_PER_ROUND = 10;
+const BAS = PROF.basis||{};
+const BASIS_NEW = BAS.perDay??2;
+const NEW_PER_ROUND = PROF.newPer||10;
 const isBasis = id=>/^basis-/.test(String(id||""));
 const basisLabel = name=>String(name).replace(/^Basis\s*[–-]\s*/,"");
 function basisStartedToday(){
@@ -439,7 +455,10 @@ function buildDaily(){
   // 1. neue Buchwörter in Buchreihenfolge, danach bis zu 2 Grundwortschatz-Wörter pro Tag
   let freshG=TURBO?[]:groups.filter(g=>g.isNew&&!g.basis).sort((a,b)=>a.li-b.li||a.wi-b.wi).slice(0,NEW_PER_ROUND);
   const quota=TURBO?0:Math.max(0,BASIS_NEW-basisStartedToday());
-  if(quota) freshG=freshG.concat(groups.filter(g=>g.isNew&&g.basis).sort((a,b)=>a.rank-b.rank).slice(0,quota));
+  const bOrd=BAS.inOrder?(a,b)=>a.li-b.li||a.wi-b.wi:(a,b)=>a.rank-b.rank;
+  // sind alle Buchwörter angefangen, füllt der Grundwortschatz die neuen Wörter auf (nur wenn im Profil so eingestellt)
+  const bCount=TURBO?0:Math.max(quota,BAS.fill?NEW_PER_ROUND-freshG.length:0);
+  if(bCount) freshG=freshG.concat(groups.filter(g=>g.isNew&&g.basis).sort(bOrd).slice(0,bCount));
   const fi=freshG.flatMap(g=>g.items.filter(x=>LIGHT.includes(x.m)));
   const block=fi.filter(x=>x.m==="karte").concat(shuffle(fi.filter(x=>x.m==="mc")),fi.filter(x=>x.m==="paare"));
   // 2. Wiederholung
@@ -697,7 +716,7 @@ function vHome(){
   ${farmCard()}
   <div class="grid3 g4">
     <button class="btn tile-btn" data-act="go" data-v="practice">Gezielt üben<span>Lektion und Lernmodus selbst wählen</span></button>
-    <button class="btn tile-btn" data-act="go" data-v="testsetup">Vokabeltest<span>Buchseiten wählen, Test schreiben, sofort korrigiert</span></button>
+    ${PROF.test===false?"":`<button class="btn tile-btn" data-act="go" data-v="testsetup">Vokabeltest<span>Buchseiten wählen, Test schreiben, sofort korrigiert</span></button>`}
     ${LANG==="en"&&PROF.gram?`<button class="btn tile-btn" data-act="go" data-v="grammatik">Grammatik<span>Merkkasten lesen und Formen üben</span></button>
     <button class="btn tile-btn" data-act="go" data-v="schreiben">Texte schreiben<span>Aufgaben mit Tipps – vom Satz bis zum Brief</span></button>`:""}
     <button class="btn tile-btn" data-act="go" data-v="own">Meine Wörter<span>Eigene Vokabeln hinzufügen</span></button>
@@ -725,8 +744,8 @@ function basisCard(parent){
     const sec=m?m[1].trim():"", name=m?m[2]:lab;
     let p=parts.find(x=>x.sec===sec); if(!p){p={sec,rows:[]};parts.push(p)} p.rows.push(lessonRow(name,ws))});
   return `<section class="card">
-    <div class="row" style="justify-content:space-between"><h${parent?3:2}>Grundwortschatz</h${parent?3:2}><span class="muted small tnum">${sec} von ${all.length} sicher</span></div>
-    <p class="small muted">${parent?`Wichtige Wörter zum Lesen und Schreiben. Pro Tag kommen bis zu ${BASIS_NEW} neue dazu, zusätzlich zu den Buch-Lektionen. Noch nicht angefangen: ${open}.`:`Die wichtigsten Wörter zum Lesen und Schreiben. Jeden Tag kommen ${BASIS_NEW} neue in deine Runde.`}</p>
+    <div class="row" style="justify-content:space-between"><h${parent?3:2}>${esc(BAS.title||"Grundwortschatz")}</h${parent?3:2}><span class="muted small tnum">${sec} von ${all.length} sicher</span></div>
+    <p class="small muted">${parent?`${BAS.parent?esc(BAS.parent):`Wichtige Wörter zum Lesen und Schreiben. Pro Tag kommen bis zu ${BASIS_NEW} neue dazu, zusätzlich zu den Buch-Lektionen.`} Noch nicht angefangen: ${open}.`:BAS.kid?esc(BAS.kid):`Die wichtigsten Wörter zum Lesen und Schreiben. Jeden Tag kommen ${BASIS_NEW} neue in deine Runde.`}</p>
     ${parts.map(p=>`${p.sec?`<div class="eyebrow">${esc(p.sec)}</div>`:""}${p.rows.join("")}`).join("")}
     ${LEGEND}
   </section>`;
@@ -734,7 +753,7 @@ function basisCard(parent){
 
 const flame = n=>`<span class="flame" aria-label="${n} Tage Lernserie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.6 3.2-1.2 5-2.9 6.9C7.4 10.8 6 12.7 6 15.3 6 18.9 8.7 22 12 22s6-2.8 6-6.5c0-2.4-1.1-4.2-2.3-5.6-.2 1.5-.9 2.7-2 3.3.4-3.6-.6-7.6-1.7-11.2z"/></svg>${n}</span>`;
 function migrateCard(){
-  if(LANG!=="en"||S.log.length||S.migrateHidden) return "";
+  if(LANG!=="en"||S.log.length||S.migrateHidden||PROF.noMigrate) return "";
   return `<section class="card"><h3>Lernstand aus dem alten Trainer übernehmen</h3>
     <p class="small muted">Im alten Trainer: Eltern → Einstellungen → „Sicherungsdatei speichern“ → „In Dateien sichern“. Dann hier die Datei auswählen.</p>
     <div class="row"><label class="btn primary">Sicherungsdatei auswählen<input type="file" accept=".json,application/json,text/plain" data-file="migrate" hidden></label><button class="btn ghost" data-act="migrate-hide">Neu anfangen</button></div>
@@ -773,7 +792,7 @@ async function syncLessons(){
       if(!ex){S.words.push(Object.assign({id:w.id,lesson:L.id,src:"buch",created:Date.now()},f));added++;changed=true}
       else if(ex.src==="buch"&&!ex.edited&&JSON.stringify(K.map(k=>ex[k]??null))!==JSON.stringify(K.map(k=>f[k]??null))){Object.assign(ex,f);if(!f.forms)delete ex.forms;changed=true}
     }
-    if(added){const nm=isBasis(L.id)?"Grundwortschatz":les.name;const nx=news.find(x=>x.name===nm);if(nx)nx.n+=added;else news.push({name:nm,n:added})}
+    if(added){const nm=isBasis(L.id)?(BAS.title||"Grundwortschatz"):les.name;const nx=news.find(x=>x.name===nm);if(nx)nx.n+=added;else news.push({name:nm,n:added})}
   }
   if(S.lessons.some(l=>l.id==="l_demo")){
     const demo=S.words.filter(w=>w.lesson==="l_demo");
@@ -1099,8 +1118,8 @@ function countLabel(){
 function pSettings(){
   const armedR=ui.confirm==="reset", armedB=ui.confirm==="restore";
   return `<section class="card"><h3>Lernrunde</h3>
-    <label class="f">Übungen pro Tag<select class="in" data-change="perday">${[10,15,20,30,40].map(n=>`<option ${S.perDay===n?"selected":""}>${n}</option>`).join("")}</select></label>
-    <p class="small muted">Jede Runde beginnt mit bis zu ${NEW_PER_ROUND} neuen Wörtern aus dem Buch (in Buchreihenfolge), danach kommt die Wiederholung. Zusätzlich kommen pro Tag bis zu ${BASIS_NEW} neue Wörter aus dem Grundwortschatz.</p>
+    <label class="f">Übungen pro Tag<select class="in" data-change="perday">${[10,15,20,30,40].concat(S.perDay).filter((n,i,a)=>a.indexOf(n)===i).sort((a,b)=>a-b).map(n=>`<option ${S.perDay===n?"selected":""}>${n}</option>`).join("")}</select></label>
+    <p class="small muted">Jede Runde beginnt mit bis zu ${NEW_PER_ROUND} neuen Wörtern aus dem Buch (in Buchreihenfolge), danach kommt die Wiederholung. Zusätzlich kommen pro Tag bis zu ${BASIS_NEW} neue Wörter aus dem Bereich „${esc(BAS.title||"Grundwortschatz")}“.</p>
   </section>
   <section class="card"><h3>Profil</h3><p class="small muted">Dieses iPad ist für ${esc(PROF.name)} eingerichtet. Beim Abmelden bleibt der Lernstand gespeichert. Danach fragt die App wieder nach dem Code.</p>
     <button class="btn ${ui.confirm==="logout"?"danger armed":""}" data-act="logout">${ui.confirm==="logout"?"Wirklich abmelden?":"Abmelden"}</button></section>
@@ -1239,7 +1258,7 @@ function vTestSetup(){
   <h1>Vokabeltest</h1>
   <p class="muted">Wähle die Buchseiten aus. Der Test wird danach sofort korrigiert. Er verändert deine Karteikarten nicht.</p>
   <section class="card">
-    <div class="stack">${ls.map((l,i)=>`${isBasis(l.id)&&!isBasis((ls[i-1]||{}).id)?`<div class="eyebrow" style="margin-top:8px">Grundwortschatz</div>`:""}<label class="chk"><input type="checkbox" data-tsel="${l.id}" ${sel.includes(l.id)?"checked":""}> <span>${esc(l.name)}</span></label>`).join("")||`<p class="muted">Noch keine Lektionen.</p>`}</div>
+    <div class="stack">${ls.map((l,i)=>`${isBasis(l.id)&&!isBasis((ls[i-1]||{}).id)?`<div class="eyebrow" style="margin-top:8px">${esc(BAS.title||"Grundwortschatz")}</div>`:""}<label class="chk"><input type="checkbox" data-tsel="${l.id}" ${sel.includes(l.id)?"checked":""}> <span>${esc(l.name)}</span></label>`).join("")||`<p class="muted">Noch keine Lektionen.</p>`}</div>
     <p class="small muted">${n} Wörter ausgewählt${n&&n<6?" – mindestens 6 nötig":""}</p>
     <button class="btn primary wide" data-act="test-start" ${n>=6?"":"disabled"}>Test starten</button>
   </section>
@@ -1304,7 +1323,7 @@ function pTests(){
     <button class="btn ${ui.confirm==="tst-del"?"danger armed":""}" data-act="tst-del" data-id="${t.id}">${ui.confirm==="tst-del"?"Wirklich löschen?":"Test löschen"}</button>`}
   return `<section class="card"><h3>Vokabeltests</h3>${ts.length?ts.map(t=>`<button class="btn ghost wide rowbtn" data-act="ptest" data-id="${t.id}"><span>${new Date(t.t).toLocaleDateString("de-DE")} · ${esc(t.lessons.join(", "))}${t.open?` · <b>${t.open} prüfen</b>`:""}</span><b class="tnum">${t.score}/${t.max} · ${note(t.score,t.max)}</b></button>`).join(""):`<p class="muted">Noch keine Tests geschrieben.</p>`}</section>
   <section class="card"><h3>Test zum Ausdrucken</h3><p class="small muted">Buchseiten wählen. Du bekommst ein Testblatt und ein Lösungsblatt in Schwarz-Weiß.</p>
-    <div class="stack">${testLessons().map((l,i,ls)=>`${isBasis(l.id)&&!isBasis((ls[i-1]||{}).id)?`<div class="eyebrow" style="margin-top:8px">Grundwortschatz</div>`:""}<label class="chk"><input type="checkbox" data-tsel="${l.id}" ${(ui.testSel||[]).includes(l.id)?"checked":""}> <span>${esc(l.name)}</span></label>`).join("")}</div>
+    <div class="stack">${testLessons().map((l,i,ls)=>`${isBasis(l.id)&&!isBasis((ls[i-1]||{}).id)?`<div class="eyebrow" style="margin-top:8px">${esc(BAS.title||"Grundwortschatz")}</div>`:""}<label class="chk"><input type="checkbox" data-tsel="${l.id}" ${(ui.testSel||[]).includes(l.id)?"checked":""}> <span>${esc(l.name)}</span></label>`).join("")}</div>
     <button class="btn primary wide" data-act="print-make" ${S.words.filter(w=>(ui.testSel||[]).includes(w.lesson)&&w.de&&w.en).length>=6?"":"disabled"}>Druckversion erstellen</button></section>
   <section class="card"><h3>Notenschlüssel</h3><p class="small muted">Prozent der Punkte, ab denen eine Stufe gilt. Darunter: ne (Erwartungen nicht erfüllt).</p>
     <div class="grid2">${scale().map((x,i)=>`<label class="f">${GRADES[i][0]} (${GRADES[i][1]}) ab %<input id="sc-${i}" class="in" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="${x}"></label>`).join("")}</div>

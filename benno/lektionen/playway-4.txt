@@ -1,0 +1,221 @@
+# Lektion: Playway 4 – Pets and other animals (S. 2–4)
+pet ; das Haustier ; Have you got a pet? ; Hast du ein Haustier?
+animal ; das Tier ; The elephant is a big animal. ; Der Elefant ist ein großes Tier.
+dog ; der Hund ; My dog is brown. ; Mein Hund ist braun.
+cat ; die Katze ; The cat is black and white. ; Die Katze ist schwarz und weiß.
+rabbit ; das Kaninchen ; I've got a rabbit. ; Ich habe ein Kaninchen.
+hamster ; der Hamster ; My hamster is small. ; Mein Hamster ist klein.
+mouse ; die Maus ; There's a mouse. ; Da ist eine Maus.
+guinea pig ; das Meerschweinchen ; We've got a guinea pig. ; Wir haben ein Meerschweinchen.
+budgie ; der Wellensittich ; The budgie is green. ; Der Wellensittich ist grün.
+fish ; der Fisch ; I've got two fish. ; Ich habe zwei Fische.
+tortoise ; die Schildkröte ; The tortoise is slow. ; Die Schildkröte ist langsam.
+snake ; die Schlange ; What is it? It's a snake. ; Was ist das? Es ist eine Schlange.
+spider ; die Spinne ; My brother has got two spiders. ; Mein Bruder hat zwei Spinnen.
+pony ; das Pony ; She has got a pony. ; Sie hat ein Pony.
+Have you got a pet? ; Hast du ein Haustier? ; Have you got a pet? Yes, I have. ; Hast du ein Haustier? Ja.
+I've got a dog. / I have got a dog. ; Ich habe einen Hund. ; I've got a dog and a cat. ; Ich habe einen Hund und eine Katze.
+No, I haven't got a pet. / No, I have not got a pet. ; Nein, ich habe kein Haustier. ; No, I haven't got a pet. ; Nein, ich habe kein Haustier.
+What is it? ; Was ist das? ; What is it? It's a mouse. ; Was ist das? Es ist eine Maus.
+
+# Lektion: Playway 4 – In town (S. 5–7)
+town ; die Stadt ; I live in a small town. ; Ich wohne in einer kleinen Stadt.
+zoo ; der Zoo ; We go to the zoo on Sunday. ; Wir gehen am Sonntag in den Zoo.
+museum ; das Museum ; The museum is big. ; Das Museum ist groß.
+supermarket ; der Supermarkt ; Mum is at the supermarket. ; Mama ist im Supermarkt.
+post office ; die Post ; The post office is next to the bank. ; Die Post ist neben der Bank.
+sweet shop ; der Süßwarenladen ; I buy sweets at the sweet shop. ; Ich kaufe Süßigkeiten im Süßwarenladen.
+playground ; der Spielplatz ; The children are at the playground. ; Die Kinder sind auf dem Spielplatz.
+train station ; der Bahnhof ; The train station is opposite the hotel. ; Der Bahnhof ist gegenüber vom Hotel.
+bus stop ; die Bushaltestelle ; Wait at the bus stop. ; Warte an der Bushaltestelle.
+restaurant ; das Restaurant ; We eat at a restaurant. ; Wir essen in einem Restaurant.
+swimming pool ; das Schwimmbad ; I swim at the swimming pool. ; Ich schwimme im Schwimmbad.
+library ; die Bücherei ; I get books from the library. ; Ich hole Bücher aus der Bücherei.
+cinema ; das Kino ; Where's the cinema? ; Wo ist das Kino?
+hospital ; das Krankenhaus ; The hospital is opposite the sweet shop. ; Das Krankenhaus ist gegenüber vom Süßwarenladen.
+next to ; neben ; The library is next to the bus stop. ; Die Bücherei ist neben der Bushaltestelle.
+between ; zwischen ; The post office is between the station and the restaurant. ; Die Post ist zwischen dem Bahnhof und dem Restaurant.
+behind ; hinter ; The tree is behind the house. ; Der Baum ist hinter dem Haus.
+in front of ; vor ; The yellow car is in front of the restaurant. ; Das gelbe Auto steht vor dem Restaurant.
+opposite ; gegenüber ; The zoo is opposite the museum. ; Der Zoo ist gegenüber vom Museum.
+go straight on ; geh geradeaus ; Go straight on. ; Geh geradeaus.
+turn left ; bieg links ab ; Turn left at the post office. ; Bieg an der Post links ab.
+turn right ; bieg rechts ab ; Then turn right. ; Dann bieg rechts ab.
+go past ; geh vorbei an ; Go past the supermarket. ; Geh am Supermarkt vorbei.
+Where's the zoo? / Where is the zoo? ; Wo ist der Zoo? ; Where's the zoo? ; Wo ist der Zoo?
+It's in front of you. / It is in front of you. ; Es ist vor dir. ; Turn right. The cinema is in front of you. ; Bieg rechts ab. Das Kino ist vor dir.
+
+# Lektion: Playway 4 – Birthdays (S. 8–10)
+birthday ; der Geburtstag ; Happy birthday! ; Alles Gute zum Geburtstag!
+When is your birthday? ; Wann hast du Geburtstag? ; When is your birthday? ; Wann hast du Geburtstag?
+My birthday is in May. ; Ich habe im Mai Geburtstag. ; My birthday is in May. ; Ich habe im Mai Geburtstag.
+January ; Januar ; My birthday is in January. ; Ich habe im Januar Geburtstag.
+February ; Februar ; February is cold. ; Der Februar ist kalt.
+March ; März ; In March the birds come back. ; Im März kommen die Vögel zurück.
+April ; April ; It often rains in April. ; Im April regnet es oft.
+May ; Mai ; In May the flowers are beautiful. ; Im Mai sind die Blumen schön.
+June ; Juni ; In June it's warm. ; Im Juni ist es warm.
+July ; Juli ; We go to the beach in July. ; Im Juli fahren wir an den Strand.
+August ; August ; In August it's hot. ; Im August ist es heiß.
+September ; September ; School starts in September. ; Im September fängt die Schule an.
+October ; Oktober ; In October the leaves fall. ; Im Oktober fallen die Blätter.
+November ; November ; November is grey. ; Der November ist grau.
+December ; Dezember ; Christmas is in December. ; Weihnachten ist im Dezember.
+spring ; der Frühling ; Is your birthday in spring? ; Hast du im Frühling Geburtstag?
+summer ; der Sommer ; I love summer. ; Ich liebe den Sommer.
+autumn ; der Herbst ; Is your birthday in autumn? ; Hast du im Herbst Geburtstag?
+winter ; der Winter ; My birthday is in winter. ; Ich habe im Winter Geburtstag.
+party ; die Party, die Feier ; My birthday party is on Saturday. ; Meine Geburtstagsparty ist am Samstag.
+Come to my party! ; Komm zu meiner Party! ; Come to my party on Sunday! ; Komm am Sonntag zu meiner Party!
+to bring ; mitbringen ; Please bring a football. ; Bitte bring einen Fußball mit.
+cake ; der Kuchen ; My dad makes the birthday cake. ; Mein Papa backt den Geburtstagskuchen.
+ice cream ; das Eis ; My friends bring ice cream. ; Meine Freunde bringen Eis mit.
+sandwich ; das Sandwich, das belegte Brot ; There are sandwiches on the table. ; Auf dem Tisch liegen Sandwiches.
+banana ; die Banane ; I like bananas. ; Ich mag Bananen.
+orange ; die Orange ; Bring some oranges. ; Bring ein paar Orangen mit.
+orange juice ; der Orangensaft ; Can I have orange juice, please? ; Kann ich bitte Orangensaft haben?
+apple juice ; der Apfelsaft ; I drink apple juice. ; Ich trinke Apfelsaft.
+lemonade ; die Limonade ; There's cake, lemonade and pizza. ; Es gibt Kuchen, Limonade und Pizza.
+
+# Lektion: Playway 4 – Shopping (S. 11–13)
+ten ; zehn ; Ten apples, please. ; Zehn Äpfel, bitte.
+twenty ; zwanzig ; The T-shirt is twenty pounds. ; Das T-Shirt kostet zwanzig Pfund.
+thirty ; dreißig ; There are thirty children in my class. ; In meiner Klasse sind dreißig Kinder.
+forty ; vierzig ; My mum is forty. ; Meine Mama ist vierzig.
+fifty ; fünfzig ; The trainers are fifty pounds. ; Die Turnschuhe kosten fünfzig Pfund.
+sixty ; sechzig ; Sixty minutes are one hour. ; Sechzig Minuten sind eine Stunde.
+seventy ; siebzig ; It's seventy pence. ; Es kostet siebzig Pence.
+eighty ; achtzig ; They're eighty pence. ; Sie kosten achtzig Pence.
+ninety ; neunzig ; My grandpa is ninety. ; Mein Opa ist neunzig.
+a hundred / one hundred ; hundert ; I can count to a hundred. ; Ich kann bis hundert zählen.
+How much is the book? ; Wie viel kostet das Buch? ; How much is the book? ; Wie viel kostet das Buch?
+How much are the sweets? ; Wie viel kosten die Süßigkeiten? ; How much are the sweets? ; Wie viel kosten die Süßigkeiten?
+It's ten pounds. / It is ten pounds. ; Es kostet zehn Pfund. ; It's ten pounds. ; Es kostet zehn Pfund.
+They're eighty pence. / They are eighty pence. ; Sie kosten achtzig Pence. ; They're eighty pence. ; Sie kosten achtzig Pence.
+pound ; das Pfund (Geld) ; The book is ten pounds. ; Das Buch kostet zehn Pfund.
+sweets ; die Süßigkeiten ; I like sweets. ; Ich mag Süßigkeiten.
+pencil ; der Bleistift ; How much is the pencil? ; Wie viel kostet der Bleistift?
+book ; das Buch ; This is my favourite book. ; Das ist mein Lieblingsbuch.
+pullover ; der Pullover ; The pullover is orange. ; Der Pullover ist orange.
+T-shirt ; das T-Shirt ; I've got a yellow T-shirt. ; Ich habe ein gelbes T-Shirt.
+jeans ; die Jeans ; My jeans are blue. ; Meine Jeans ist blau.
+trainers ; die Turnschuhe ; I need new trainers. ; Ich brauche neue Turnschuhe.
+shoes ; die Schuhe ; The shoes are sixty-five pounds. ; Die Schuhe kosten fünfundsechzig Pfund.
+boots ; die Stiefel ; The boots are purple. ; Die Stiefel sind lila.
+to go shopping ; einkaufen gehen ; I often go shopping with my mum. ; Ich gehe oft mit meiner Mama einkaufen.
+to buy ; kaufen ; What do you buy? ; Was kaufst du?
+
+# Lektion: Playway 4 – Free time (S. 14–16)
+free time ; die Freizeit ; What do you do in your free time? ; Was machst du in deiner Freizeit?
+to swim ; schwimmen ; I can swim. ; Ich kann schwimmen.
+to cook ; kochen ; My dad often cooks dinner. ; Mein Papa kocht oft das Abendessen.
+to dance ; tanzen ; The boy likes to dance. ; Der Junge tanzt gern.
+to skate ; Inliner fahren, skaten ; The girl likes to skate. ; Das Mädchen skatet gern.
+to ski ; Ski fahren ; Can you ski? Yes, I can. ; Kannst du Ski fahren? Ja.
+to sail a boat ; segeln ; My sister can sail a boat. ; Meine Schwester kann segeln.
+to ride a bike ; Fahrrad fahren ; The girl rides a bike. ; Das Mädchen fährt Fahrrad.
+to play football ; Fußball spielen ; The girls play football. ; Die Mädchen spielen Fußball.
+to play volleyball ; Volleyball spielen ; My brother can't play volleyball. ; Mein Bruder kann nicht Volleyball spielen.
+to play the saxophone ; Saxofon spielen ; He plays the saxophone. ; Er spielt Saxofon.
+to play the piano ; Klavier spielen ; I play the piano every day. ; Ich spiele jeden Tag Klavier.
+to feed the ducks ; die Enten füttern ; The boy feeds the ducks. ; Der Junge füttert die Enten.
+Can you swim? ; Kannst du schwimmen? ; Can you swim? ; Kannst du schwimmen?
+Yes, I can. ; Ja, ich kann es. ; Can you ski? Yes, I can. ; Kannst du Ski fahren? Ja.
+No, I can't. / No, I cannot. ; Nein, ich kann es nicht. ; Can you dance? No, I can't. ; Kannst du tanzen? Nein.
+Are you good at it? ; Bist du gut darin? ; Are you good at it? No, not really. ; Bist du gut darin? Nein, nicht wirklich.
+No, not really. ; Nein, nicht wirklich. ; Are you good at football? No, not really. ; Bist du gut im Fußball? Nein, nicht wirklich.
+every day ; jeden Tag ; I read every day. ; Ich lese jeden Tag.
+often ; oft ; I often ride my bike. ; Ich fahre oft Fahrrad.
+
+# Lektion: Playway 4 – Feelings (S. 17–19)
+feelings ; die Gefühle ; How are you today? ; Wie geht es dir heute?
+happy ; glücklich, froh ; Dogs make me happy. ; Hunde machen mich glücklich.
+sad ; traurig ; Maddy is sad. ; Maddy ist traurig.
+angry ; wütend, böse ; They're very angry. ; Sie sind sehr wütend.
+tired ; müde ; I'm often tired in the morning. ; Morgens bin ich oft müde.
+scared ; ängstlich, verängstigt ; Is she scared of spiders? ; Hat sie Angst vor Spinnen?
+nervous ; nervös, aufgeregt ; The maths test makes her nervous. ; Der Mathetest macht sie nervös.
+bored ; gelangweilt ; Are they bored? ; Langweilen sie sich?
+Are you happy? ; Bist du glücklich? ; Are you happy? Yes, I am. ; Bist du glücklich? Ja.
+Yes, I am. ; Ja (, bin ich). ; Are you tired? Yes, I am. ; Bist du müde? Ja.
+Is she angry? ; Ist sie wütend? ; Is she angry? No, she's not. ; Ist sie wütend? Nein.
+No, she's not. / No, she is not. / No, she isn't. ; Nein (, ist sie nicht). ; Is she sad? No, she's not. ; Ist sie traurig? Nein.
+Are they scared? ; Haben sie Angst? ; Are they scared? Yes, they are. ; Haben sie Angst? Ja.
+Yes, they are. ; Ja (, sind sie). ; Are they bored? Yes, they are. ; Langweilen sie sich? Ja.
+
+# Lektion: Playway 4 – Time (S. 20–22)
+time ; die Uhrzeit, die Zeit ; What's the time? ; Wie spät ist es?
+What's the time? / What is the time? ; Wie spät ist es? ; What's the time? It's three o'clock. ; Wie spät ist es? Es ist drei Uhr.
+It's eight o'clock. / It is eight o'clock. ; Es ist acht Uhr. ; It's eight o'clock. ; Es ist acht Uhr.
+quarter past ; Viertel nach ; It's quarter past three. ; Es ist Viertel nach drei.
+half past ; halb (30 Minuten nach) ; It's half past three. ; Es ist halb vier.
+quarter to ; Viertel vor ; It's quarter to four. ; Es ist Viertel vor vier.
+clock ; die Uhr ; The clock is on the wall. ; Die Uhr hängt an der Wand.
+I get up at seven o'clock. ; Ich stehe um sieben Uhr auf. ; I get up at seven o'clock. ; Ich stehe um sieben Uhr auf.
+I go to school at quarter to eight. ; Ich gehe um Viertel vor acht zur Schule. ; I go to school at quarter to eight. ; Ich gehe um Viertel vor acht zur Schule.
+I come home at one o'clock. ; Ich komme um ein Uhr nach Hause. ; I come home at one o'clock. ; Ich komme um ein Uhr nach Hause.
+I go to bed at eight o'clock. ; Ich gehe um acht Uhr ins Bett. ; I go to bed at eight o'clock. ; Ich gehe um acht Uhr ins Bett.
+morning ; der Morgen ; I'm tired in the morning. ; Morgens bin ich müde.
+afternoon ; der Nachmittag ; I play football in the afternoon. ; Nachmittags spiele ich Fußball.
+evening ; der Abend ; We watch TV in the evening. ; Abends sehen wir fern.
+
+# Lektion: Playway 4 – At home (S. 23–25)
+home ; das Zuhause ; I'm at home. ; Ich bin zu Hause.
+house ; das Haus ; Our house is next to the playground. ; Unser Haus ist neben dem Spielplatz.
+kitchen ; die Küche ; Mum is in the kitchen. ; Mama ist in der Küche.
+living room ; das Wohnzimmer ; The sofa is in the living room. ; Das Sofa steht im Wohnzimmer.
+bedroom ; das Schlafzimmer ; My bedroom is small. ; Mein Schlafzimmer ist klein.
+bathroom ; das Badezimmer ; The bathroom is upstairs. ; Das Badezimmer ist oben.
+hall ; der Flur ; My shoes are in the hall. ; Meine Schuhe sind im Flur.
+attic ; der Dachboden ; There are old toys in the attic. ; Auf dem Dachboden ist altes Spielzeug.
+stairs ; die Treppe ; The cat sits on the stairs. ; Die Katze sitzt auf der Treppe.
+floor ; der Fußboden ; The socks are on the floor. ; Die Socken liegen auf dem Boden.
+sofa ; das Sofa ; The T-shirt is on the sofa. ; Das T-Shirt liegt auf dem Sofa.
+bed ; das Bett ; The books are on the bed. ; Die Bücher liegen auf dem Bett.
+table ; der Tisch ; The cake is on the table. ; Der Kuchen steht auf dem Tisch.
+lamp ; die Lampe ; The lamp is next to the bed. ; Die Lampe steht neben dem Bett.
+wardrobe ; der Kleiderschrank ; My clothes are in the wardrobe. ; Meine Kleidung ist im Kleiderschrank.
+washbasin ; das Waschbecken ; The washbasin is in the bathroom. ; Das Waschbecken ist im Badezimmer.
+desk ; der Schreibtisch ; My pullover is on the desk. ; Mein Pullover liegt auf dem Schreibtisch.
+schoolbag ; die Schultasche ; The schoolbag is in front of the wardrobe. ; Die Schultasche steht vor dem Kleiderschrank.
+socks ; die Socken ; My socks are red. ; Meine Socken sind rot.
+on ; auf ; The book is on the table. ; Das Buch liegt auf dem Tisch.
+under ; unter ; My cat is under the bed. ; Meine Katze ist unter dem Bett.
+in ; in ; The football is in the box. ; Der Fußball ist in der Kiste.
+
+# Lektion: Playway 4 – Food and drink (S. 26–28)
+food ; das Essen ; I like Italian food. ; Ich mag italienisches Essen.
+drink ; das Getränk ; What would you like to drink? ; Was möchtest du trinken?
+What would you like to eat? ; Was möchtest du essen? ; What would you like to eat? ; Was möchtest du essen?
+I'd like the steak, please. / I would like the steak, please. ; Ich hätte gern das Steak, bitte. ; I'd like the steak, please. ; Ich hätte gern das Steak, bitte.
+mixed salad ; der gemischte Salat ; I'd like a mixed salad, please. ; Ich hätte gern einen gemischten Salat, bitte.
+soup ; die Suppe ; My favourite starter is chicken soup. ; Meine Lieblingsvorspeise ist Hühnersuppe.
+sausages ; die Würstchen ; I'd like sausages and a lemonade. ; Ich hätte gern Würstchen und eine Limonade.
+chicken ; das Hähnchen ; I'd like the chicken with chips, please. ; Ich hätte gern das Hähnchen mit Pommes, bitte.
+chips ; die Pommes frites ; Chips are my favourite food. ; Pommes sind mein Lieblingsessen.
+hamburger ; der Hamburger ; I'd like a hamburger, please. ; Ich hätte gern einen Hamburger, bitte.
+steak ; das Steak ; Dad likes steak. ; Papa mag Steak.
+pizza ; die Pizza ; We often eat pizza. ; Wir essen oft Pizza.
+spaghetti ; die Spaghetti ; I really like spaghetti for dinner. ; Ich esse wirklich gern Spaghetti zum Abendessen.
+rice ; der Reis ; We have rice with chicken. ; Wir essen Reis mit Hähnchen.
+beans ; die Bohnen ; I don't like beans. ; Ich mag keine Bohnen.
+peas ; die Erbsen ; Peas are green. ; Erbsen sind grün.
+cheese ; der Käse ; I like cheese. ; Ich mag Käse.
+nuts ; die Nüsse ; The squirrel eats nuts. ; Das Eichhörnchen frisst Nüsse.
+pie ; die Pastete, der gedeckte Kuchen ; Grandma makes a pie. ; Oma macht eine Pastete.
+apple pie ; der Apfelkuchen ; Apple pie is my favourite dessert. ; Apfelkuchen ist mein Lieblingsnachtisch.
+fruit salad ; der Obstsalat ; I'd like a fruit salad, please. ; Ich hätte gern einen Obstsalat, bitte.
+cheese cake ; der Käsekuchen ; Mum makes a cheese cake. ; Mama backt einen Käsekuchen.
+chocolate ; die Schokolade ; I love chocolate. ; Ich liebe Schokolade.
+yoghurt ; der Joghurt ; I never have yoghurt for breakfast. ; Ich esse nie Joghurt zum Frühstück.
+coffee ; der Kaffee ; I'd like a coffee and a cake, please. ; Ich hätte gern einen Kaffee und einen Kuchen, bitte.
+tea ; der Tee ; Grandpa drinks tea. ; Opa trinkt Tee.
+cola ; die Cola ; Can I have a cola, please? ; Kann ich bitte eine Cola haben?
+mineral water ; das Mineralwasser ; I'd like a mineral water, please. ; Ich hätte gern ein Mineralwasser, bitte.
+breakfast ; das Frühstück ; I have bread for breakfast. ; Ich esse Brot zum Frühstück.
+dinner ; das Abendessen ; We have dinner at six. ; Wir essen um sechs zu Abend.
+starter ; die Vorspeise ; My favourite starter is soup. ; Meine Lieblingsvorspeise ist Suppe.
+main course ; das Hauptgericht ; Fish is my main course. ; Fisch ist mein Hauptgericht.
+dessert ; der Nachtisch ; I often have ice cream for dessert. ; Ich esse oft Eis zum Nachtisch.
+sometimes ; manchmal ; We sometimes go to a restaurant. ; Manchmal gehen wir in ein Restaurant.
+never ; nie ; I never drink coffee. ; Ich trinke nie Kaffee.

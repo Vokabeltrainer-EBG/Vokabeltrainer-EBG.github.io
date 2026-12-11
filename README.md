@@ -44,3 +44,9 @@ Mehrere richtige Antworten mit `/`. Das Zielwort muss wörtlich im englischen Sa
 - `grammatik/themen.txt` → `python3 tools/build_extras.py` → `grammatik/themen.json`. Welche Themen ein Kind sieht: `PROFILES.<kind>.gram` in `src/app.html` (Reihenfolge = Anzeige).
 - `<kind>/schreiben.txt` (Stufen 1–5 mit Aufgaben, Tipps, Satzanfängen, Beispieltext) → `<kind>/schreiben.json`.
 - Texte schreibt das Kind auf Papier und schickt ein Foto. Korrekturblatt: JSON anlegen und `python3 tools/korrekturblatt.py korrektur.json korrekturblatt.pdf` (Format im Kopf der Datei). Kindertexte nie ins Repository legen (öffentlich).
+
+## Benno (Code `benno`, Klasse 4, Playway 4)
+- Profil mit vereinfachten Übungen: Karteikarte, Multiple Choice, Paare, Hören & Schreiben, Eintippen (die beiden letzten erst, wenn ein Wort in den leichten Modi sitzt).
+- Pro Runde 4 neue Playway-Wörter, dazu 2 pro Tag aus „Fit für Klasse 5“ (`benno/lektionen/basis.txt`); sind alle Playway-Wörter angefangen, füllt „Fit für Klasse 5“ auf.
+- Kein Vokabeltest, keine Grammatik/Texte, nur Englisch. Farbe Blau, Icon `icon-benno.png`.
+- In Satzbausteinen wie „I am …“ werden die Pünktchen beim Eintippen ignoriert.

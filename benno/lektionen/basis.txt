@@ -1,0 +1,183 @@
+# Lektion: Basis – Über mich
+Hello! / Hi! ; Hallo! ; Hello! I'm Benno. ; Hallo! Ich bin Benno.
+Goodbye! / Bye! ; Tschüss!, Auf Wiedersehen! ; Goodbye! See you tomorrow. ; Tschüss! Bis morgen.
+What's your name? / What is your name? ; Wie heißt du? ; What's your name? My name is Ben. ; Wie heißt du? Ich heiße Ben.
+My name is Ben. / I'm Ben. / I am Ben. ; Ich heiße Ben. ; My name is Ben. ; Ich heiße Ben.
+How old are you? ; Wie alt bist du? ; How old are you? I'm ten. ; Wie alt bist du? Ich bin zehn.
+I'm ten years old. / I am ten years old. / I'm ten. ; Ich bin zehn Jahre alt. ; I'm ten years old. ; Ich bin zehn Jahre alt.
+Where do you live? ; Wo wohnst du? ; Where do you live? I live in Hameln. ; Wo wohnst du? Ich wohne in Hameln.
+I live in a small town. ; Ich wohne in einer kleinen Stadt. ; I live in a small town with my family. ; Ich wohne mit meiner Familie in einer kleinen Stadt.
+How are you? ; Wie geht es dir? ; How are you? I'm fine, thank you. ; Wie geht es dir? Mir geht es gut, danke.
+I'm fine, thank you. / I am fine, thank you. ; Mir geht es gut, danke. ; I'm fine, thank you. And you? ; Mir geht es gut, danke. Und dir?
+Nice to meet you. ; Schön, dich kennenzulernen. ; Hello, Tom. Nice to meet you. ; Hallo, Tom. Schön, dich kennenzulernen.
+I like … ; Ich mag … ; I like football. ; Ich mag Fußball.
+I don't like … / I do not like … ; Ich mag … nicht. ; I don't like spiders. ; Ich mag keine Spinnen.
+My favourite colour is blue. ; Meine Lieblingsfarbe ist Blau. ; My favourite colour is blue. ; Meine Lieblingsfarbe ist Blau.
+boy ; der Junge ; The boy is nine. ; Der Junge ist neun.
+girl ; das Mädchen ; The girl has got a cat. ; Das Mädchen hat eine Katze.
+friend ; der Freund, die Freundin ; Tom is my best friend. ; Tom ist mein bester Freund.
+please ; bitte ; Can I have a pencil, please? ; Kann ich bitte einen Bleistift haben?
+thank you / thanks ; danke ; Thank you for the present. ; Danke für das Geschenk.
+yes ; ja ; Yes, I can. ; Ja, ich kann es.
+no ; nein ; No, I haven't. ; Nein, habe ich nicht.
+
+# Lektion: Basis – Zahlen 1–20
+one ; eins ; I've got one sister. ; Ich habe eine Schwester.
+two ; zwei ; I've got two cats. ; Ich habe zwei Katzen.
+three ; drei ; Three boys play football. ; Drei Jungen spielen Fußball.
+four ; vier ; A dog has got four legs. ; Ein Hund hat vier Beine.
+five ; fünf ; I've got five fingers on one hand. ; Ich habe fünf Finger an einer Hand.
+six ; sechs ; My brother is six. ; Mein Bruder ist sechs.
+seven ; sieben ; A week has got seven days. ; Eine Woche hat sieben Tage.
+eight ; acht ; A spider has got eight legs. ; Eine Spinne hat acht Beine.
+nine ; neun ; I'm nine years old. ; Ich bin neun Jahre alt.
+ten ; zehn ; I can count to ten. ; Ich kann bis zehn zählen.
+eleven ; elf ; A football team has got eleven players. ; Eine Fußballmannschaft hat elf Spieler.
+twelve ; zwölf ; A year has got twelve months. ; Ein Jahr hat zwölf Monate.
+thirteen ; dreizehn ; My cousin is thirteen. ; Mein Cousin ist dreizehn.
+fourteen ; vierzehn ; There are fourteen girls in my class. ; In meiner Klasse sind vierzehn Mädchen.
+fifteen ; fünfzehn ; The bus comes in fifteen minutes. ; Der Bus kommt in fünfzehn Minuten.
+sixteen ; sechzehn ; My sister is sixteen. ; Meine Schwester ist sechzehn.
+seventeen ; siebzehn ; Page seventeen, please. ; Seite siebzehn, bitte.
+eighteen ; achtzehn ; There are eighteen books on the shelf. ; Im Regal stehen achtzehn Bücher.
+nineteen ; neunzehn ; The pencil is nineteen pence. ; Der Bleistift kostet neunzehn Pence.
+twenty ; zwanzig ; I can count to twenty. ; Ich kann bis zwanzig zählen.
+
+# Lektion: Basis – Farben
+colour ; die Farbe ; What colour is your bike? ; Welche Farbe hat dein Fahrrad?
+red ; rot ; My bike is red. ; Mein Fahrrad ist rot.
+blue ; blau ; The sky is blue. ; Der Himmel ist blau.
+green ; grün ; The grass is green. ; Das Gras ist grün.
+yellow ; gelb ; The banana is yellow. ; Die Banane ist gelb.
+orange ; orange ; My T-shirt is orange. ; Mein T-Shirt ist orange.
+pink ; rosa, pink ; Her bag is pink. ; Ihre Tasche ist rosa.
+purple ; lila ; The flowers are purple. ; Die Blumen sind lila.
+brown ; braun ; My dog is brown. ; Mein Hund ist braun.
+black ; schwarz ; The cat is black. ; Die Katze ist schwarz.
+white ; weiß ; The snow is white. ; Der Schnee ist weiß.
+grey ; grau ; The mouse is grey. ; Die Maus ist grau.
+
+# Lektion: Basis – Wochentage
+day ; der Tag ; What day is it today? ; Welcher Tag ist heute?
+week ; die Woche ; A week has got seven days. ; Eine Woche hat sieben Tage.
+Monday ; Montag ; On Monday I've got English. ; Am Montag habe ich Englisch.
+Tuesday ; Dienstag ; On Tuesday I go swimming. ; Am Dienstag gehe ich schwimmen.
+Wednesday ; Mittwoch ; Wednesday is my favourite day. ; Mittwoch ist mein Lieblingstag.
+Thursday ; Donnerstag ; On Thursday we've got PE. ; Am Donnerstag haben wir Sport.
+Friday ; Freitag ; My party is on Friday. ; Meine Party ist am Freitag.
+Saturday ; Samstag ; On Saturday I play football. ; Am Samstag spiele ich Fußball.
+Sunday ; Sonntag ; Come to my party on Sunday! ; Komm am Sonntag zu meiner Party!
+today ; heute ; Today is Monday. ; Heute ist Montag.
+tomorrow ; morgen ; See you tomorrow! ; Bis morgen!
+weekend ; das Wochenende ; What do you do at the weekend? ; Was machst du am Wochenende?
+
+# Lektion: Basis – Familie
+family ; die Familie ; This is my family. ; Das ist meine Familie.
+mum / mother ; die Mama, die Mutter ; My mum is a teacher. ; Meine Mama ist Lehrerin.
+dad / father ; der Papa, der Vater ; My dad cooks dinner. ; Mein Papa kocht das Abendessen.
+parents ; die Eltern ; My parents are at work. ; Meine Eltern sind bei der Arbeit.
+brother ; der Bruder ; I've got one brother. ; Ich habe einen Bruder.
+sister ; die Schwester ; My sister is six. ; Meine Schwester ist sechs.
+grandma / grandmother ; die Oma, die Großmutter ; My grandma makes a cake. ; Meine Oma backt einen Kuchen.
+grandpa / grandfather ; der Opa, der Großvater ; My grandpa has got a dog. ; Mein Opa hat einen Hund.
+aunt ; die Tante ; My aunt lives in London. ; Meine Tante wohnt in London.
+uncle ; der Onkel ; My uncle plays the guitar. ; Mein Onkel spielt Gitarre.
+cousin ; der Cousin, die Cousine ; My cousin is my best friend. ; Mein Cousin ist mein bester Freund.
+baby ; das Baby ; The baby is sleeping. ; Das Baby schläft.
+
+# Lektion: Basis – Schulsachen
+school ; die Schule ; I go to school by bus. ; Ich fahre mit dem Bus zur Schule.
+teacher ; der Lehrer, die Lehrerin ; Our teacher is nice. ; Unsere Lehrerin ist nett.
+pen ; der Füller, der Stift ; Can I have your pen? ; Kann ich deinen Füller haben?
+rubber ; der Radiergummi ; I need a rubber. ; Ich brauche einen Radiergummi.
+ruler ; das Lineal ; My ruler is green. ; Mein Lineal ist grün.
+pencil case ; das Federmäppchen ; My pencil case is in my schoolbag. ; Mein Federmäppchen ist in meiner Schultasche.
+pencil sharpener ; der Anspitzer ; Where is my pencil sharpener? ; Wo ist mein Anspitzer?
+felt tip ; der Filzstift ; I draw with felt tips. ; Ich male mit Filzstiften.
+glue ; der Klebstoff ; Can I have the glue, please? ; Kann ich bitte den Kleber haben?
+scissors ; die Schere ; The scissors are on the desk. ; Die Schere liegt auf dem Tisch.
+exercise book ; das Heft ; Write it in your exercise book. ; Schreib es in dein Heft.
+board ; die Tafel ; Look at the board. ; Schau an die Tafel.
+classroom ; das Klassenzimmer ; Our classroom is big. ; Unser Klassenzimmer ist groß.
+lesson ; die Unterrichtsstunde ; The English lesson is fun. ; Die Englischstunde macht Spaß.
+homework ; die Hausaufgaben ; I do my homework after lunch. ; Ich mache meine Hausaufgaben nach dem Mittagessen.
+
+# Lektion: Basis – Im Klassenzimmer
+Open your books. ; Öffnet eure Bücher. ; Open your books at page ten. ; Schlagt eure Bücher auf Seite zehn auf.
+Close your books. ; Schließt eure Bücher. ; Close your books, please. ; Schließt bitte eure Bücher.
+Listen. ; Hört zu. ; Listen and repeat. ; Hört zu und sprecht nach.
+Look. ; Schaut. ; Look at the picture. ; Schaut euch das Bild an.
+Read. ; Lest. ; Read the text. ; Lest den Text.
+Write. ; Schreibt. ; Write the words. ; Schreibt die Wörter.
+Sit down, please. ; Setzt euch bitte. ; Sit down, please. ; Setzt euch bitte.
+Stand up, please. ; Steht bitte auf. ; Stand up, please. ; Steht bitte auf.
+Work with a partner. ; Arbeitet mit einem Partner. ; Work with a partner. ; Arbeitet mit einem Partner.
+I don't understand. / I do not understand. ; Ich verstehe das nicht. ; Sorry, I don't understand. ; Entschuldigung, ich verstehe das nicht.
+Can you help me, please? ; Kannst du mir bitte helfen? ; Can you help me, please? ; Können Sie mir bitte helfen?
+Can I go to the toilet, please? ; Darf ich bitte auf die Toilette gehen? ; Can I go to the toilet, please? ; Darf ich bitte auf die Toilette gehen?
+How do you say „Hund“ in English? / How do you say Hund in English? ; Wie sagt man „Hund“ auf Englisch? ; How do you say „Hund“ in English? ; Wie sagt man „Hund“ auf Englisch?
+What does „tortoise“ mean? / What does tortoise mean? ; Was bedeutet „tortoise“? ; What does „tortoise“ mean? ; Was bedeutet „tortoise“?
+Sorry, I'm late. / Sorry, I am late. ; Entschuldigung, ich bin zu spät. ; Sorry, I'm late. ; Entschuldigung, ich bin zu spät.
+I've finished. / I have finished. ; Ich bin fertig. ; I've finished. What can I do now? ; Ich bin fertig. Was kann ich jetzt machen?
+
+# Lektion: Basis – Körper
+body ; der Körper ; This is my body. ; Das ist mein Körper.
+head ; der Kopf ; My head hurts. ; Mein Kopf tut weh.
+hair ; die Haare ; She has got long hair. ; Sie hat lange Haare.
+eye ; das Auge ; I've got blue eyes. ; Ich habe blaue Augen.
+ear ; das Ohr ; The rabbit has got long ears. ; Das Kaninchen hat lange Ohren.
+nose ; die Nase ; The dog has got a black nose. ; Der Hund hat eine schwarze Nase.
+mouth ; der Mund ; Open your mouth. ; Mach den Mund auf.
+tooth / teeth ; der Zahn / die Zähne ; I brush my teeth. ; Ich putze mir die Zähne.
+arm ; der Arm ; My arm hurts. ; Mein Arm tut weh.
+hand ; die Hand ; Put up your hand. ; Melde dich.
+finger ; der Finger ; I've got ten fingers. ; Ich habe zehn Finger.
+leg ; das Bein ; A dog has got four legs. ; Ein Hund hat vier Beine.
+foot / feet ; der Fuß / die Füße ; My feet are cold. ; Meine Füße sind kalt.
+
+# Lektion: Basis – Kleidung
+clothes ; die Kleidung ; My clothes are in the wardrobe. ; Meine Kleidung ist im Kleiderschrank.
+trousers ; die Hose ; My trousers are black. ; Meine Hose ist schwarz.
+dress ; das Kleid ; She has got a red dress. ; Sie hat ein rotes Kleid.
+skirt ; der Rock ; The skirt is blue. ; Der Rock ist blau.
+shirt ; das Hemd ; Dad has got a white shirt. ; Papa hat ein weißes Hemd.
+jacket ; die Jacke ; Put on your jacket. ; Zieh deine Jacke an.
+coat ; der Mantel ; It's cold. Wear a coat. ; Es ist kalt. Trag einen Mantel.
+cap ; die Kappe, die Mütze (mit Schirm) ; I've got a green cap. ; Ich habe eine grüne Kappe.
+hat ; der Hut, die Mütze ; In winter I wear a hat. ; Im Winter trage ich eine Mütze.
+scarf ; der Schal ; My scarf is long. ; Mein Schal ist lang.
+gloves ; die Handschuhe ; My gloves are warm. ; Meine Handschuhe sind warm.
+shorts ; die kurze Hose ; In summer I wear shorts. ; Im Sommer trage ich eine kurze Hose.
+to wear ; tragen (Kleidung) ; I wear jeans every day. ; Ich trage jeden Tag Jeans.
+
+# Lektion: Basis – Wetter
+weather ; das Wetter ; What's the weather like? ; Wie ist das Wetter?
+It's sunny. / It is sunny. ; Es ist sonnig. ; It's sunny today. ; Heute ist es sonnig.
+It's raining. / It is raining. ; Es regnet. ; Take an umbrella. It's raining. ; Nimm einen Schirm mit. Es regnet.
+It's snowing. / It is snowing. ; Es schneit. ; Look! It's snowing. ; Schau! Es schneit.
+It's windy. / It is windy. ; Es ist windig. ; It's windy at the beach. ; Am Strand ist es windig.
+It's cloudy. / It is cloudy. ; Es ist bewölkt. ; It's cloudy and grey. ; Es ist bewölkt und grau.
+hot ; heiß ; It's hot in summer. ; Im Sommer ist es heiß.
+warm ; warm ; It's warm today. ; Heute ist es warm.
+cold ; kalt ; It's cold in winter. ; Im Winter ist es kalt.
+sun ; die Sonne ; The sun is shining. ; Die Sonne scheint.
+rain ; der Regen ; I like the rain. ; Ich mag den Regen.
+snow ; der Schnee ; We play in the snow. ; Wir spielen im Schnee.
+
+# Lektion: Basis – Kleine Sätze
+I am … / I'm … ; Ich bin … ; I'm happy today. ; Ich bin heute glücklich.
+You are … / You're … ; Du bist … ; You're my friend. ; Du bist mein Freund.
+He is … / He's … ; Er ist … ; He's nine years old. ; Er ist neun Jahre alt.
+She is … / She's … ; Sie ist … ; She's my sister. ; Sie ist meine Schwester.
+It is … / It's … ; Es ist … ; It's a big dog. ; Es ist ein großer Hund.
+We are … / We're … ; Wir sind … ; We're in the classroom. ; Wir sind im Klassenzimmer.
+They are … / They're … ; Sie sind … ; They're my friends. ; Sie sind meine Freunde.
+I can … ; Ich kann … ; I can ride a bike. ; Ich kann Fahrrad fahren.
+I can't … / I cannot … ; Ich kann nicht … ; I can't swim. ; Ich kann nicht schwimmen.
+There is … / There's … ; Es gibt … , Da ist … ; There's a cat on the sofa. ; Auf dem Sofa ist eine Katze.
+There are … ; Es gibt … , Da sind … ; There are two dogs in the garden. ; Im Garten sind zwei Hunde.
+He has got … / He's got … ; Er hat … ; He's got a rabbit. ; Er hat ein Kaninchen.
+She has got … / She's got … ; Sie hat … ; She's got long hair. ; Sie hat lange Haare.
+and ; und ; I like cats and dogs. ; Ich mag Katzen und Hunde.
+but ; aber ; I like apples, but I don't like bananas. ; Ich mag Äpfel, aber ich mag keine Bananen.
+or ; oder ; Tea or coffee? ; Tee oder Kaffee?

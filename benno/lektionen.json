@@ -1,0 +1,2687 @@
+{
+ "version": 1,
+ "lessons": [
+  {
+   "id": "basis-ueber-mich",
+   "name": "Basis – Über mich",
+   "words": [
+    {
+     "id": "basis-ueber-mich--hello",
+     "en": "Hello! / Hi!",
+     "de": "Hallo!",
+     "sEn": "Hello! I'm Benno.",
+     "sDe": "Hallo! Ich bin Benno."
+    },
+    {
+     "id": "basis-ueber-mich--goodbye",
+     "en": "Goodbye! / Bye!",
+     "de": "Tschüss!, Auf Wiedersehen!",
+     "sEn": "Goodbye! See you tomorrow.",
+     "sDe": "Tschüss! Bis morgen."
+    },
+    {
+     "id": "basis-ueber-mich--what-s-your-name",
+     "en": "What's your name? / What is your name?",
+     "de": "Wie heißt du?",
+     "sEn": "What's your name? My name is Ben.",
+     "sDe": "Wie heißt du? Ich heiße Ben."
+    },
+    {
+     "id": "basis-ueber-mich--my-name-is-ben",
+     "en": "My name is Ben. / I'm Ben. / I am Ben.",
+     "de": "Ich heiße Ben.",
+     "sEn": "My name is Ben.",
+     "sDe": "Ich heiße Ben."
+    },
+    {
+     "id": "basis-ueber-mich--how-old-are-you",
+     "en": "How old are you?",
+     "de": "Wie alt bist du?",
+     "sEn": "How old are you? I'm ten.",
+     "sDe": "Wie alt bist du? Ich bin zehn."
+    },
+    {
+     "id": "basis-ueber-mich--i-m-ten-years-old",
+     "en": "I'm ten years old. / I am ten years old. / I'm ten.",
+     "de": "Ich bin zehn Jahre alt.",
+     "sEn": "I'm ten years old.",
+     "sDe": "Ich bin zehn Jahre alt."
+    },
+    {
+     "id": "basis-ueber-mich--where-do-you-live",
+     "en": "Where do you live?",
+     "de": "Wo wohnst du?",
+     "sEn": "Where do you live? I live in Hameln.",
+     "sDe": "Wo wohnst du? Ich wohne in Hameln."
+    },
+    {
+     "id": "basis-ueber-mich--i-live-in-a-small-town",
+     "en": "I live in a small town.",
+     "de": "Ich wohne in einer kleinen Stadt.",
+     "sEn": "I live in a small town with my family.",
+     "sDe": "Ich wohne mit meiner Familie in einer kleinen Stadt."
+    },
+    {
+     "id": "basis-ueber-mich--how-are-you",
+     "en": "How are you?",
+     "de": "Wie geht es dir?",
+     "sEn": "How are you? I'm fine, thank you.",
+     "sDe": "Wie geht es dir? Mir geht es gut, danke."
+    },
+    {
+     "id": "basis-ueber-mich--i-m-fine-thank-you",
+     "en": "I'm fine, thank you. / I am fine, thank you.",
+     "de": "Mir geht es gut, danke.",
+     "sEn": "I'm fine, thank you. And you?",
+     "sDe": "Mir geht es gut, danke. Und dir?"
+    },
+    {
+     "id": "basis-ueber-mich--nice-to-meet-you",
+     "en": "Nice to meet you.",
+     "de": "Schön, dich kennenzulernen.",
+     "sEn": "Hello, Tom. Nice to meet you.",
+     "sDe": "Hallo, Tom. Schön, dich kennenzulernen."
+    },
+    {
+     "id": "basis-ueber-mich--i-like",
+     "en": "I like …",
+     "de": "Ich mag …",
+     "sEn": "I like football.",
+     "sDe": "Ich mag Fußball."
+    },
+    {
+     "id": "basis-ueber-mich--i-don-t-like",
+     "en": "I don't like … / I do not like …",
+     "de": "Ich mag … nicht.",
+     "sEn": "I don't like spiders.",
+     "sDe": "Ich mag keine Spinnen."
+    },
+    {
+     "id": "basis-ueber-mich--my-favourite-colour-is-blue",
+     "en": "My favourite colour is blue.",
+     "de": "Meine Lieblingsfarbe ist Blau.",
+     "sEn": "My favourite colour is blue.",
+     "sDe": "Meine Lieblingsfarbe ist Blau."
+    },
+    {
+     "id": "basis-ueber-mich--boy",
+     "en": "boy",
+     "de": "der Junge",
+     "sEn": "The boy is nine.",
+     "sDe": "Der Junge ist neun."
+    },
+    {
+     "id": "basis-ueber-mich--girl",
+     "en": "girl",
+     "de": "das Mädchen",
+     "sEn": "The girl has got a cat.",
+     "sDe": "Das Mädchen hat eine Katze."
+    },
+    {
+     "id": "basis-ueber-mich--friend",
+     "en": "friend",
+     "de": "der Freund, die Freundin",
+     "sEn": "Tom is my best friend.",
+     "sDe": "Tom ist mein bester Freund."
+    },
+    {
+     "id": "basis-ueber-mich--please",
+     "en": "please",
+     "de": "bitte",
+     "sEn": "Can I have a pencil, please?",
+     "sDe": "Kann ich bitte einen Bleistift haben?"
+    },
+    {
+     "id": "basis-ueber-mich--thank-you",
+     "en": "thank you / thanks",
+     "de": "danke",
+     "sEn": "Thank you for the present.",
+     "sDe": "Danke für das Geschenk."
+    },
+    {
+     "id": "basis-ueber-mich--yes",
+     "en": "yes",
+     "de": "ja",
+     "sEn": "Yes, I can.",
+     "sDe": "Ja, ich kann es."
+    },
+    {
+     "id": "basis-ueber-mich--no",
+     "en": "no",
+     "de": "nein",
+     "sEn": "No, I haven't.",
+     "sDe": "Nein, habe ich nicht."
+    }
+   ]
+  },
+  {
+   "id": "basis-zahlen-1-20",
+   "name": "Basis – Zahlen 1–20",
+   "words": [
+    {
+     "id": "basis-zahlen-1-20--one",
+     "en": "one",
+     "de": "eins",
+     "sEn": "I've got one sister.",
+     "sDe": "Ich habe eine Schwester."
+    },
+    {
+     "id": "basis-zahlen-1-20--two",
+     "en": "two",
+     "de": "zwei",
+     "sEn": "I've got two cats.",
+     "sDe": "Ich habe zwei Katzen."
+    },
+    {
+     "id": "basis-zahlen-1-20--three",
+     "en": "three",
+     "de": "drei",
+     "sEn": "Three boys play football.",
+     "sDe": "Drei Jungen spielen Fußball."
+    },
+    {
+     "id": "basis-zahlen-1-20--four",
+     "en": "four",
+     "de": "vier",
+     "sEn": "A dog has got four legs.",
+     "sDe": "Ein Hund hat vier Beine."
+    },
+    {
+     "id": "basis-zahlen-1-20--five",
+     "en": "five",
+     "de": "fünf",
+     "sEn": "I've got five fingers on one hand.",
+     "sDe": "Ich habe fünf Finger an einer Hand."
+    },
+    {
+     "id": "basis-zahlen-1-20--six",
+     "en": "six",
+     "de": "sechs",
+     "sEn": "My brother is six.",
+     "sDe": "Mein Bruder ist sechs."
+    },
+    {
+     "id": "basis-zahlen-1-20--seven",
+     "en": "seven",
+     "de": "sieben",
+     "sEn": "A week has got seven days.",
+     "sDe": "Eine Woche hat sieben Tage."
+    },
+    {
+     "id": "basis-zahlen-1-20--eight",
+     "en": "eight",
+     "de": "acht",
+     "sEn": "A spider has got eight legs.",
+     "sDe": "Eine Spinne hat acht Beine."
+    },
+    {
+     "id": "basis-zahlen-1-20--nine",
+     "en": "nine",
+     "de": "neun",
+     "sEn": "I'm nine years old.",
+     "sDe": "Ich bin neun Jahre alt."
+    },
+    {
+     "id": "basis-zahlen-1-20--ten",
+     "en": "ten",
+     "de": "zehn",
+     "sEn": "I can count to ten.",
+     "sDe": "Ich kann bis zehn zählen."
+    },
+    {
+     "id": "basis-zahlen-1-20--eleven",
+     "en": "eleven",
+     "de": "elf",
+     "sEn": "A football team has got eleven players.",
+     "sDe": "Eine Fußballmannschaft hat elf Spieler."
+    },
+    {
+     "id": "basis-zahlen-1-20--twelve",
+     "en": "twelve",
+     "de": "zwölf",
+     "sEn": "A year has got twelve months.",
+     "sDe": "Ein Jahr hat zwölf Monate."
+    },
+    {
+     "id": "basis-zahlen-1-20--thirteen",
+     "en": "thirteen",
+     "de": "dreizehn",
+     "sEn": "My cousin is thirteen.",
+     "sDe": "Mein Cousin ist dreizehn."
+    },
+    {
+     "id": "basis-zahlen-1-20--fourteen",
+     "en": "fourteen",
+     "de": "vierzehn",
+     "sEn": "There are fourteen girls in my class.",
+     "sDe": "In meiner Klasse sind vierzehn Mädchen."
+    },
+    {
+     "id": "basis-zahlen-1-20--fifteen",
+     "en": "fifteen",
+     "de": "fünfzehn",
+     "sEn": "The bus comes in fifteen minutes.",
+     "sDe": "Der Bus kommt in fünfzehn Minuten."
+    },
+    {
+     "id": "basis-zahlen-1-20--sixteen",
+     "en": "sixteen",
+     "de": "sechzehn",
+     "sEn": "My sister is sixteen.",
+     "sDe": "Meine Schwester ist sechzehn."
+    },
+    {
+     "id": "basis-zahlen-1-20--seventeen",
+     "en": "seventeen",
+     "de": "siebzehn",
+     "sEn": "Page seventeen, please.",
+     "sDe": "Seite siebzehn, bitte."
+    },
+    {
+     "id": "basis-zahlen-1-20--eighteen",
+     "en": "eighteen",
+     "de": "achtzehn",
+     "sEn": "There are eighteen books on the shelf.",
+     "sDe": "Im Regal stehen achtzehn Bücher."
+    },
+    {
+     "id": "basis-zahlen-1-20--nineteen",
+     "en": "nineteen",
+     "de": "neunzehn",
+     "sEn": "The pencil is nineteen pence.",
+     "sDe": "Der Bleistift kostet neunzehn Pence."
+    },
+    {
+     "id": "basis-zahlen-1-20--twenty",
+     "en": "twenty",
+     "de": "zwanzig",
+     "sEn": "I can count to twenty.",
+     "sDe": "Ich kann bis zwanzig zählen."
+    }
+   ]
+  },
+  {
+   "id": "basis-farben",
+   "name": "Basis – Farben",
+   "words": [
+    {
+     "id": "basis-farben--colour",
+     "en": "colour",
+     "de": "die Farbe",
+     "sEn": "What colour is your bike?",
+     "sDe": "Welche Farbe hat dein Fahrrad?"
+    },
+    {
+     "id": "basis-farben--red",
+     "en": "red",
+     "de": "rot",
+     "sEn": "My bike is red.",
+     "sDe": "Mein Fahrrad ist rot."
+    },
+    {
+     "id": "basis-farben--blue",
+     "en": "blue",
+     "de": "blau",
+     "sEn": "The sky is blue.",
+     "sDe": "Der Himmel ist blau."
+    },
+    {
+     "id": "basis-farben--green",
+     "en": "green",
+     "de": "grün",
+     "sEn": "The grass is green.",
+     "sDe": "Das Gras ist grün."
+    },
+    {
+     "id": "basis-farben--yellow",
+     "en": "yellow",
+     "de": "gelb",
+     "sEn": "The banana is yellow.",
+     "sDe": "Die Banane ist gelb."
+    },
+    {
+     "id": "basis-farben--orange",
+     "en": "orange",
+     "de": "orange",
+     "sEn": "My T-shirt is orange.",
+     "sDe": "Mein T-Shirt ist orange."
+    },
+    {
+     "id": "basis-farben--pink",
+     "en": "pink",
+     "de": "rosa, pink",
+     "sEn": "Her bag is pink.",
+     "sDe": "Ihre Tasche ist rosa."
+    },
+    {
+     "id": "basis-farben--purple",
+     "en": "purple",
+     "de": "lila",
+     "sEn": "The flowers are purple.",
+     "sDe": "Die Blumen sind lila."
+    },
+    {
+     "id": "basis-farben--brown",
+     "en": "brown",
+     "de": "braun",
+     "sEn": "My dog is brown.",
+     "sDe": "Mein Hund ist braun."
+    },
+    {
+     "id": "basis-farben--black",
+     "en": "black",
+     "de": "schwarz",
+     "sEn": "The cat is black.",
+     "sDe": "Die Katze ist schwarz."
+    },
+    {
+     "id": "basis-farben--white",
+     "en": "white",
+     "de": "weiß",
+     "sEn": "The snow is white.",
+     "sDe": "Der Schnee ist weiß."
+    },
+    {
+     "id": "basis-farben--grey",
+     "en": "grey",
+     "de": "grau",
+     "sEn": "The mouse is grey.",
+     "sDe": "Die Maus ist grau."
+    }
+   ]
+  },
+  {
+   "id": "basis-wochentage",
+   "name": "Basis – Wochentage",
+   "words": [
+    {
+     "id": "basis-wochentage--day",
+     "en": "day",
+     "de": "der Tag",
+     "sEn": "What day is it today?",
+     "sDe": "Welcher Tag ist heute?"
+    },
+    {
+     "id": "basis-wochentage--week",
+     "en": "week",
+     "de": "die Woche",
+     "sEn": "A week has got seven days.",
+     "sDe": "Eine Woche hat sieben Tage."
+    },
+    {
+     "id": "basis-wochentage--monday",
+     "en": "Monday",
+     "de": "Montag",
+     "sEn": "On Monday I've got English.",
+     "sDe": "Am Montag habe ich Englisch."
+    },
+    {
+     "id": "basis-wochentage--tuesday",
+     "en": "Tuesday",
+     "de": "Dienstag",
+     "sEn": "On Tuesday I go swimming.",
+     "sDe": "Am Dienstag gehe ich schwimmen."
+    },
+    {
+     "id": "basis-wochentage--wednesday",
+     "en": "Wednesday",
+     "de": "Mittwoch",
+     "sEn": "Wednesday is my favourite day.",
+     "sDe": "Mittwoch ist mein Lieblingstag."
+    },
+    {
+     "id": "basis-wochentage--thursday",
+     "en": "Thursday",
+     "de": "Donnerstag",
+     "sEn": "On Thursday we've got PE.",
+     "sDe": "Am Donnerstag haben wir Sport."
+    },
+    {
+     "id": "basis-wochentage--friday",
+     "en": "Friday",
+     "de": "Freitag",
+     "sEn": "My party is on Friday.",
+     "sDe": "Meine Party ist am Freitag."
+    },
+    {
+     "id": "basis-wochentage--saturday",
+     "en": "Saturday",
+     "de": "Samstag",
+     "sEn": "On Saturday I play football.",
+     "sDe": "Am Samstag spiele ich Fußball."
+    },
+    {
+     "id": "basis-wochentage--sunday",
+     "en": "Sunday",
+     "de": "Sonntag",
+     "sEn": "Come to my party on Sunday!",
+     "sDe": "Komm am Sonntag zu meiner Party!"
+    },
+    {
+     "id": "basis-wochentage--today",
+     "en": "today",
+     "de": "heute",
+     "sEn": "Today is Monday.",
+     "sDe": "Heute ist Montag."
+    },
+    {
+     "id": "basis-wochentage--tomorrow",
+     "en": "tomorrow",
+     "de": "morgen",
+     "sEn": "See you tomorrow!",
+     "sDe": "Bis morgen!"
+    },
+    {
+     "id": "basis-wochentage--weekend",
+     "en": "weekend",
+     "de": "das Wochenende",
+     "sEn": "What do you do at the weekend?",
+     "sDe": "Was machst du am Wochenende?"
+    }
+   ]
+  },
+  {
+   "id": "basis-familie",
+   "name": "Basis – Familie",
+   "words": [
+    {
+     "id": "basis-familie--family",
+     "en": "family",
+     "de": "die Familie",
+     "sEn": "This is my family.",
+     "sDe": "Das ist meine Familie."
+    },
+    {
+     "id": "basis-familie--mum",
+     "en": "mum / mother",
+     "de": "die Mama, die Mutter",
+     "sEn": "My mum is a teacher.",
+     "sDe": "Meine Mama ist Lehrerin."
+    },
+    {
+     "id": "basis-familie--dad",
+     "en": "dad / father",
+     "de": "der Papa, der Vater",
+     "sEn": "My dad cooks dinner.",
+     "sDe": "Mein Papa kocht das Abendessen."
+    },
+    {
+     "id": "basis-familie--parents",
+     "en": "parents",
+     "de": "die Eltern",
+     "sEn": "My parents are at work.",
+     "sDe": "Meine Eltern sind bei der Arbeit."
+    },
+    {
+     "id": "basis-familie--brother",
+     "en": "brother",
+     "de": "der Bruder",
+     "sEn": "I've got one brother.",
+     "sDe": "Ich habe einen Bruder."
+    },
+    {
+     "id": "basis-familie--sister",
+     "en": "sister",
+     "de": "die Schwester",
+     "sEn": "My sister is six.",
+     "sDe": "Meine Schwester ist sechs."
+    },
+    {
+     "id": "basis-familie--grandma",
+     "en": "grandma / grandmother",
+     "de": "die Oma, die Großmutter",
+     "sEn": "My grandma makes a cake.",
+     "sDe": "Meine Oma backt einen Kuchen."
+    },
+    {
+     "id": "basis-familie--grandpa",
+     "en": "grandpa / grandfather",
+     "de": "der Opa, der Großvater",
+     "sEn": "My grandpa has got a dog.",
+     "sDe": "Mein Opa hat einen Hund."
+    },
+    {
+     "id": "basis-familie--aunt",
+     "en": "aunt",
+     "de": "die Tante",
+     "sEn": "My aunt lives in London.",
+     "sDe": "Meine Tante wohnt in London."
+    },
+    {
+     "id": "basis-familie--uncle",
+     "en": "uncle",
+     "de": "der Onkel",
+     "sEn": "My uncle plays the guitar.",
+     "sDe": "Mein Onkel spielt Gitarre."
+    },
+    {
+     "id": "basis-familie--cousin",
+     "en": "cousin",
+     "de": "der Cousin, die Cousine",
+     "sEn": "My cousin is my best friend.",
+     "sDe": "Mein Cousin ist mein bester Freund."
+    },
+    {
+     "id": "basis-familie--baby",
+     "en": "baby",
+     "de": "das Baby",
+     "sEn": "The baby is sleeping.",
+     "sDe": "Das Baby schläft."
+    }
+   ]
+  },
+  {
+   "id": "basis-schulsachen",
+   "name": "Basis – Schulsachen",
+   "words": [
+    {
+     "id": "basis-schulsachen--school",
+     "en": "school",
+     "de": "die Schule",
+     "sEn": "I go to school by bus.",
+     "sDe": "Ich fahre mit dem Bus zur Schule."
+    },
+    {
+     "id": "basis-schulsachen--teacher",
+     "en": "teacher",
+     "de": "der Lehrer, die Lehrerin",
+     "sEn": "Our teacher is nice.",
+     "sDe": "Unsere Lehrerin ist nett."
+    },
+    {
+     "id": "basis-schulsachen--pen",
+     "en": "pen",
+     "de": "der Füller, der Stift",
+     "sEn": "Can I have your pen?",
+     "sDe": "Kann ich deinen Füller haben?"
+    },
+    {
+     "id": "basis-schulsachen--rubber",
+     "en": "rubber",
+     "de": "der Radiergummi",
+     "sEn": "I need a rubber.",
+     "sDe": "Ich brauche einen Radiergummi."
+    },
+    {
+     "id": "basis-schulsachen--ruler",
+     "en": "ruler",
+     "de": "das Lineal",
+     "sEn": "My ruler is green.",
+     "sDe": "Mein Lineal ist grün."
+    },
+    {
+     "id": "basis-schulsachen--pencil-case",
+     "en": "pencil case",
+     "de": "das Federmäppchen",
+     "sEn": "My pencil case is in my schoolbag.",
+     "sDe": "Mein Federmäppchen ist in meiner Schultasche."
+    },
+    {
+     "id": "basis-schulsachen--pencil-sharpener",
+     "en": "pencil sharpener",
+     "de": "der Anspitzer",
+     "sEn": "Where is my pencil sharpener?",
+     "sDe": "Wo ist mein Anspitzer?"
+    },
+    {
+     "id": "basis-schulsachen--felt-tip",
+     "en": "felt tip",
+     "de": "der Filzstift",
+     "sEn": "I draw with felt tips.",
+     "sDe": "Ich male mit Filzstiften."
+    },
+    {
+     "id": "basis-schulsachen--glue",
+     "en": "glue",
+     "de": "der Klebstoff",
+     "sEn": "Can I have the glue, please?",
+     "sDe": "Kann ich bitte den Kleber haben?"
+    },
+    {
+     "id": "basis-schulsachen--scissors",
+     "en": "scissors",
+     "de": "die Schere",
+     "sEn": "The scissors are on the desk.",
+     "sDe": "Die Schere liegt auf dem Tisch."
+    },
+    {
+     "id": "basis-schulsachen--exercise-book",
+     "en": "exercise book",
+     "de": "das Heft",
+     "sEn": "Write it in your exercise book.",
+     "sDe": "Schreib es in dein Heft."
+    },
+    {
+     "id": "basis-schulsachen--board",
+     "en": "board",
+     "de": "die Tafel",
+     "sEn": "Look at the board.",
+     "sDe": "Schau an die Tafel."
+    },
+    {
+     "id": "basis-schulsachen--classroom",
+     "en": "classroom",
+     "de": "das Klassenzimmer",
+     "sEn": "Our classroom is big.",
+     "sDe": "Unser Klassenzimmer ist groß."
+    },
+    {
+     "id": "basis-schulsachen--lesson",
+     "en": "lesson",
+     "de": "die Unterrichtsstunde",
+     "sEn": "The English lesson is fun.",
+     "sDe": "Die Englischstunde macht Spaß."
+    },
+    {
+     "id": "basis-schulsachen--homework",
+     "en": "homework",
+     "de": "die Hausaufgaben",
+     "sEn": "I do my homework after lunch.",
+     "sDe": "Ich mache meine Hausaufgaben nach dem Mittagessen."
+    }
+   ]
+  },
+  {
+   "id": "basis-im-klassenzimmer",
+   "name": "Basis – Im Klassenzimmer",
+   "words": [
+    {
+     "id": "basis-im-klassenzimmer--open-your-books",
+     "en": "Open your books.",
+     "de": "Öffnet eure Bücher.",
+     "sEn": "Open your books at page ten.",
+     "sDe": "Schlagt eure Bücher auf Seite zehn auf."
+    },
+    {
+     "id": "basis-im-klassenzimmer--close-your-books",
+     "en": "Close your books.",
+     "de": "Schließt eure Bücher.",
+     "sEn": "Close your books, please.",
+     "sDe": "Schließt bitte eure Bücher."
+    },
+    {
+     "id": "basis-im-klassenzimmer--listen",
+     "en": "Listen.",
+     "de": "Hört zu.",
+     "sEn": "Listen and repeat.",
+     "sDe": "Hört zu und sprecht nach."
+    },
+    {
+     "id": "basis-im-klassenzimmer--look",
+     "en": "Look.",
+     "de": "Schaut.",
+     "sEn": "Look at the picture.",
+     "sDe": "Schaut euch das Bild an."
+    },
+    {
+     "id": "basis-im-klassenzimmer--read",
+     "en": "Read.",
+     "de": "Lest.",
+     "sEn": "Read the text.",
+     "sDe": "Lest den Text."
+    },
+    {
+     "id": "basis-im-klassenzimmer--write",
+     "en": "Write.",
+     "de": "Schreibt.",
+     "sEn": "Write the words.",
+     "sDe": "Schreibt die Wörter."
+    },
+    {
+     "id": "basis-im-klassenzimmer--sit-down-please",
+     "en": "Sit down, please.",
+     "de": "Setzt euch bitte.",
+     "sEn": "Sit down, please.",
+     "sDe": "Setzt euch bitte."
+    },
+    {
+     "id": "basis-im-klassenzimmer--stand-up-please",
+     "en": "Stand up, please.",
+     "de": "Steht bitte auf.",
+     "sEn": "Stand up, please.",
+     "sDe": "Steht bitte auf."
+    },
+    {
+     "id": "basis-im-klassenzimmer--work-with-a-partner",
+     "en": "Work with a partner.",
+     "de": "Arbeitet mit einem Partner.",
+     "sEn": "Work with a partner.",
+     "sDe": "Arbeitet mit einem Partner."
+    },
+    {
+     "id": "basis-im-klassenzimmer--i-don-t-understand",
+     "en": "I don't understand. / I do not understand.",
+     "de": "Ich verstehe das nicht.",
+     "sEn": "Sorry, I don't understand.",
+     "sDe": "Entschuldigung, ich verstehe das nicht."
+    },
+    {
+     "id": "basis-im-klassenzimmer--can-you-help-me-please",
+     "en": "Can you help me, please?",
+     "de": "Kannst du mir bitte helfen?",
+     "sEn": "Can you help me, please?",
+     "sDe": "Können Sie mir bitte helfen?"
+    },
+    {
+     "id": "basis-im-klassenzimmer--can-i-go-to-the-toilet-please",
+     "en": "Can I go to the toilet, please?",
+     "de": "Darf ich bitte auf die Toilette gehen?",
+     "sEn": "Can I go to the toilet, please?",
+     "sDe": "Darf ich bitte auf die Toilette gehen?"
+    },
+    {
+     "id": "basis-im-klassenzimmer--how-do-you-say-hund-in-english",
+     "en": "How do you say „Hund“ in English? / How do you say Hund in English?",
+     "de": "Wie sagt man „Hund“ auf Englisch?",
+     "sEn": "How do you say „Hund“ in English?",
+     "sDe": "Wie sagt man „Hund“ auf Englisch?"
+    },
+    {
+     "id": "basis-im-klassenzimmer--what-does-tortoise-mean",
+     "en": "What does „tortoise“ mean? / What does tortoise mean?",
+     "de": "Was bedeutet „tortoise“?",
+     "sEn": "What does „tortoise“ mean?",
+     "sDe": "Was bedeutet „tortoise“?"
+    },
+    {
+     "id": "basis-im-klassenzimmer--sorry-i-m-late",
+     "en": "Sorry, I'm late. / Sorry, I am late.",
+     "de": "Entschuldigung, ich bin zu spät.",
+     "sEn": "Sorry, I'm late.",
+     "sDe": "Entschuldigung, ich bin zu spät."
+    },
+    {
+     "id": "basis-im-klassenzimmer--i-ve-finished",
+     "en": "I've finished. / I have finished.",
+     "de": "Ich bin fertig.",
+     "sEn": "I've finished. What can I do now?",
+     "sDe": "Ich bin fertig. Was kann ich jetzt machen?"
+    }
+   ]
+  },
+  {
+   "id": "basis-koerper",
+   "name": "Basis – Körper",
+   "words": [
+    {
+     "id": "basis-koerper--body",
+     "en": "body",
+     "de": "der Körper",
+     "sEn": "This is my body.",
+     "sDe": "Das ist mein Körper."
+    },
+    {
+     "id": "basis-koerper--head",
+     "en": "head",
+     "de": "der Kopf",
+     "sEn": "My head hurts.",
+     "sDe": "Mein Kopf tut weh."
+    },
+    {
+     "id": "basis-koerper--hair",
+     "en": "hair",
+     "de": "die Haare",
+     "sEn": "She has got long hair.",
+     "sDe": "Sie hat lange Haare."
+    },
+    {
+     "id": "basis-koerper--eye",
+     "en": "eye",
+     "de": "das Auge",
+     "sEn": "I've got blue eyes.",
+     "sDe": "Ich habe blaue Augen."
+    },
+    {
+     "id": "basis-koerper--ear",
+     "en": "ear",
+     "de": "das Ohr",
+     "sEn": "The rabbit has got long ears.",
+     "sDe": "Das Kaninchen hat lange Ohren."
+    },
+    {
+     "id": "basis-koerper--nose",
+     "en": "nose",
+     "de": "die Nase",
+     "sEn": "The dog has got a black nose.",
+     "sDe": "Der Hund hat eine schwarze Nase."
+    },
+    {
+     "id": "basis-koerper--mouth",
+     "en": "mouth",
+     "de": "der Mund",
+     "sEn": "Open your mouth.",
+     "sDe": "Mach den Mund auf."
+    },
+    {
+     "id": "basis-koerper--tooth",
+     "en": "tooth / teeth",
+     "de": "der Zahn / die Zähne",
+     "sEn": "I brush my teeth.",
+     "sDe": "Ich putze mir die Zähne."
+    },
+    {
+     "id": "basis-koerper--arm",
+     "en": "arm",
+     "de": "der Arm",
+     "sEn": "My arm hurts.",
+     "sDe": "Mein Arm tut weh."
+    },
+    {
+     "id": "basis-koerper--hand",
+     "en": "hand",
+     "de": "die Hand",
+     "sEn": "Put up your hand.",
+     "sDe": "Melde dich."
+    },
+    {
+     "id": "basis-koerper--finger",
+     "en": "finger",
+     "de": "der Finger",
+     "sEn": "I've got ten fingers.",
+     "sDe": "Ich habe zehn Finger."
+    },
+    {
+     "id": "basis-koerper--leg",
+     "en": "leg",
+     "de": "das Bein",
+     "sEn": "A dog has got four legs.",
+     "sDe": "Ein Hund hat vier Beine."
+    },
+    {
+     "id": "basis-koerper--foot",
+     "en": "foot / feet",
+     "de": "der Fuß / die Füße",
+     "sEn": "My feet are cold.",
+     "sDe": "Meine Füße sind kalt."
+    }
+   ]
+  },
+  {
+   "id": "basis-kleidung",
+   "name": "Basis – Kleidung",
+   "words": [
+    {
+     "id": "basis-kleidung--clothes",
+     "en": "clothes",
+     "de": "die Kleidung",
+     "sEn": "My clothes are in the wardrobe.",
+     "sDe": "Meine Kleidung ist im Kleiderschrank."
+    },
+    {
+     "id": "basis-kleidung--trousers",
+     "en": "trousers",
+     "de": "die Hose",
+     "sEn": "My trousers are black.",
+     "sDe": "Meine Hose ist schwarz."
+    },
+    {
+     "id": "basis-kleidung--dress",
+     "en": "dress",
+     "de": "das Kleid",
+     "sEn": "She has got a red dress.",
+     "sDe": "Sie hat ein rotes Kleid."
+    },
+    {
+     "id": "basis-kleidung--skirt",
+     "en": "skirt",
+     "de": "der Rock",
+     "sEn": "The skirt is blue.",
+     "sDe": "Der Rock ist blau."
+    },
+    {
+     "id": "basis-kleidung--shirt",
+     "en": "shirt",
+     "de": "das Hemd",
+     "sEn": "Dad has got a white shirt.",
+     "sDe": "Papa hat ein weißes Hemd."
+    },
+    {
+     "id": "basis-kleidung--jacket",
+     "en": "jacket",
+     "de": "die Jacke",
+     "sEn": "Put on your jacket.",
+     "sDe": "Zieh deine Jacke an."
+    },
+    {
+     "id": "basis-kleidung--coat",
+     "en": "coat",
+     "de": "der Mantel",
+     "sEn": "It's cold. Wear a coat.",
+     "sDe": "Es ist kalt. Trag einen Mantel."
+    },
+    {
+     "id": "basis-kleidung--cap",
+     "en": "cap",
+     "de": "die Kappe, die Mütze (mit Schirm)",
+     "sEn": "I've got a green cap.",
+     "sDe": "Ich habe eine grüne Kappe."
+    },
+    {
+     "id": "basis-kleidung--hat",
+     "en": "hat",
+     "de": "der Hut, die Mütze",
+     "sEn": "In winter I wear a hat.",
+     "sDe": "Im Winter trage ich eine Mütze."
+    },
+    {
+     "id": "basis-kleidung--scarf",
+     "en": "scarf",
+     "de": "der Schal",
+     "sEn": "My scarf is long.",
+     "sDe": "Mein Schal ist lang."
+    },
+    {
+     "id": "basis-kleidung--gloves",
+     "en": "gloves",
+     "de": "die Handschuhe",
+     "sEn": "My gloves are warm.",
+     "sDe": "Meine Handschuhe sind warm."
+    },
+    {
+     "id": "basis-kleidung--shorts",
+     "en": "shorts",
+     "de": "die kurze Hose",
+     "sEn": "In summer I wear shorts.",
+     "sDe": "Im Sommer trage ich eine kurze Hose."
+    },
+    {
+     "id": "basis-kleidung--to-wear",
+     "en": "to wear",
+     "de": "tragen (Kleidung)",
+     "sEn": "I wear jeans every day.",
+     "sDe": "Ich trage jeden Tag Jeans."
+    }
+   ]
+  },
+  {
+   "id": "basis-wetter",
+   "name": "Basis – Wetter",
+   "words": [
+    {
+     "id": "basis-wetter--weather",
+     "en": "weather",
+     "de": "das Wetter",
+     "sEn": "What's the weather like?",
+     "sDe": "Wie ist das Wetter?"
+    },
+    {
+     "id": "basis-wetter--it-s-sunny",
+     "en": "It's sunny. / It is sunny.",
+     "de": "Es ist sonnig.",
+     "sEn": "It's sunny today.",
+     "sDe": "Heute ist es sonnig."
+    },
+    {
+     "id": "basis-wetter--it-s-raining",
+     "en": "It's raining. / It is raining.",
+     "de": "Es regnet.",
+     "sEn": "Take an umbrella. It's raining.",
+     "sDe": "Nimm einen Schirm mit. Es regnet."
+    },
+    {
+     "id": "basis-wetter--it-s-snowing",
+     "en": "It's snowing. / It is snowing.",
+     "de": "Es schneit.",
+     "sEn": "Look! It's snowing.",
+     "sDe": "Schau! Es schneit."
+    },
+    {
+     "id": "basis-wetter--it-s-windy",
+     "en": "It's windy. / It is windy.",
+     "de": "Es ist windig.",
+     "sEn": "It's windy at the beach.",
+     "sDe": "Am Strand ist es windig."
+    },
+    {
+     "id": "basis-wetter--it-s-cloudy",
+     "en": "It's cloudy. / It is cloudy.",
+     "de": "Es ist bewölkt.",
+     "sEn": "It's cloudy and grey.",
+     "sDe": "Es ist bewölkt und grau."
+    },
+    {
+     "id": "basis-wetter--hot",
+     "en": "hot",
+     "de": "heiß",
+     "sEn": "It's hot in summer.",
+     "sDe": "Im Sommer ist es heiß."
+    },
+    {
+     "id": "basis-wetter--warm",
+     "en": "warm",
+     "de": "warm",
+     "sEn": "It's warm today.",
+     "sDe": "Heute ist es warm."
+    },
+    {
+     "id": "basis-wetter--cold",
+     "en": "cold",
+     "de": "kalt",
+     "sEn": "It's cold in winter.",
+     "sDe": "Im Winter ist es kalt."
+    },
+    {
+     "id": "basis-wetter--sun",
+     "en": "sun",
+     "de": "die Sonne",
+     "sEn": "The sun is shining.",
+     "sDe": "Die Sonne scheint."
+    },
+    {
+     "id": "basis-wetter--rain",
+     "en": "rain",
+     "de": "der Regen",
+     "sEn": "I like the rain.",
+     "sDe": "Ich mag den Regen."
+    },
+    {
+     "id": "basis-wetter--snow",
+     "en": "snow",
+     "de": "der Schnee",
+     "sEn": "We play in the snow.",
+     "sDe": "Wir spielen im Schnee."
+    }
+   ]
+  },
+  {
+   "id": "basis-kleine-saetze",
+   "name": "Basis – Kleine Sätze",
+   "words": [
+    {
+     "id": "basis-kleine-saetze--i-am",
+     "en": "I am … / I'm …",
+     "de": "Ich bin …",
+     "sEn": "I'm happy today.",
+     "sDe": "Ich bin heute glücklich."
+    },
+    {
+     "id": "basis-kleine-saetze--you-are",
+     "en": "You are … / You're …",
+     "de": "Du bist …",
+     "sEn": "You're my friend.",
+     "sDe": "Du bist mein Freund."
+    },
+    {
+     "id": "basis-kleine-saetze--he-is",
+     "en": "He is … / He's …",
+     "de": "Er ist …",
+     "sEn": "He's nine years old.",
+     "sDe": "Er ist neun Jahre alt."
+    },
+    {
+     "id": "basis-kleine-saetze--she-is",
+     "en": "She is … / She's …",
+     "de": "Sie ist …",
+     "sEn": "She's my sister.",
+     "sDe": "Sie ist meine Schwester."
+    },
+    {
+     "id": "basis-kleine-saetze--it-is",
+     "en": "It is … / It's …",
+     "de": "Es ist …",
+     "sEn": "It's a big dog.",
+     "sDe": "Es ist ein großer Hund."
+    },
+    {
+     "id": "basis-kleine-saetze--we-are",
+     "en": "We are … / We're …",
+     "de": "Wir sind …",
+     "sEn": "We're in the classroom.",
+     "sDe": "Wir sind im Klassenzimmer."
+    },
+    {
+     "id": "basis-kleine-saetze--they-are",
+     "en": "They are … / They're …",
+     "de": "Sie sind …",
+     "sEn": "They're my friends.",
+     "sDe": "Sie sind meine Freunde."
+    },
+    {
+     "id": "basis-kleine-saetze--i-can",
+     "en": "I can …",
+     "de": "Ich kann …",
+     "sEn": "I can ride a bike.",
+     "sDe": "Ich kann Fahrrad fahren."
+    },
+    {
+     "id": "basis-kleine-saetze--i-can-t",
+     "en": "I can't … / I cannot …",
+     "de": "Ich kann nicht …",
+     "sEn": "I can't swim.",
+     "sDe": "Ich kann nicht schwimmen."
+    },
+    {
+     "id": "basis-kleine-saetze--there-is",
+     "en": "There is … / There's …",
+     "de": "Es gibt … , Da ist …",
+     "sEn": "There's a cat on the sofa.",
+     "sDe": "Auf dem Sofa ist eine Katze."
+    },
+    {
+     "id": "basis-kleine-saetze--there-are",
+     "en": "There are …",
+     "de": "Es gibt … , Da sind …",
+     "sEn": "There are two dogs in the garden.",
+     "sDe": "Im Garten sind zwei Hunde."
+    },
+    {
+     "id": "basis-kleine-saetze--he-has-got",
+     "en": "He has got … / He's got …",
+     "de": "Er hat …",
+     "sEn": "He's got a rabbit.",
+     "sDe": "Er hat ein Kaninchen."
+    },
+    {
+     "id": "basis-kleine-saetze--she-has-got",
+     "en": "She has got … / She's got …",
+     "de": "Sie hat …",
+     "sEn": "She's got long hair.",
+     "sDe": "Sie hat lange Haare."
+    },
+    {
+     "id": "basis-kleine-saetze--and",
+     "en": "and",
+     "de": "und",
+     "sEn": "I like cats and dogs.",
+     "sDe": "Ich mag Katzen und Hunde."
+    },
+    {
+     "id": "basis-kleine-saetze--but",
+     "en": "but",
+     "de": "aber",
+     "sEn": "I like apples, but I don't like bananas.",
+     "sDe": "Ich mag Äpfel, aber ich mag keine Bananen."
+    },
+    {
+     "id": "basis-kleine-saetze--or",
+     "en": "or",
+     "de": "oder",
+     "sEn": "Tea or coffee?",
+     "sDe": "Tee oder Kaffee?"
+    }
+   ]
+  },
+  {
+   "id": "playway-4-pets-and-other-animals-s-2-4",
+   "name": "Playway 4 – Pets and other animals (S. 2–4)",
+   "words": [
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--pet",
+     "en": "pet",
+     "de": "das Haustier",
+     "sEn": "Have you got a pet?",
+     "sDe": "Hast du ein Haustier?"
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--animal",
+     "en": "animal",
+     "de": "das Tier",
+     "sEn": "The elephant is a big animal.",
+     "sDe": "Der Elefant ist ein großes Tier."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--dog",
+     "en": "dog",
+     "de": "der Hund",
+     "sEn": "My dog is brown.",
+     "sDe": "Mein Hund ist braun."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--cat",
+     "en": "cat",
+     "de": "die Katze",
+     "sEn": "The cat is black and white.",
+     "sDe": "Die Katze ist schwarz und weiß."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--rabbit",
+     "en": "rabbit",
+     "de": "das Kaninchen",
+     "sEn": "I've got a rabbit.",
+     "sDe": "Ich habe ein Kaninchen."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--hamster",
+     "en": "hamster",
+     "de": "der Hamster",
+     "sEn": "My hamster is small.",
+     "sDe": "Mein Hamster ist klein."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--mouse",
+     "en": "mouse",
+     "de": "die Maus",
+     "sEn": "There's a mouse.",
+     "sDe": "Da ist eine Maus."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--guinea-pig",
+     "en": "guinea pig",
+     "de": "das Meerschweinchen",
+     "sEn": "We've got a guinea pig.",
+     "sDe": "Wir haben ein Meerschweinchen."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--budgie",
+     "en": "budgie",
+     "de": "der Wellensittich",
+     "sEn": "The budgie is green.",
+     "sDe": "Der Wellensittich ist grün."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--fish",
+     "en": "fish",
+     "de": "der Fisch",
+     "sEn": "I've got two fish.",
+     "sDe": "Ich habe zwei Fische."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--tortoise",
+     "en": "tortoise",
+     "de": "die Schildkröte",
+     "sEn": "The tortoise is slow.",
+     "sDe": "Die Schildkröte ist langsam."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--snake",
+     "en": "snake",
+     "de": "die Schlange",
+     "sEn": "What is it? It's a snake.",
+     "sDe": "Was ist das? Es ist eine Schlange."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--spider",
+     "en": "spider",
+     "de": "die Spinne",
+     "sEn": "My brother has got two spiders.",
+     "sDe": "Mein Bruder hat zwei Spinnen."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--pony",
+     "en": "pony",
+     "de": "das Pony",
+     "sEn": "She has got a pony.",
+     "sDe": "Sie hat ein Pony."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--have-you-got-a-pet",
+     "en": "Have you got a pet?",
+     "de": "Hast du ein Haustier?",
+     "sEn": "Have you got a pet? Yes, I have.",
+     "sDe": "Hast du ein Haustier? Ja."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--i-ve-got-a-dog",
+     "en": "I've got a dog. / I have got a dog.",
+     "de": "Ich habe einen Hund.",
+     "sEn": "I've got a dog and a cat.",
+     "sDe": "Ich habe einen Hund und eine Katze."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--no-i-haven-t-got-a-pet",
+     "en": "No, I haven't got a pet. / No, I have not got a pet.",
+     "de": "Nein, ich habe kein Haustier.",
+     "sEn": "No, I haven't got a pet.",
+     "sDe": "Nein, ich habe kein Haustier."
+    },
+    {
+     "id": "playway-4-pets-and-other-animals-s-2-4--what-is-it",
+     "en": "What is it?",
+     "de": "Was ist das?",
+     "sEn": "What is it? It's a mouse.",
+     "sDe": "Was ist das? Es ist eine Maus."
+    }
+   ]
+  },
+  {
+   "id": "playway-4-in-town-s-5-7",
+   "name": "Playway 4 – In town (S. 5–7)",
+   "words": [
+    {
+     "id": "playway-4-in-town-s-5-7--town",
+     "en": "town",
+     "de": "die Stadt",
+     "sEn": "I live in a small town.",
+     "sDe": "Ich wohne in einer kleinen Stadt."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--zoo",
+     "en": "zoo",
+     "de": "der Zoo",
+     "sEn": "We go to the zoo on Sunday.",
+     "sDe": "Wir gehen am Sonntag in den Zoo."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--museum",
+     "en": "museum",
+     "de": "das Museum",
+     "sEn": "The museum is big.",
+     "sDe": "Das Museum ist groß."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--supermarket",
+     "en": "supermarket",
+     "de": "der Supermarkt",
+     "sEn": "Mum is at the supermarket.",
+     "sDe": "Mama ist im Supermarkt."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--post-office",
+     "en": "post office",
+     "de": "die Post",
+     "sEn": "The post office is next to the bank.",
+     "sDe": "Die Post ist neben der Bank."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--sweet-shop",
+     "en": "sweet shop",
+     "de": "der Süßwarenladen",
+     "sEn": "I buy sweets at the sweet shop.",
+     "sDe": "Ich kaufe Süßigkeiten im Süßwarenladen."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--playground",
+     "en": "playground",
+     "de": "der Spielplatz",
+     "sEn": "The children are at the playground.",
+     "sDe": "Die Kinder sind auf dem Spielplatz."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--train-station",
+     "en": "train station",
+     "de": "der Bahnhof",
+     "sEn": "The train station is opposite the hotel.",
+     "sDe": "Der Bahnhof ist gegenüber vom Hotel."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--bus-stop",
+     "en": "bus stop",
+     "de": "die Bushaltestelle",
+     "sEn": "Wait at the bus stop.",
+     "sDe": "Warte an der Bushaltestelle."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--restaurant",
+     "en": "restaurant",
+     "de": "das Restaurant",
+     "sEn": "We eat at a restaurant.",
+     "sDe": "Wir essen in einem Restaurant."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--swimming-pool",
+     "en": "swimming pool",
+     "de": "das Schwimmbad",
+     "sEn": "I swim at the swimming pool.",
+     "sDe": "Ich schwimme im Schwimmbad."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--library",
+     "en": "library",
+     "de": "die Bücherei",
+     "sEn": "I get books from the library.",
+     "sDe": "Ich hole Bücher aus der Bücherei."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--cinema",
+     "en": "cinema",
+     "de": "das Kino",
+     "sEn": "Where's the cinema?",
+     "sDe": "Wo ist das Kino?"
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--hospital",
+     "en": "hospital",
+     "de": "das Krankenhaus",
+     "sEn": "The hospital is opposite the sweet shop.",
+     "sDe": "Das Krankenhaus ist gegenüber vom Süßwarenladen."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--next-to",
+     "en": "next to",
+     "de": "neben",
+     "sEn": "The library is next to the bus stop.",
+     "sDe": "Die Bücherei ist neben der Bushaltestelle."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--between",
+     "en": "between",
+     "de": "zwischen",
+     "sEn": "The post office is between the station and the restaurant.",
+     "sDe": "Die Post ist zwischen dem Bahnhof und dem Restaurant."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--behind",
+     "en": "behind",
+     "de": "hinter",
+     "sEn": "The tree is behind the house.",
+     "sDe": "Der Baum ist hinter dem Haus."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--in-front-of",
+     "en": "in front of",
+     "de": "vor",
+     "sEn": "The yellow car is in front of the restaurant.",
+     "sDe": "Das gelbe Auto steht vor dem Restaurant."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--opposite",
+     "en": "opposite",
+     "de": "gegenüber",
+     "sEn": "The zoo is opposite the museum.",
+     "sDe": "Der Zoo ist gegenüber vom Museum."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--go-straight-on",
+     "en": "go straight on",
+     "de": "geh geradeaus",
+     "sEn": "Go straight on.",
+     "sDe": "Geh geradeaus."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--turn-left",
+     "en": "turn left",
+     "de": "bieg links ab",
+     "sEn": "Turn left at the post office.",
+     "sDe": "Bieg an der Post links ab."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--turn-right",
+     "en": "turn right",
+     "de": "bieg rechts ab",
+     "sEn": "Then turn right.",
+     "sDe": "Dann bieg rechts ab."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--go-past",
+     "en": "go past",
+     "de": "geh vorbei an",
+     "sEn": "Go past the supermarket.",
+     "sDe": "Geh am Supermarkt vorbei."
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--where-s-the-zoo",
+     "en": "Where's the zoo? / Where is the zoo?",
+     "de": "Wo ist der Zoo?",
+     "sEn": "Where's the zoo?",
+     "sDe": "Wo ist der Zoo?"
+    },
+    {
+     "id": "playway-4-in-town-s-5-7--it-s-in-front-of-you",
+     "en": "It's in front of you. / It is in front of you.",
+     "de": "Es ist vor dir.",
+     "sEn": "Turn right. The cinema is in front of you.",
+     "sDe": "Bieg rechts ab. Das Kino ist vor dir."
+    }
+   ]
+  },
+  {
+   "id": "playway-4-birthdays-s-8-10",
+   "name": "Playway 4 – Birthdays (S. 8–10)",
+   "words": [
+    {
+     "id": "playway-4-birthdays-s-8-10--birthday",
+     "en": "birthday",
+     "de": "der Geburtstag",
+     "sEn": "Happy birthday!",
+     "sDe": "Alles Gute zum Geburtstag!"
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--when-is-your-birthday",
+     "en": "When is your birthday?",
+     "de": "Wann hast du Geburtstag?",
+     "sEn": "When is your birthday?",
+     "sDe": "Wann hast du Geburtstag?"
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--my-birthday-is-in-may",
+     "en": "My birthday is in May.",
+     "de": "Ich habe im Mai Geburtstag.",
+     "sEn": "My birthday is in May.",
+     "sDe": "Ich habe im Mai Geburtstag."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--january",
+     "en": "January",
+     "de": "Januar",
+     "sEn": "My birthday is in January.",
+     "sDe": "Ich habe im Januar Geburtstag."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--february",
+     "en": "February",
+     "de": "Februar",
+     "sEn": "February is cold.",
+     "sDe": "Der Februar ist kalt."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--march",
+     "en": "March",
+     "de": "März",
+     "sEn": "In March the birds come back.",
+     "sDe": "Im März kommen die Vögel zurück."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--april",
+     "en": "April",
+     "de": "April",
+     "sEn": "It often rains in April.",
+     "sDe": "Im April regnet es oft."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--may",
+     "en": "May",
+     "de": "Mai",
+     "sEn": "In May the flowers are beautiful.",
+     "sDe": "Im Mai sind die Blumen schön."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--june",
+     "en": "June",
+     "de": "Juni",
+     "sEn": "In June it's warm.",
+     "sDe": "Im Juni ist es warm."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--july",
+     "en": "July",
+     "de": "Juli",
+     "sEn": "We go to the beach in July.",
+     "sDe": "Im Juli fahren wir an den Strand."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--august",
+     "en": "August",
+     "de": "August",
+     "sEn": "In August it's hot.",
+     "sDe": "Im August ist es heiß."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--september",
+     "en": "September",
+     "de": "September",
+     "sEn": "School starts in September.",
+     "sDe": "Im September fängt die Schule an."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--october",
+     "en": "October",
+     "de": "Oktober",
+     "sEn": "In October the leaves fall.",
+     "sDe": "Im Oktober fallen die Blätter."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--november",
+     "en": "November",
+     "de": "November",
+     "sEn": "November is grey.",
+     "sDe": "Der November ist grau."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--december",
+     "en": "December",
+     "de": "Dezember",
+     "sEn": "Christmas is in December.",
+     "sDe": "Weihnachten ist im Dezember."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--spring",
+     "en": "spring",
+     "de": "der Frühling",
+     "sEn": "Is your birthday in spring?",
+     "sDe": "Hast du im Frühling Geburtstag?"
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--summer",
+     "en": "summer",
+     "de": "der Sommer",
+     "sEn": "I love summer.",
+     "sDe": "Ich liebe den Sommer."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--autumn",
+     "en": "autumn",
+     "de": "der Herbst",
+     "sEn": "Is your birthday in autumn?",
+     "sDe": "Hast du im Herbst Geburtstag?"
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--winter",
+     "en": "winter",
+     "de": "der Winter",
+     "sEn": "My birthday is in winter.",
+     "sDe": "Ich habe im Winter Geburtstag."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--party",
+     "en": "party",
+     "de": "die Party, die Feier",
+     "sEn": "My birthday party is on Saturday.",
+     "sDe": "Meine Geburtstagsparty ist am Samstag."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--come-to-my-party",
+     "en": "Come to my party!",
+     "de": "Komm zu meiner Party!",
+     "sEn": "Come to my party on Sunday!",
+     "sDe": "Komm am Sonntag zu meiner Party!"
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--to-bring",
+     "en": "to bring",
+     "de": "mitbringen",
+     "sEn": "Please bring a football.",
+     "sDe": "Bitte bring einen Fußball mit."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--cake",
+     "en": "cake",
+     "de": "der Kuchen",
+     "sEn": "My dad makes the birthday cake.",
+     "sDe": "Mein Papa backt den Geburtstagskuchen."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--ice-cream",
+     "en": "ice cream",
+     "de": "das Eis",
+     "sEn": "My friends bring ice cream.",
+     "sDe": "Meine Freunde bringen Eis mit."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--sandwich",
+     "en": "sandwich",
+     "de": "das Sandwich, das belegte Brot",
+     "sEn": "There are sandwiches on the table.",
+     "sDe": "Auf dem Tisch liegen Sandwiches."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--banana",
+     "en": "banana",
+     "de": "die Banane",
+     "sEn": "I like bananas.",
+     "sDe": "Ich mag Bananen."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--orange",
+     "en": "orange",
+     "de": "die Orange",
+     "sEn": "Bring some oranges.",
+     "sDe": "Bring ein paar Orangen mit."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--orange-juice",
+     "en": "orange juice",
+     "de": "der Orangensaft",
+     "sEn": "Can I have orange juice, please?",
+     "sDe": "Kann ich bitte Orangensaft haben?"
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--apple-juice",
+     "en": "apple juice",
+     "de": "der Apfelsaft",
+     "sEn": "I drink apple juice.",
+     "sDe": "Ich trinke Apfelsaft."
+    },
+    {
+     "id": "playway-4-birthdays-s-8-10--lemonade",
+     "en": "lemonade",
+     "de": "die Limonade",
+     "sEn": "There's cake, lemonade and pizza.",
+     "sDe": "Es gibt Kuchen, Limonade und Pizza."
+    }
+   ]
+  },
+  {
+   "id": "playway-4-shopping-s-11-13",
+   "name": "Playway 4 – Shopping (S. 11–13)",
+   "words": [
+    {
+     "id": "playway-4-shopping-s-11-13--ten",
+     "en": "ten",
+     "de": "zehn",
+     "sEn": "Ten apples, please.",
+     "sDe": "Zehn Äpfel, bitte."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--twenty",
+     "en": "twenty",
+     "de": "zwanzig",
+     "sEn": "The T-shirt is twenty pounds.",
+     "sDe": "Das T-Shirt kostet zwanzig Pfund."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--thirty",
+     "en": "thirty",
+     "de": "dreißig",
+     "sEn": "There are thirty children in my class.",
+     "sDe": "In meiner Klasse sind dreißig Kinder."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--forty",
+     "en": "forty",
+     "de": "vierzig",
+     "sEn": "My mum is forty.",
+     "sDe": "Meine Mama ist vierzig."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--fifty",
+     "en": "fifty",
+     "de": "fünfzig",
+     "sEn": "The trainers are fifty pounds.",
+     "sDe": "Die Turnschuhe kosten fünfzig Pfund."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--sixty",
+     "en": "sixty",
+     "de": "sechzig",
+     "sEn": "Sixty minutes are one hour.",
+     "sDe": "Sechzig Minuten sind eine Stunde."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--seventy",
+     "en": "seventy",
+     "de": "siebzig",
+     "sEn": "It's seventy pence.",
+     "sDe": "Es kostet siebzig Pence."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--eighty",
+     "en": "eighty",
+     "de": "achtzig",
+     "sEn": "They're eighty pence.",
+     "sDe": "Sie kosten achtzig Pence."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--ninety",
+     "en": "ninety",
+     "de": "neunzig",
+     "sEn": "My grandpa is ninety.",
+     "sDe": "Mein Opa ist neunzig."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--a-hundred",
+     "en": "a hundred / one hundred",
+     "de": "hundert",
+     "sEn": "I can count to a hundred.",
+     "sDe": "Ich kann bis hundert zählen."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--how-much-is-the-book",
+     "en": "How much is the book?",
+     "de": "Wie viel kostet das Buch?",
+     "sEn": "How much is the book?",
+     "sDe": "Wie viel kostet das Buch?"
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--how-much-are-the-sweets",
+     "en": "How much are the sweets?",
+     "de": "Wie viel kosten die Süßigkeiten?",
+     "sEn": "How much are the sweets?",
+     "sDe": "Wie viel kosten die Süßigkeiten?"
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--it-s-ten-pounds",
+     "en": "It's ten pounds. / It is ten pounds.",
+     "de": "Es kostet zehn Pfund.",
+     "sEn": "It's ten pounds.",
+     "sDe": "Es kostet zehn Pfund."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--they-re-eighty-pence",
+     "en": "They're eighty pence. / They are eighty pence.",
+     "de": "Sie kosten achtzig Pence.",
+     "sEn": "They're eighty pence.",
+     "sDe": "Sie kosten achtzig Pence."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--pound",
+     "en": "pound",
+     "de": "das Pfund (Geld)",
+     "sEn": "The book is ten pounds.",
+     "sDe": "Das Buch kostet zehn Pfund."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--sweets",
+     "en": "sweets",
+     "de": "die Süßigkeiten",
+     "sEn": "I like sweets.",
+     "sDe": "Ich mag Süßigkeiten."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--pencil",
+     "en": "pencil",
+     "de": "der Bleistift",
+     "sEn": "How much is the pencil?",
+     "sDe": "Wie viel kostet der Bleistift?"
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--book",
+     "en": "book",
+     "de": "das Buch",
+     "sEn": "This is my favourite book.",
+     "sDe": "Das ist mein Lieblingsbuch."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--pullover",
+     "en": "pullover",
+     "de": "der Pullover",
+     "sEn": "The pullover is orange.",
+     "sDe": "Der Pullover ist orange."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--t-shirt",
+     "en": "T-shirt",
+     "de": "das T-Shirt",
+     "sEn": "I've got a yellow T-shirt.",
+     "sDe": "Ich habe ein gelbes T-Shirt."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--jeans",
+     "en": "jeans",
+     "de": "die Jeans",
+     "sEn": "My jeans are blue.",
+     "sDe": "Meine Jeans ist blau."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--trainers",
+     "en": "trainers",
+     "de": "die Turnschuhe",
+     "sEn": "I need new trainers.",
+     "sDe": "Ich brauche neue Turnschuhe."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--shoes",
+     "en": "shoes",
+     "de": "die Schuhe",
+     "sEn": "The shoes are sixty-five pounds.",
+     "sDe": "Die Schuhe kosten fünfundsechzig Pfund."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--boots",
+     "en": "boots",
+     "de": "die Stiefel",
+     "sEn": "The boots are purple.",
+     "sDe": "Die Stiefel sind lila."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--to-go-shopping",
+     "en": "to go shopping",
+     "de": "einkaufen gehen",
+     "sEn": "I often go shopping with my mum.",
+     "sDe": "Ich gehe oft mit meiner Mama einkaufen."
+    },
+    {
+     "id": "playway-4-shopping-s-11-13--to-buy",
+     "en": "to buy",
+     "de": "kaufen",
+     "sEn": "What do you buy?",
+     "sDe": "Was kaufst du?"
+    }
+   ]
+  },
+  {
+   "id": "playway-4-free-time-s-14-16",
+   "name": "Playway 4 – Free time (S. 14–16)",
+   "words": [
+    {
+     "id": "playway-4-free-time-s-14-16--free-time",
+     "en": "free time",
+     "de": "die Freizeit",
+     "sEn": "What do you do in your free time?",
+     "sDe": "Was machst du in deiner Freizeit?"
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-swim",
+     "en": "to swim",
+     "de": "schwimmen",
+     "sEn": "I can swim.",
+     "sDe": "Ich kann schwimmen."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-cook",
+     "en": "to cook",
+     "de": "kochen",
+     "sEn": "My dad often cooks dinner.",
+     "sDe": "Mein Papa kocht oft das Abendessen."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-dance",
+     "en": "to dance",
+     "de": "tanzen",
+     "sEn": "The boy likes to dance.",
+     "sDe": "Der Junge tanzt gern."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-skate",
+     "en": "to skate",
+     "de": "Inliner fahren, skaten",
+     "sEn": "The girl likes to skate.",
+     "sDe": "Das Mädchen skatet gern."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-ski",
+     "en": "to ski",
+     "de": "Ski fahren",
+     "sEn": "Can you ski? Yes, I can.",
+     "sDe": "Kannst du Ski fahren? Ja."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-sail-a-boat",
+     "en": "to sail a boat",
+     "de": "segeln",
+     "sEn": "My sister can sail a boat.",
+     "sDe": "Meine Schwester kann segeln."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-ride-a-bike",
+     "en": "to ride a bike",
+     "de": "Fahrrad fahren",
+     "sEn": "The girl rides a bike.",
+     "sDe": "Das Mädchen fährt Fahrrad."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-play-football",
+     "en": "to play football",
+     "de": "Fußball spielen",
+     "sEn": "The girls play football.",
+     "sDe": "Die Mädchen spielen Fußball."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-play-volleyball",
+     "en": "to play volleyball",
+     "de": "Volleyball spielen",
+     "sEn": "My brother can't play volleyball.",
+     "sDe": "Mein Bruder kann nicht Volleyball spielen."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-play-the-saxophone",
+     "en": "to play the saxophone",
+     "de": "Saxofon spielen",
+     "sEn": "He plays the saxophone.",
+     "sDe": "Er spielt Saxofon."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-play-the-piano",
+     "en": "to play the piano",
+     "de": "Klavier spielen",
+     "sEn": "I play the piano every day.",
+     "sDe": "Ich spiele jeden Tag Klavier."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--to-feed-the-ducks",
+     "en": "to feed the ducks",
+     "de": "die Enten füttern",
+     "sEn": "The boy feeds the ducks.",
+     "sDe": "Der Junge füttert die Enten."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--can-you-swim",
+     "en": "Can you swim?",
+     "de": "Kannst du schwimmen?",
+     "sEn": "Can you swim?",
+     "sDe": "Kannst du schwimmen?"
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--yes-i-can",
+     "en": "Yes, I can.",
+     "de": "Ja, ich kann es.",
+     "sEn": "Can you ski? Yes, I can.",
+     "sDe": "Kannst du Ski fahren? Ja."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--no-i-can-t",
+     "en": "No, I can't. / No, I cannot.",
+     "de": "Nein, ich kann es nicht.",
+     "sEn": "Can you dance? No, I can't.",
+     "sDe": "Kannst du tanzen? Nein."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--are-you-good-at-it",
+     "en": "Are you good at it?",
+     "de": "Bist du gut darin?",
+     "sEn": "Are you good at it? No, not really.",
+     "sDe": "Bist du gut darin? Nein, nicht wirklich."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--no-not-really",
+     "en": "No, not really.",
+     "de": "Nein, nicht wirklich.",
+     "sEn": "Are you good at football? No, not really.",
+     "sDe": "Bist du gut im Fußball? Nein, nicht wirklich."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--every-day",
+     "en": "every day",
+     "de": "jeden Tag",
+     "sEn": "I read every day.",
+     "sDe": "Ich lese jeden Tag."
+    },
+    {
+     "id": "playway-4-free-time-s-14-16--often",
+     "en": "often",
+     "de": "oft",
+     "sEn": "I often ride my bike.",
+     "sDe": "Ich fahre oft Fahrrad."
+    }
+   ]
+  },
+  {
+   "id": "playway-4-feelings-s-17-19",
+   "name": "Playway 4 – Feelings (S. 17–19)",
+   "words": [
+    {
+     "id": "playway-4-feelings-s-17-19--feelings",
+     "en": "feelings",
+     "de": "die Gefühle",
+     "sEn": "How are you today?",
+     "sDe": "Wie geht es dir heute?"
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--happy",
+     "en": "happy",
+     "de": "glücklich, froh",
+     "sEn": "Dogs make me happy.",
+     "sDe": "Hunde machen mich glücklich."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--sad",
+     "en": "sad",
+     "de": "traurig",
+     "sEn": "Maddy is sad.",
+     "sDe": "Maddy ist traurig."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--angry",
+     "en": "angry",
+     "de": "wütend, böse",
+     "sEn": "They're very angry.",
+     "sDe": "Sie sind sehr wütend."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--tired",
+     "en": "tired",
+     "de": "müde",
+     "sEn": "I'm often tired in the morning.",
+     "sDe": "Morgens bin ich oft müde."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--scared",
+     "en": "scared",
+     "de": "ängstlich, verängstigt",
+     "sEn": "Is she scared of spiders?",
+     "sDe": "Hat sie Angst vor Spinnen?"
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--nervous",
+     "en": "nervous",
+     "de": "nervös, aufgeregt",
+     "sEn": "The maths test makes her nervous.",
+     "sDe": "Der Mathetest macht sie nervös."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--bored",
+     "en": "bored",
+     "de": "gelangweilt",
+     "sEn": "Are they bored?",
+     "sDe": "Langweilen sie sich?"
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--are-you-happy",
+     "en": "Are you happy?",
+     "de": "Bist du glücklich?",
+     "sEn": "Are you happy? Yes, I am.",
+     "sDe": "Bist du glücklich? Ja."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--yes-i-am",
+     "en": "Yes, I am.",
+     "de": "Ja (, bin ich).",
+     "sEn": "Are you tired? Yes, I am.",
+     "sDe": "Bist du müde? Ja."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--is-she-angry",
+     "en": "Is she angry?",
+     "de": "Ist sie wütend?",
+     "sEn": "Is she angry? No, she's not.",
+     "sDe": "Ist sie wütend? Nein."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--no-she-s-not",
+     "en": "No, she's not. / No, she is not. / No, she isn't.",
+     "de": "Nein (, ist sie nicht).",
+     "sEn": "Is she sad? No, she's not.",
+     "sDe": "Ist sie traurig? Nein."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--are-they-scared",
+     "en": "Are they scared?",
+     "de": "Haben sie Angst?",
+     "sEn": "Are they scared? Yes, they are.",
+     "sDe": "Haben sie Angst? Ja."
+    },
+    {
+     "id": "playway-4-feelings-s-17-19--yes-they-are",
+     "en": "Yes, they are.",
+     "de": "Ja (, sind sie).",
+     "sEn": "Are they bored? Yes, they are.",
+     "sDe": "Langweilen sie sich? Ja."
+    }
+   ]
+  },
+  {
+   "id": "playway-4-time-s-20-22",
+   "name": "Playway 4 – Time (S. 20–22)",
+   "words": [
+    {
+     "id": "playway-4-time-s-20-22--time",
+     "en": "time",
+     "de": "die Uhrzeit, die Zeit",
+     "sEn": "What's the time?",
+     "sDe": "Wie spät ist es?"
+    },
+    {
+     "id": "playway-4-time-s-20-22--what-s-the-time",
+     "en": "What's the time? / What is the time?",
+     "de": "Wie spät ist es?",
+     "sEn": "What's the time? It's three o'clock.",
+     "sDe": "Wie spät ist es? Es ist drei Uhr."
+    },
+    {
+     "id": "playway-4-time-s-20-22--it-s-eight-o-clock",
+     "en": "It's eight o'clock. / It is eight o'clock.",
+     "de": "Es ist acht Uhr.",
+     "sEn": "It's eight o'clock.",
+     "sDe": "Es ist acht Uhr."
+    },
+    {
+     "id": "playway-4-time-s-20-22--quarter-past",
+     "en": "quarter past",
+     "de": "Viertel nach",
+     "sEn": "It's quarter past three.",
+     "sDe": "Es ist Viertel nach drei."
+    },
+    {
+     "id": "playway-4-time-s-20-22--half-past",
+     "en": "half past",
+     "de": "halb (30 Minuten nach)",
+     "sEn": "It's half past three.",
+     "sDe": "Es ist halb vier."
+    },
+    {
+     "id": "playway-4-time-s-20-22--quarter-to",
+     "en": "quarter to",
+     "de": "Viertel vor",
+     "sEn": "It's quarter to four.",
+     "sDe": "Es ist Viertel vor vier."
+    },
+    {
+     "id": "playway-4-time-s-20-22--clock",
+     "en": "clock",
+     "de": "die Uhr",
+     "sEn": "The clock is on the wall.",
+     "sDe": "Die Uhr hängt an der Wand."
+    },
+    {
+     "id": "playway-4-time-s-20-22--i-get-up-at-seven-o-clock",
+     "en": "I get up at seven o'clock.",
+     "de": "Ich stehe um sieben Uhr auf.",
+     "sEn": "I get up at seven o'clock.",
+     "sDe": "Ich stehe um sieben Uhr auf."
+    },
+    {
+     "id": "playway-4-time-s-20-22--i-go-to-school-at-quarter-to-eight",
+     "en": "I go to school at quarter to eight.",
+     "de": "Ich gehe um Viertel vor acht zur Schule.",
+     "sEn": "I go to school at quarter to eight.",
+     "sDe": "Ich gehe um Viertel vor acht zur Schule."
+    },
+    {
+     "id": "playway-4-time-s-20-22--i-come-home-at-one-o-clock",
+     "en": "I come home at one o'clock.",
+     "de": "Ich komme um ein Uhr nach Hause.",
+     "sEn": "I come home at one o'clock.",
+     "sDe": "Ich komme um ein Uhr nach Hause."
+    },
+    {
+     "id": "playway-4-time-s-20-22--i-go-to-bed-at-eight-o-clock",
+     "en": "I go to bed at eight o'clock.",
+     "de": "Ich gehe um acht Uhr ins Bett.",
+     "sEn": "I go to bed at eight o'clock.",
+     "sDe": "Ich gehe um acht Uhr ins Bett."
+    },
+    {
+     "id": "playway-4-time-s-20-22--morning",
+     "en": "morning",
+     "de": "der Morgen",
+     "sEn": "I'm tired in the morning.",
+     "sDe": "Morgens bin ich müde."
+    },
+    {
+     "id": "playway-4-time-s-20-22--afternoon",
+     "en": "afternoon",
+     "de": "der Nachmittag",
+     "sEn": "I play football in the afternoon.",
+     "sDe": "Nachmittags spiele ich Fußball."
+    },
+    {
+     "id": "playway-4-time-s-20-22--evening",
+     "en": "evening",
+     "de": "der Abend",
+     "sEn": "We watch TV in the evening.",
+     "sDe": "Abends sehen wir fern."
+    }
+   ]
+  },
+  {
+   "id": "playway-4-at-home-s-23-25",
+   "name": "Playway 4 – At home (S. 23–25)",
+   "words": [
+    {
+     "id": "playway-4-at-home-s-23-25--home",
+     "en": "home",
+     "de": "das Zuhause",
+     "sEn": "I'm at home.",
+     "sDe": "Ich bin zu Hause."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--house",
+     "en": "house",
+     "de": "das Haus",
+     "sEn": "Our house is next to the playground.",
+     "sDe": "Unser Haus ist neben dem Spielplatz."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--kitchen",
+     "en": "kitchen",
+     "de": "die Küche",
+     "sEn": "Mum is in the kitchen.",
+     "sDe": "Mama ist in der Küche."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--living-room",
+     "en": "living room",
+     "de": "das Wohnzimmer",
+     "sEn": "The sofa is in the living room.",
+     "sDe": "Das Sofa steht im Wohnzimmer."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--bedroom",
+     "en": "bedroom",
+     "de": "das Schlafzimmer",
+     "sEn": "My bedroom is small.",
+     "sDe": "Mein Schlafzimmer ist klein."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--bathroom",
+     "en": "bathroom",
+     "de": "das Badezimmer",
+     "sEn": "The bathroom is upstairs.",
+     "sDe": "Das Badezimmer ist oben."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--hall",
+     "en": "hall",
+     "de": "der Flur",
+     "sEn": "My shoes are in the hall.",
+     "sDe": "Meine Schuhe sind im Flur."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--attic",
+     "en": "attic",
+     "de": "der Dachboden",
+     "sEn": "There are old toys in the attic.",
+     "sDe": "Auf dem Dachboden ist altes Spielzeug."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--stairs",
+     "en": "stairs",
+     "de": "die Treppe",
+     "sEn": "The cat sits on the stairs.",
+     "sDe": "Die Katze sitzt auf der Treppe."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--floor",
+     "en": "floor",
+     "de": "der Fußboden",
+     "sEn": "The socks are on the floor.",
+     "sDe": "Die Socken liegen auf dem Boden."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--sofa",
+     "en": "sofa",
+     "de": "das Sofa",
+     "sEn": "The T-shirt is on the sofa.",
+     "sDe": "Das T-Shirt liegt auf dem Sofa."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--bed",
+     "en": "bed",
+     "de": "das Bett",
+     "sEn": "The books are on the bed.",
+     "sDe": "Die Bücher liegen auf dem Bett."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--table",
+     "en": "table",
+     "de": "der Tisch",
+     "sEn": "The cake is on the table.",
+     "sDe": "Der Kuchen steht auf dem Tisch."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--lamp",
+     "en": "lamp",
+     "de": "die Lampe",
+     "sEn": "The lamp is next to the bed.",
+     "sDe": "Die Lampe steht neben dem Bett."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--wardrobe",
+     "en": "wardrobe",
+     "de": "der Kleiderschrank",
+     "sEn": "My clothes are in the wardrobe.",
+     "sDe": "Meine Kleidung ist im Kleiderschrank."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--washbasin",
+     "en": "washbasin",
+     "de": "das Waschbecken",
+     "sEn": "The washbasin is in the bathroom.",
+     "sDe": "Das Waschbecken ist im Badezimmer."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--desk",
+     "en": "desk",
+     "de": "der Schreibtisch",
+     "sEn": "My pullover is on the desk.",
+     "sDe": "Mein Pullover liegt auf dem Schreibtisch."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--schoolbag",
+     "en": "schoolbag",
+     "de": "die Schultasche",
+     "sEn": "The schoolbag is in front of the wardrobe.",
+     "sDe": "Die Schultasche steht vor dem Kleiderschrank."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--socks",
+     "en": "socks",
+     "de": "die Socken",
+     "sEn": "My socks are red.",
+     "sDe": "Meine Socken sind rot."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--on",
+     "en": "on",
+     "de": "auf",
+     "sEn": "The book is on the table.",
+     "sDe": "Das Buch liegt auf dem Tisch."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--under",
+     "en": "under",
+     "de": "unter",
+     "sEn": "My cat is under the bed.",
+     "sDe": "Meine Katze ist unter dem Bett."
+    },
+    {
+     "id": "playway-4-at-home-s-23-25--in",
+     "en": "in",
+     "de": "in",
+     "sEn": "The football is in the box.",
+     "sDe": "Der Fußball ist in der Kiste."
+    }
+   ]
+  },
+  {
+   "id": "playway-4-food-and-drink-s-26-28",
+   "name": "Playway 4 – Food and drink (S. 26–28)",
+   "words": [
+    {
+     "id": "playway-4-food-and-drink-s-26-28--food",
+     "en": "food",
+     "de": "das Essen",
+     "sEn": "I like Italian food.",
+     "sDe": "Ich mag italienisches Essen."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--drink",
+     "en": "drink",
+     "de": "das Getränk",
+     "sEn": "What would you like to drink?",
+     "sDe": "Was möchtest du trinken?"
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--what-would-you-like-to-eat",
+     "en": "What would you like to eat?",
+     "de": "Was möchtest du essen?",
+     "sEn": "What would you like to eat?",
+     "sDe": "Was möchtest du essen?"
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--i-d-like-the-steak-please",
+     "en": "I'd like the steak, please. / I would like the steak, please.",
+     "de": "Ich hätte gern das Steak, bitte.",
+     "sEn": "I'd like the steak, please.",
+     "sDe": "Ich hätte gern das Steak, bitte."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--mixed-salad",
+     "en": "mixed salad",
+     "de": "der gemischte Salat",
+     "sEn": "I'd like a mixed salad, please.",
+     "sDe": "Ich hätte gern einen gemischten Salat, bitte."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--soup",
+     "en": "soup",
+     "de": "die Suppe",
+     "sEn": "My favourite starter is chicken soup.",
+     "sDe": "Meine Lieblingsvorspeise ist Hühnersuppe."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--sausages",
+     "en": "sausages",
+     "de": "die Würstchen",
+     "sEn": "I'd like sausages and a lemonade.",
+     "sDe": "Ich hätte gern Würstchen und eine Limonade."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--chicken",
+     "en": "chicken",
+     "de": "das Hähnchen",
+     "sEn": "I'd like the chicken with chips, please.",
+     "sDe": "Ich hätte gern das Hähnchen mit Pommes, bitte."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--chips",
+     "en": "chips",
+     "de": "die Pommes frites",
+     "sEn": "Chips are my favourite food.",
+     "sDe": "Pommes sind mein Lieblingsessen."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--hamburger",
+     "en": "hamburger",
+     "de": "der Hamburger",
+     "sEn": "I'd like a hamburger, please.",
+     "sDe": "Ich hätte gern einen Hamburger, bitte."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--steak",
+     "en": "steak",
+     "de": "das Steak",
+     "sEn": "Dad likes steak.",
+     "sDe": "Papa mag Steak."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--pizza",
+     "en": "pizza",
+     "de": "die Pizza",
+     "sEn": "We often eat pizza.",
+     "sDe": "Wir essen oft Pizza."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--spaghetti",
+     "en": "spaghetti",
+     "de": "die Spaghetti",
+     "sEn": "I really like spaghetti for dinner.",
+     "sDe": "Ich esse wirklich gern Spaghetti zum Abendessen."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--rice",
+     "en": "rice",
+     "de": "der Reis",
+     "sEn": "We have rice with chicken.",
+     "sDe": "Wir essen Reis mit Hähnchen."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--beans",
+     "en": "beans",
+     "de": "die Bohnen",
+     "sEn": "I don't like beans.",
+     "sDe": "Ich mag keine Bohnen."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--peas",
+     "en": "peas",
+     "de": "die Erbsen",
+     "sEn": "Peas are green.",
+     "sDe": "Erbsen sind grün."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--cheese",
+     "en": "cheese",
+     "de": "der Käse",
+     "sEn": "I like cheese.",
+     "sDe": "Ich mag Käse."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--nuts",
+     "en": "nuts",
+     "de": "die Nüsse",
+     "sEn": "The squirrel eats nuts.",
+     "sDe": "Das Eichhörnchen frisst Nüsse."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--pie",
+     "en": "pie",
+     "de": "die Pastete, der gedeckte Kuchen",
+     "sEn": "Grandma makes a pie.",
+     "sDe": "Oma macht eine Pastete."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--apple-pie",
+     "en": "apple pie",
+     "de": "der Apfelkuchen",
+     "sEn": "Apple pie is my favourite dessert.",
+     "sDe": "Apfelkuchen ist mein Lieblingsnachtisch."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--fruit-salad",
+     "en": "fruit salad",
+     "de": "der Obstsalat",
+     "sEn": "I'd like a fruit salad, please.",
+     "sDe": "Ich hätte gern einen Obstsalat, bitte."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--cheese-cake",
+     "en": "cheese cake",
+     "de": "der Käsekuchen",
+     "sEn": "Mum makes a cheese cake.",
+     "sDe": "Mama backt einen Käsekuchen."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--chocolate",
+     "en": "chocolate",
+     "de": "die Schokolade",
+     "sEn": "I love chocolate.",
+     "sDe": "Ich liebe Schokolade."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--yoghurt",
+     "en": "yoghurt",
+     "de": "der Joghurt",
+     "sEn": "I never have yoghurt for breakfast.",
+     "sDe": "Ich esse nie Joghurt zum Frühstück."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--coffee",
+     "en": "coffee",
+     "de": "der Kaffee",
+     "sEn": "I'd like a coffee and a cake, please.",
+     "sDe": "Ich hätte gern einen Kaffee und einen Kuchen, bitte."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--tea",
+     "en": "tea",
+     "de": "der Tee",
+     "sEn": "Grandpa drinks tea.",
+     "sDe": "Opa trinkt Tee."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--cola",
+     "en": "cola",
+     "de": "die Cola",
+     "sEn": "Can I have a cola, please?",
+     "sDe": "Kann ich bitte eine Cola haben?"
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--mineral-water",
+     "en": "mineral water",
+     "de": "das Mineralwasser",
+     "sEn": "I'd like a mineral water, please.",
+     "sDe": "Ich hätte gern ein Mineralwasser, bitte."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--breakfast",
+     "en": "breakfast",
+     "de": "das Frühstück",
+     "sEn": "I have bread for breakfast.",
+     "sDe": "Ich esse Brot zum Frühstück."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--dinner",
+     "en": "dinner",
+     "de": "das Abendessen",
+     "sEn": "We have dinner at six.",
+     "sDe": "Wir essen um sechs zu Abend."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--starter",
+     "en": "starter",
+     "de": "die Vorspeise",
+     "sEn": "My favourite starter is soup.",
+     "sDe": "Meine Lieblingsvorspeise ist Suppe."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--main-course",
+     "en": "main course",
+     "de": "das Hauptgericht",
+     "sEn": "Fish is my main course.",
+     "sDe": "Fisch ist mein Hauptgericht."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--dessert",
+     "en": "dessert",
+     "de": "der Nachtisch",
+     "sEn": "I often have ice cream for dessert.",
+     "sDe": "Ich esse oft Eis zum Nachtisch."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--sometimes",
+     "en": "sometimes",
+     "de": "manchmal",
+     "sEn": "We sometimes go to a restaurant.",
+     "sDe": "Manchmal gehen wir in ein Restaurant."
+    },
+    {
+     "id": "playway-4-food-and-drink-s-26-28--never",
+     "en": "never",
+     "de": "nie",
+     "sEn": "I never drink coffee.",
+     "sDe": "Ich trinke nie Kaffee."
+    }
+   ]
+  }
+ ]
+}

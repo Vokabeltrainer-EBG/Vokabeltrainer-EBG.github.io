@@ -50,3 +50,9 @@ Mehrere richtige Antworten mit `/`. Das Zielwort muss wörtlich im englischen Sa
 - Pro Runde 4 neue Playway-Wörter, dazu 2 pro Tag aus „Fit für Klasse 5“ (`benno/lektionen/basis.txt`); sind alle Playway-Wörter angefangen, füllt „Fit für Klasse 5“ auf.
 - Kein Vokabeltest, keine Grammatik/Texte, nur Englisch. Farbe Blau, Icon `icon-benno.png`.
 - In Satzbausteinen wie „I am …“ werden die Pünktchen beim Eintippen ignoriert.
+
+## Samen für korrigierte Texte
+- `tools/korrekturblatt.py` schreibt zusätzlich `samen-<code>-<aufgabe>.json`, wenn im Korrektur-JSON `"pid"` (z. B. `paula`) und `"task"` (Aufgaben-ID aus `<kind>/schreiben.json`) stehen.
+- Das Kind löst die Datei unter „Texte schreiben“ → „Korrektur einlösen“ ein (jede Datei nur einmal, nur beim richtigen Kind).
+- Belohnung nach Bewertung: üe 40, e 30, te 20, ne 10 – gutgeschrieben wie schwere richtige Antworten (gibt Samen und zählt fürs Freischalten der Farm).
+- Grammatik: jede richtige Antwort zählt wie eine schwere Vokabel-Antwort. Benno hat keine Farm (`farm:false`).

@@ -50,3 +50,22 @@ async def pdf():
         await pg.pdf(path=str(out), format="A4", margin={"top":"15mm","bottom":"15mm","left":"15mm","right":"15mm"})
         await b.close()
 asyncio.run(pdf()); print("gespeichert:", out)
+
+# Belohnungsdatei: das Kind löst sie in der App unter „Texte schreiben“ ein -> Samen für die Farm.
+# Nötig im JSON: "pid" (Code des Kindes, z. B. "paula") und "task" (Aufgaben-ID aus <kind>/schreiben.json).
+SAMEN = {"üe": 40, "e": 30, "te": 20, "ne": 10}
+def pruef(s):
+    h = 5381
+    for ch in s:
+        h = ((h * 33) ^ ord(ch)) & 0xFFFFFFFF
+    return format(h, "08x")
+if d.get("pid") and d.get("task"):
+    import secrets, json as _j
+    n = SAMEN.get(d.get("bewertung", ""), 20)
+    rid = secrets.token_hex(6)
+    r = {"typ": "wortkasten-korrektur", "kind": d["pid"], "aufgabe": d["task"], "titel": d.get("aufgabe", ""),
+         "bewertung": d.get("bewertung", ""), "samen": n, "id": rid,
+         "pruef": pruef(f'{d["pid"]}|{d["task"]}|{n}|{rid}|wk-korrektur')}
+    rp = out.with_name(f'samen-{d["pid"]}-{d["task"]}.json')
+    rp.write_text(_j.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("Belohnung:", rp, f"({n} Antworten fürs Farm-Konto)")

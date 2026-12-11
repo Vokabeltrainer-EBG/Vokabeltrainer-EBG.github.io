@@ -269,7 +269,7 @@ label.btn{user-select:none;-webkit-user-select:none}
 const PROFILES = {
   emil:  {name:"Emil",  title:"Emils Wortkasten",  short:"Emils Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",match:"Unit 2",until:"2026-12-11"}, gram:["present-simple","present-progressive","present-vs-progressive","simple-past","was-were","past-progressive","present-perfect","past-vs-perfect","going-to","will-future","if-1","plural","pronouns","possessive","reflexive","relative","comparison","adverbs","some-any","quantity","modals","have-to"]},
   paula: {name:"Paula", title:"Paulas Wortkasten", short:"Paulas Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",ids:["lighthouse-1-s-219","lighthouse-1-s-220","lighthouse-1-s-221","lighthouse-1-s-222","lighthouse-1-s-223","lighthouse-1-s-224"],until:"2026-12-14"}, gram:["present-simple","present-progressive","present-vs-progressive","simple-past","was-were","going-to","plural","pronouns","possessive","comparison","some-any","modals"]},
-  benno: {name:"Benno", title:"Bennos Wortkasten", short:"Bennos Wörter", langs:["en"], modes:["karte","mc","paare","hoeren","tippen"], newPer:4, perDay:10, test:false, noMigrate:true,
+  benno: {name:"Benno", title:"Bennos Wortkasten", short:"Bennos Wörter", langs:["en"], modes:["karte","mc","paare","hoeren","tippen"], newPer:4, perDay:10, test:false, noMigrate:true, farm:false,
           basis:{title:"Fit für Klasse 5", perDay:2, inOrder:true, fill:true,
                  parent:"Grundwortschatz für den Start in Klasse 5 (Zahlen, Farben, Familie, Schulsachen, Classroom English …). Pro Tag kommen bis zu 2 neue Wörter dazu; sind alle Playway-Wörter angefangen, füllt dieser Bereich die neuen Wörter auf.",
                  kid:"Damit bist du fit für Klasse 5. Jeden Tag kommen ein paar neue Wörter in deine Runde."}}
@@ -414,15 +414,15 @@ function basisStartedToday(){
 
 /* ---------- Farm: richtige Antworten an die Farm weitergeben ---------- */
 const FARM_GOAL=60, FARM_KEY="farm-"+PID+".v1", FARM_INBOX="farm-"+PID+".inbox";
-function farmAdd(hard){try{const d=new Date(),k=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
-  const ib=JSON.parse(localStorage.getItem(FARM_INBOX)||"{}")||{};const e=ib[k]||(ib[k]={e:0,h:0});if(hard)e.h++;else e.e++;localStorage.setItem(FARM_INBOX,JSON.stringify(ib))}catch(e){}}
+function farmAdd(hard,n){if(PROF.farm===false)return;n=n||1;try{const d=new Date(),k=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  const ib=JSON.parse(localStorage.getItem(FARM_INBOX)||"{}")||{};const e=ib[k]||(ib[k]={e:0,h:0});if(hard)e.h+=n;else e.e+=n;localStorage.setItem(FARM_INBOX,JSON.stringify(ib))}catch(e){}}
 function farmState(){let f=null,ib={};try{f=JSON.parse(localStorage.getItem(FARM_KEY)||"null");ib=JSON.parse(localStorage.getItem(FARM_INBOX)||"{}")||{}}catch(e){}
   const pend=Object.values(ib).reduce((a,x)=>a+(x.e||0)+(x.h||0),0);
   if(f&&f.unlocked&&!f.playing)return{ready:true,n:FARM_GOAL};
   const base=f&&!f.playing?(f.cnt||0):0;const n=Math.min(FARM_GOAL,base+pend);return{ready:n>=FARM_GOAL,n,playing:!!(f&&f.playing&&!pend)}}
-function farmDone(n){if(!n)return"";const f=farmState();
+function farmDone(n){if(!n||PROF.farm===false)return"";const f=farmState();
   return `<a class="card farmcard" href="farm/"><img src="farm/assets/i-wheat.png" alt=""><div><div class="eyebrow">Für deine Farm</div><b>+${n} richtige Antworten</b><div class="muted small">${f.ready?"Geschafft – du darfst jetzt auf deiner Farm spielen!":f.playing?"Das gibt neue Samen für deine Farm.":`Noch ${FARM_GOAL-f.n} bis zum Spielen (${f.n} / ${FARM_GOAL}).`}</div><div class="fbar"><i style="width:${Math.round(100*f.n/FARM_GOAL)}%"></i></div></div><span class="btn ${f.ready?"primary":"ghost"}">${f.ready?"Spielen":"Ansehen"}</span></a>`}
-function farmCard(){const f=farmState();
+function farmCard(){if(PROF.farm===false)return"";const f=farmState();
   return `<a class="card farmcard" href="farm/"><img src="farm/assets/i-wheat.png" alt=""><div><div class="eyebrow">Belohnung</div><b>Deine Farm</b><div class="muted small">${f.ready?"Freigeschaltet – du darfst spielen!":f.playing?"Du spielst gerade. Neue Antworten bringen Samen; für die nächsten 60 zählen sie nach dem Feierabend (oder ab morgen).":`${f.n} / ${FARM_GOAL} richtige Antworten bis zum Spielen · anschauen geht immer`}</div><div class="fbar"><i style="width:${Math.round(100*f.n/FARM_GOAL)}%"></i></div></div><span class="btn ${f.ready?"primary":"ghost"}">${f.ready?"Spielen":"Ansehen"}</span></a>`}
 function grade(wid,mid,ok,free){
   const p=Object.assign({},P(wid,mid)); const before=p.box;
@@ -1468,14 +1468,29 @@ function gSubmit(){const r=ui.g,it=r.items[r.i];const v=document.getElementById(
   if(c.ok)farmAdd(true);
   render();setTimeout(()=>{const b=document.getElementById("gnext");if(b)b.focus()},50)}
 /* Schreiben */
+function pruefsum(s){let h=5381;for(const ch of s)h=(Math.imul(h,33)^ch.codePointAt(0))>>>0;return h.toString(16).padStart(8,"0")}
+function redeem(o){
+  const task=GX.ok?GX.stages.flatMap(s=>s.tasks).find(x=>x.id===o.aufgabe):null;
+  if(o.kind!==PID){toast(`Diese Korrektur gehört ${PROFILES[o.kind]?PROFILES[o.kind].name:"jemand anderem"}.`);return}
+  if(!(o.samen>0)||pruefsum(`${o.kind}|${o.aufgabe}|${o.samen}|${o.id}|wk-korrektur`)!==o.pruef){toast("Diese Datei ist beschädigt.");return}
+  S.redeemed=S.redeemed||[];
+  if(S.redeemed.includes(o.id)){toast("Diese Korrektur hast du schon eingelöst.");return}
+  S.redeemed.push(o.id);
+  S.write=S.write||{};S.write[o.aufgabe]=Object.assign({},wS(o.aufgabe),{sent:wS(o.aufgabe).sent||Date.now(),korr:{at:Date.now(),bew:o.bewertung||"",samen:o.samen}});
+  save();farmAdd(true,o.samen);
+  ui.reward={titel:task?task.title:(o.titel||"Dein Text"),bew:o.bewertung||"",n:o.samen};render();
+}
 const wS=id=>{S.write=S.write||{};return S.write[id]||{}};
 const stageOpen=st=>st.n===1||(GX.stages.find(x=>x.n===st.n-1)||{tasks:[]}).tasks.some(t=>wS(t.id).sent);
 function vWriting(){
   if(!GX.ok)return `<header class="top"><button class="btn ghost" data-act="go" data-v="home">← Zurück</button></header><p class="muted">Wird geladen …</p>`;
   return `<header class="top"><button class="btn ghost" data-act="go" data-v="home">← Zurück</button></header>
-  <h1>Texte schreiben</h1><p class="muted">Schreib deinen Text auf Papier. Fotografiere ihn und schick ihn an deine Eltern – du bekommst ein Korrekturblatt zurück. Wenn du einen Text einer Stufe abgegeben hast, geht die nächste Stufe auf.</p>
+  <h1>Texte schreiben</h1><p class="muted">Schreib deinen Text auf Papier. Fotografiere ihn und schick ihn an deine Eltern – du bekommst ein Korrekturblatt und eine Belohnungsdatei zurück. Wenn du einen Text einer Stufe abgegeben hast, geht die nächste Stufe auf.</p>
+  ${ui.reward?`<section class="card hero"><div class="eyebrow">Korrektur eingelöst</div><b>${esc(ui.reward.titel)}${ui.reward.bew?` · ${esc(ui.reward.bew)}`:""}</b><p>+${ui.reward.n} richtige Antworten für deine Farm – das gibt viele Samen!</p><a class="btn primary" href="farm/" style="text-decoration:none">Zur Farm</a></section>`:""}
+  <section class="card"><b>Korrektur bekommen?</b><p class="small muted">Speichere die Datei „samen-…“ in Dateien und wähle sie hier aus. Dann bekommst du Samen für deine Farm.</p>
+    <label class="btn primary">Korrektur einlösen<input type="file" accept=".json,application/json,text/plain" data-file="reward" hidden></label></section>
   ${GX.stages.map(st=>{const open=stageOpen(st);return `<section class="card ${open?"":"locked"}"><div class="eyebrow">Stufe ${st.n}</div><b>${esc(st.title)}</b>
-    <div class="stack" style="margin-top:8px">${st.tasks.map(t=>{const w=wS(t.id);return `<button class="btn ${open?"":"ghost"} wide rowbtn" data-act="w-open" data-id="${t.id}" ${open?"":"disabled"}><span>${esc(t.title)} <span class="small muted">· ${esc(t.size)}</span></span><b>${w.sent?"✓ abgegeben":open?"→":"🔒"}</b></button>`}).join("")}</div></section>`}).join("")}`;
+    <div class="stack" style="margin-top:8px">${st.tasks.map(t=>{const w=wS(t.id);return `<button class="btn ${open?"":"ghost"} wide rowbtn" data-act="w-open" data-id="${t.id}" ${open?"":"disabled"}><span>${esc(t.title)} <span class="small muted">· ${esc(t.size)}</span></span><b>${w.korr?`✓ korrigiert${w.korr.bew?" ("+esc(w.korr.bew)+")":""}`:w.sent?"✓ abgegeben":open?"→":"🔒"}</b></button>`}).join("")}</div></section>`}).join("")}`;
 }
 function vWriteTask(){
   const t=GX.stages.flatMap(s=>s.tasks).find(x=>x.id===ui.wTask); if(!t)return vWriting();
@@ -1492,14 +1507,14 @@ function vWriteTask(){
     <details><summary><b>Beispieltext ansehen</b> <span class="small muted">(erst selbst versuchen!)</span></summary><p class="merk" style="font-style:italic">${esc(t.example)}</p></details></section>
   <section class="card"><h3>Vor dem Abgeben prüfen</h3>${CL.map((c,i)=>`<label class="chk"><input type="checkbox" data-wcheck="${i}" ${checks.includes(i)?"checked":""}> <span>${esc(c)}</span></label>`).join("")}</section>
   <button class="btn primary wide" data-act="w-photo" data-id="${t.id}" ${checks.length>=CL.length?"":"disabled"}>${checks.length>=CL.length?"Text fotografieren und schicken":"Erst alles abhaken"}</button>
-  ${w.sent?`<p class="small muted">Abgegeben am ${new Date(w.sent).toLocaleDateString("de-DE")}.</p>`:`<button class="btn ghost wide" data-act="w-done" data-id="${t.id}">Schon abgegeben (z. B. auf Papier)</button>`}`;
+  ${w.korr?`<p class="small"><b>Korrigiert${w.korr.bew?" – "+esc(w.korr.bew):""}</b> · +${w.korr.samen} für deine Farm</p>`:""}${w.sent?`<p class="small muted">Abgegeben am ${new Date(w.sent).toLocaleDateString("de-DE")}.</p>`:`<button class="btn ghost wide" data-act="w-done" data-id="${t.id}">Schon abgegeben (z. B. auf Papier)</button>`}`;
 }
 function extrasParent(){
   if(!GX.ok||LANG!=="en")return "";
   const sent=GX.stages.flatMap(s=>s.tasks).filter(t=>wS(t.id).sent);
   const gt=GX.topics.map(t=>({t,g:gProgress(t)})).filter(x=>x.g.ok||x.g.due||Object.keys(S.gram||{}).some(k=>k.startsWith(x.t.id+"-")));
   return `<section class="card"><h3>Schreiben und Grammatik</h3>
-    <p class="small"><b>Abgegebene Texte:</b> ${sent.length?sent.map(t=>`${esc(t.title)} (${new Date(wS(t.id).sent).toLocaleDateString("de-DE")})`).join(", "):"noch keine"}</p>
+    <p class="small"><b>Abgegebene Texte:</b> ${sent.length?sent.map(t=>`${esc(t.title)} (${new Date(wS(t.id).sent).toLocaleDateString("de-DE")}${wS(t.id).korr?`, korrigiert${wS(t.id).korr.bew?": "+esc(wS(t.id).korr.bew):""}`:""})`).join(", "):"noch keine"}</p>
     <p class="small"><b>Grammatik geübt:</b> ${gt.length?gt.map(x=>`${esc(x.t.title)} ${x.g.ok}/${x.g.n}`).join(" · "):"noch nichts"}</p></section>`;
 }
 
@@ -1531,7 +1546,7 @@ function render(){
     else{const n=document.getElementById("next");if(n)n.focus({preventScroll:true})}
   }
 }
-function go(v){ui.view=v;ui.confirm=null;window.scrollTo(0,0);render()}
+function go(v){ui.reward=null;ui.view=v;ui.confirm=null;window.scrollTo(0,0);render()}
 
 /* ---------- events ---------- */
 document.addEventListener("click",e=>{
@@ -1720,6 +1735,7 @@ document.addEventListener("change",e=>{
 document.addEventListener("change",async e=>{
   const k=e.target.dataset&&e.target.dataset.file; if(!k) return;
   const f=e.target.files&&e.target.files[0]; e.target.value=""; if(!f) return;
+  if(k==="reward"){let r;try{r=JSON.parse(await f.text())}catch(err){r=null}if(!r||r.typ!=="wortkasten-korrektur"){toast("Das ist keine Korrektur-Datei.");return}redeem(r);return}
   let o; try{o=parseBackup(await f.text())}catch(err){toast("Das ist keine Sicherungsdatei.");return}
   if(k==="migrate") applyBackup(o,"Lernstand übernommen");
   else {ui.pending=o; render();}

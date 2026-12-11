@@ -39,3 +39,8 @@ Mehrere richtige Antworten mit `/`. Das Zielwort muss wörtlich im englischen Sa
 - Jede richtige Antwort im Wortkasten landet in `farm-<kind>.inbox` (pro Tag, leicht/schwer getrennt). Die Farm übernimmt sie beim Öffnen: Samen (leicht 1, schwer 2, ab 30 Antworten am Tag halb) und Zähler bis 60 → Spielen freigeschaltet.
 - Spielstand: `farm-<kind>.v1`. Ohne Profil leitet die Farm zum Wortkasten zurück.
 - Testbereich der Farm nur mit `farm/?test`.
+
+## Grammatik und Texte schreiben (Englisch)
+- `grammatik/themen.txt` → `python3 tools/build_extras.py` → `grammatik/themen.json`. Welche Themen ein Kind sieht: `PROFILES.<kind>.gram` in `src/app.html` (Reihenfolge = Anzeige).
+- `<kind>/schreiben.txt` (Stufen 1–5 mit Aufgaben, Tipps, Satzanfängen, Beispieltext) → `<kind>/schreiben.json`.
+- Texte schreibt das Kind auf Papier und schickt ein Foto. Korrekturblatt: JSON anlegen und `python3 tools/korrekturblatt.py korrektur.json korrekturblatt.pdf` (Format im Kopf der Datei). Kindertexte nie ins Repository legen (öffentlich).

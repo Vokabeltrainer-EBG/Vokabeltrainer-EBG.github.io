@@ -1,0 +1,1431 @@
+{
+ "topics": [
+  {
+   "id": "present-simple",
+   "title": "Simple Present",
+   "info": "Für Gewohnheiten und Dinge, die immer so sind (every day, always, often, never).\nhe/she/it → -s: She plays. He goes. It watches.\nVerneinung: don't / doesn't + Grundform: He doesn't play.\nFrage: Do / Does …? – Does she like pizza?",
+   "ex": [
+    {
+     "k": "g",
+     "q": "My sister ___ (play) football every Saturday.",
+     "a": [
+      "plays"
+     ],
+     "id": "present-simple-1"
+    },
+    {
+     "k": "g",
+     "q": "We ___ (go) to school by bus.",
+     "a": [
+      "go"
+     ],
+     "id": "present-simple-2"
+    },
+    {
+     "k": "g",
+     "q": "Tom ___ (watch) TV every evening.",
+     "a": [
+      "watches"
+     ],
+     "id": "present-simple-3"
+    },
+    {
+     "k": "g",
+     "q": "He ___ (not like) spinach.",
+     "a": [
+      "doesn't like",
+      "does not like"
+     ],
+     "id": "present-simple-4"
+    },
+    {
+     "k": "g",
+     "q": "___ your brother ___ (play) the guitar?",
+     "a": [
+      "Does … play"
+     ],
+     "id": "present-simple-5"
+    },
+    {
+     "k": "g",
+     "q": "My dad ___ (fly) to London twice a year.",
+     "a": [
+      "flies"
+     ],
+     "id": "present-simple-6"
+    },
+    {
+     "k": "t",
+     "task": "Verneine den Satz.",
+     "q": "I like cats.",
+     "a": [
+      "I don't like cats.",
+      "I do not like cats."
+     ],
+     "id": "present-simple-7"
+    },
+    {
+     "k": "t",
+     "task": "Verneine den Satz.",
+     "q": "She speaks French.",
+     "a": [
+      "She doesn't speak French.",
+      "She does not speak French."
+     ],
+     "id": "present-simple-8"
+    },
+    {
+     "k": "t",
+     "task": "Mach eine Frage daraus.",
+     "q": "They live in Hameln.",
+     "a": [
+      "Do they live in Hameln?"
+     ],
+     "id": "present-simple-9"
+    },
+    {
+     "k": "f",
+     "q": "He go to school every day.",
+     "a": [
+      "He goes to school every day."
+     ],
+     "id": "present-simple-10"
+    },
+    {
+     "k": "f",
+     "q": "Does she likes chocolate?",
+     "a": [
+      "Does she like chocolate?"
+     ],
+     "id": "present-simple-11"
+    }
+   ]
+  },
+  {
+   "id": "present-progressive",
+   "title": "Present Progressive",
+   "info": "Für Dinge, die gerade jetzt passieren (now, at the moment, Look!, Listen!).\nam / is / are + Verb mit -ing: I am reading. She is running.\nAchtung: swim → swimming, make → making.\nVerneinung: I'm not reading. Frage: Are you reading?",
+   "ex": [
+    {
+     "k": "g",
+     "q": "Look! The dog ___ (run) after the cat.",
+     "a": [
+      "is running",
+      "'s running"
+     ],
+     "id": "present-progressive-1"
+    },
+    {
+     "k": "g",
+     "q": "I ___ (read) a book at the moment.",
+     "a": [
+      "am reading",
+      "'m reading"
+     ],
+     "id": "present-progressive-2"
+    },
+    {
+     "k": "g",
+     "q": "Listen! The birds ___ (sing).",
+     "a": [
+      "are singing",
+      "'re singing"
+     ],
+     "id": "present-progressive-3"
+    },
+    {
+     "k": "g",
+     "q": "Be quiet, the baby ___ (sleep).",
+     "a": [
+      "is sleeping",
+      "'s sleeping"
+     ],
+     "id": "present-progressive-4"
+    },
+    {
+     "k": "g",
+     "q": "Tom ___ (swim) in the lake right now.",
+     "a": [
+      "is swimming",
+      "'s swimming"
+     ],
+     "id": "present-progressive-5"
+    },
+    {
+     "k": "t",
+     "task": "Verneine den Satz.",
+     "q": "We are watching TV.",
+     "a": [
+      "We are not watching TV.",
+      "We aren't watching TV.",
+      "We're not watching TV."
+     ],
+     "id": "present-progressive-6"
+    },
+    {
+     "k": "t",
+     "task": "Mach eine Frage daraus.",
+     "q": "She is making a cake.",
+     "a": [
+      "Is she making a cake?"
+     ],
+     "id": "present-progressive-7"
+    },
+    {
+     "k": "f",
+     "q": "Look, it rain!",
+     "a": [
+      "Look, it's raining!",
+      "Look, it is raining!"
+     ],
+     "id": "present-progressive-8"
+    },
+    {
+     "k": "f",
+     "q": "I am play football now.",
+     "a": [
+      "I am playing football now.",
+      "I'm playing football now."
+     ],
+     "id": "present-progressive-9"
+    }
+   ]
+  },
+  {
+   "id": "present-vs-progressive",
+   "title": "Simple Present oder Present Progressive?",
+   "info": "Simple Present: immer, oft, jeden Tag (always, usually, every day).\nPresent Progressive: genau jetzt (now, at the moment, Look!).",
+   "ex": [
+    {
+     "k": "g",
+     "q": "I usually ___ (walk) to school, but today I ___ (take) the bus.",
+     "a": [
+      "walk … am taking",
+      "walk … 'm taking"
+     ],
+     "id": "present-vs-progressive-1"
+    },
+    {
+     "k": "g",
+     "q": "Look! Mum ___ (dance) in the kitchen.",
+     "a": [
+      "is dancing",
+      "'s dancing"
+     ],
+     "id": "present-vs-progressive-2"
+    },
+    {
+     "k": "g",
+     "q": "My brother ___ (play) the drums every evening.",
+     "a": [
+      "plays"
+     ],
+     "id": "present-vs-progressive-3"
+    },
+    {
+     "k": "g",
+     "q": "Shh! I ___ (do) my homework.",
+     "a": [
+      "am doing",
+      "'m doing"
+     ],
+     "id": "present-vs-progressive-4"
+    },
+    {
+     "k": "g",
+     "q": "We never ___ (eat) meat.",
+     "a": [
+      "eat"
+     ],
+     "id": "present-vs-progressive-5"
+    },
+    {
+     "k": "f",
+     "q": "She is going to school every day.",
+     "a": [
+      "She goes to school every day."
+     ],
+     "id": "present-vs-progressive-6"
+    },
+    {
+     "k": "f",
+     "q": "Look! He plays with the ball.",
+     "a": [
+      "Look! He is playing with the ball.",
+      "Look! He's playing with the ball."
+     ],
+     "id": "present-vs-progressive-7"
+    }
+   ]
+  },
+  {
+   "id": "simple-past",
+   "title": "Simple Past",
+   "info": "Für Dinge, die in der Vergangenheit passiert und abgeschlossen sind (yesterday, last week, two days ago, in 2020).\nRegelmäßig: -ed: play → played, stop → stopped, study → studied.\nUnregelmäßig lernen: go → went, see → saw, have → had, buy → bought.\nVerneinung: didn't + Grundform. Frage: Did …? + Grundform.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "Yesterday we ___ (go) to the cinema.",
+     "a": [
+      "went"
+     ],
+     "id": "simple-past-1"
+    },
+    {
+     "k": "g",
+     "q": "Last weekend I ___ (visit) my grandma.",
+     "a": [
+      "visited"
+     ],
+     "id": "simple-past-2"
+    },
+    {
+     "k": "g",
+     "q": "She ___ (buy) a new bike two days ago.",
+     "a": [
+      "bought"
+     ],
+     "id": "simple-past-3"
+    },
+    {
+     "k": "g",
+     "q": "We ___ (see) a dolphin on our holiday.",
+     "a": [
+      "saw"
+     ],
+     "id": "simple-past-4"
+    },
+    {
+     "k": "g",
+     "q": "The film ___ (stop) at nine o'clock.",
+     "a": [
+      "stopped"
+     ],
+     "id": "simple-past-5"
+    },
+    {
+     "k": "g",
+     "q": "He ___ (study) for the test all evening.",
+     "a": [
+      "studied"
+     ],
+     "id": "simple-past-6"
+    },
+    {
+     "k": "g",
+     "q": "I ___ (not have) breakfast this morning.",
+     "a": [
+      "didn't have",
+      "did not have"
+     ],
+     "id": "simple-past-7"
+    },
+    {
+     "k": "t",
+     "task": "Verneine den Satz.",
+     "q": "They played football yesterday.",
+     "a": [
+      "They didn't play football yesterday.",
+      "They did not play football yesterday."
+     ],
+     "id": "simple-past-8"
+    },
+    {
+     "k": "t",
+     "task": "Mach eine Frage daraus.",
+     "q": "You met Sam at the station.",
+     "a": [
+      "Did you meet Sam at the station?"
+     ],
+     "id": "simple-past-9"
+    },
+    {
+     "k": "f",
+     "q": "Yesterday I goed to the park.",
+     "a": [
+      "Yesterday I went to the park."
+     ],
+     "id": "simple-past-10"
+    },
+    {
+     "k": "f",
+     "q": "Did you saw the match?",
+     "a": [
+      "Did you see the match?"
+     ],
+     "id": "simple-past-11"
+    },
+    {
+     "k": "f",
+     "q": "She didn't wanted to come.",
+     "a": [
+      "She didn't want to come."
+     ],
+     "id": "simple-past-12"
+    }
+   ]
+  },
+  {
+   "id": "was-were",
+   "title": "was / were",
+   "info": "Simple Past von be: I / he / she / it → was. you / we / they → were.\nVerneinung: wasn't / weren't. Frage: Was he …? Were you …?",
+   "ex": [
+    {
+     "k": "g",
+     "q": "I ___ at home yesterday.",
+     "a": [
+      "was"
+     ],
+     "id": "was-were-1"
+    },
+    {
+     "k": "g",
+     "q": "They ___ very tired after the trip.",
+     "a": [
+      "were"
+     ],
+     "id": "was-were-2"
+    },
+    {
+     "k": "g",
+     "q": "___ you at the party on Saturday?",
+     "a": [
+      "Were"
+     ],
+     "id": "was-were-3"
+    },
+    {
+     "k": "g",
+     "q": "My brother ___ (not) at school last week.",
+     "a": [
+      "wasn't",
+      "was not"
+     ],
+     "id": "was-were-4"
+    },
+    {
+     "k": "g",
+     "q": "It ___ a great day.",
+     "a": [
+      "was"
+     ],
+     "id": "was-were-5"
+    },
+    {
+     "k": "f",
+     "q": "We was in London last year.",
+     "a": [
+      "We were in London last year."
+     ],
+     "id": "was-were-6"
+    },
+    {
+     "k": "f",
+     "q": "He were very happy.",
+     "a": [
+      "He was very happy."
+     ],
+     "id": "was-were-7"
+    }
+   ]
+  },
+  {
+   "id": "going-to",
+   "title": "going to-Future",
+   "info": "Für Pläne und Absichten: am / is / are + going to + Grundform.\nI'm going to visit my aunt. Are you going to play?\nAuch, wenn man sieht, dass gleich etwas passiert: Look at the clouds! It's going to rain.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "Next summer we ___ (visit) Scotland.",
+     "a": [
+      "are going to visit",
+      "'re going to visit"
+     ],
+     "id": "going-to-1"
+    },
+    {
+     "k": "g",
+     "q": "I ___ (buy) a present for my mum.",
+     "a": [
+      "am going to buy",
+      "'m going to buy"
+     ],
+     "id": "going-to-2"
+    },
+    {
+     "k": "g",
+     "q": "Look at the sky! It ___ (rain).",
+     "a": [
+      "is going to rain",
+      "'s going to rain"
+     ],
+     "id": "going-to-3"
+    },
+    {
+     "k": "g",
+     "q": "She ___ (not play) in the match.",
+     "a": [
+      "isn't going to play",
+      "is not going to play",
+      "'s not going to play"
+     ],
+     "id": "going-to-4"
+    },
+    {
+     "k": "t",
+     "task": "Mach eine Frage daraus.",
+     "q": "You are going to watch the film.",
+     "a": [
+      "Are you going to watch the film?"
+     ],
+     "id": "going-to-5"
+    },
+    {
+     "k": "f",
+     "q": "Tomorrow I going to play tennis.",
+     "a": [
+      "Tomorrow I'm going to play tennis.",
+      "Tomorrow I am going to play tennis."
+     ],
+     "id": "going-to-6"
+    }
+   ]
+  },
+  {
+   "id": "plural",
+   "title": "Plural der Nomen",
+   "info": "Meist -s: a book → books.\n-es nach s, sh, ch, x: bus → buses, watch → watches.\nKonsonant + y → -ies: baby → babies. Aber: boy → boys.\nUnregelmäßig: man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "two ___ (box)",
+     "a": [
+      "boxes"
+     ],
+     "id": "plural-1"
+    },
+    {
+     "k": "g",
+     "q": "three ___ (baby)",
+     "a": [
+      "babies"
+     ],
+     "id": "plural-2"
+    },
+    {
+     "k": "g",
+     "q": "five ___ (child)",
+     "a": [
+      "children"
+     ],
+     "id": "plural-3"
+    },
+    {
+     "k": "g",
+     "q": "many ___ (bus)",
+     "a": [
+      "buses"
+     ],
+     "id": "plural-4"
+    },
+    {
+     "k": "g",
+     "q": "two ___ (foot)",
+     "a": [
+      "feet"
+     ],
+     "id": "plural-5"
+    },
+    {
+     "k": "g",
+     "q": "some ___ (boy)",
+     "a": [
+      "boys"
+     ],
+     "id": "plural-6"
+    },
+    {
+     "k": "g",
+     "q": "lots of ___ (woman)",
+     "a": [
+      "women"
+     ],
+     "id": "plural-7"
+    },
+    {
+     "k": "g",
+     "q": "ten ___ (tooth)",
+     "a": [
+      "teeth"
+     ],
+     "id": "plural-8"
+    }
+   ]
+  },
+  {
+   "id": "pronouns",
+   "title": "Personalpronomen und Objektformen",
+   "info": "Subjekt: I, you, he, she, it, we, they.\nObjekt: me, you, him, her, it, us, them – nach Verben und Präpositionen: Can you help me? I like them.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "This is my friend Lisa. I like ___ very much.",
+     "a": [
+      "her"
+     ],
+     "id": "pronouns-1"
+    },
+    {
+     "k": "g",
+     "q": "Where are Tom and Sam? I can't see ___.",
+     "a": [
+      "them"
+     ],
+     "id": "pronouns-2"
+    },
+    {
+     "k": "g",
+     "q": "Can you help ___? We don't understand the task.",
+     "a": [
+      "us"
+     ],
+     "id": "pronouns-3"
+    },
+    {
+     "k": "g",
+     "q": "My brother is mean. I don't play with ___.",
+     "a": [
+      "him"
+     ],
+     "id": "pronouns-4"
+    },
+    {
+     "k": "g",
+     "q": "That's my pen! Give it to ___!",
+     "a": [
+      "me"
+     ],
+     "id": "pronouns-5"
+    },
+    {
+     "k": "f",
+     "q": "Me like football.",
+     "a": [
+      "I like football."
+     ],
+     "id": "pronouns-6"
+    },
+    {
+     "k": "f",
+     "q": "Can you call I tomorrow?",
+     "a": [
+      "Can you call me tomorrow?"
+     ],
+     "id": "pronouns-7"
+    }
+   ]
+  },
+  {
+   "id": "possessive",
+   "title": "Possessivbegleiter und s-Genitiv",
+   "info": "my, your, his, her, its, our, their: This is my bag.\ns-Genitiv für Personen: Tom's bike, my sister's room, the girls' room (Plural mit -s: nur Apostroph).",
+   "ex": [
+    {
+     "k": "g",
+     "q": "Paul and Anna love ___ dog.",
+     "a": [
+      "their"
+     ],
+     "id": "possessive-1"
+    },
+    {
+     "k": "g",
+     "q": "I can't find ___ pencil.",
+     "a": [
+      "my"
+     ],
+     "id": "possessive-2"
+    },
+    {
+     "k": "g",
+     "q": "Lisa has a cat. ___ cat is black.",
+     "a": [
+      "Her"
+     ],
+     "id": "possessive-3"
+    },
+    {
+     "k": "g",
+     "q": "This is the bike of my brother. → This is my ___ bike.",
+     "a": [
+      "brother's"
+     ],
+     "id": "possessive-4"
+    },
+    {
+     "k": "g",
+     "q": "The room of the girls → the ___ room",
+     "a": [
+      "girls'"
+     ],
+     "id": "possessive-5"
+    },
+    {
+     "k": "f",
+     "q": "This is Toms bike.",
+     "a": [
+      "This is Tom's bike."
+     ],
+     "id": "possessive-6"
+    },
+    {
+     "k": "f",
+     "q": "We love ours new house.",
+     "a": [
+      "We love our new house."
+     ],
+     "id": "possessive-7"
+    }
+   ]
+  },
+  {
+   "id": "comparison",
+   "title": "Steigerung der Adjektive",
+   "info": "Kurze Adjektive: -er / -est: tall – taller – the tallest. big – bigger – the biggest. happy – happier – the happiest.\nLange Adjektive: more / the most: interesting – more interesting – the most interesting.\nUnregelmäßig: good – better – the best. bad – worse – the worst.\nVergleich: than (als), as … as (so … wie).",
+   "ex": [
+    {
+     "k": "g",
+     "q": "My brother is ___ (tall) than me.",
+     "a": [
+      "taller"
+     ],
+     "id": "comparison-1"
+    },
+    {
+     "k": "g",
+     "q": "This is the ___ (big) cake in the shop.",
+     "a": [
+      "biggest"
+     ],
+     "id": "comparison-2"
+    },
+    {
+     "k": "g",
+     "q": "English is ___ (interesting) than maths.",
+     "a": [
+      "more interesting"
+     ],
+     "id": "comparison-3"
+    },
+    {
+     "k": "g",
+     "q": "She is the ___ (good) player in our team.",
+     "a": [
+      "best"
+     ],
+     "id": "comparison-4"
+    },
+    {
+     "k": "g",
+     "q": "Today is ___ (bad) than yesterday.",
+     "a": [
+      "worse"
+     ],
+     "id": "comparison-5"
+    },
+    {
+     "k": "g",
+     "q": "My bag is as ___ (heavy) as yours.",
+     "a": [
+      "heavy"
+     ],
+     "id": "comparison-6"
+    },
+    {
+     "k": "f",
+     "q": "My dog is more big than your dog.",
+     "a": [
+      "My dog is bigger than your dog."
+     ],
+     "id": "comparison-7"
+    },
+    {
+     "k": "f",
+     "q": "This is the most easy test.",
+     "a": [
+      "This is the easiest test."
+     ],
+     "id": "comparison-8"
+    }
+   ]
+  },
+  {
+   "id": "some-any",
+   "title": "some / any",
+   "info": "some: in bejahten Sätzen (und Angeboten): I have some apples.\nany: in Fragen und verneinten Sätzen: Do you have any pets? I don't have any money.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "We need ___ milk.",
+     "a": [
+      "some"
+     ],
+     "id": "some-any-1"
+    },
+    {
+     "k": "g",
+     "q": "Have you got ___ brothers or sisters?",
+     "a": [
+      "any"
+     ],
+     "id": "some-any-2"
+    },
+    {
+     "k": "g",
+     "q": "There aren't ___ chairs in the room.",
+     "a": [
+      "any"
+     ],
+     "id": "some-any-3"
+    },
+    {
+     "k": "g",
+     "q": "I'd like ___ water, please.",
+     "a": [
+      "some"
+     ],
+     "id": "some-any-4"
+    },
+    {
+     "k": "g",
+     "q": "Would you like ___ cake?",
+     "a": [
+      "some"
+     ],
+     "id": "some-any-5"
+    },
+    {
+     "k": "f",
+     "q": "I don't have some time.",
+     "a": [
+      "I don't have any time."
+     ],
+     "id": "some-any-6"
+    }
+   ]
+  },
+  {
+   "id": "modals",
+   "title": "can, must, mustn't, needn't",
+   "info": "can = kann/darf. must = muss. mustn't = darf nicht! needn't = muss nicht.\nDanach immer die Grundform: She can swim. You mustn't run.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "You ___ (darfst nicht) use your phone in the test.",
+     "a": [
+      "mustn't",
+      "must not"
+     ],
+     "id": "modals-1"
+    },
+    {
+     "k": "g",
+     "q": "I ___ (kann) play the piano.",
+     "a": [
+      "can"
+     ],
+     "id": "modals-2"
+    },
+    {
+     "k": "g",
+     "q": "It's late, I ___ (muss) go home now.",
+     "a": [
+      "must"
+     ],
+     "id": "modals-3"
+    },
+    {
+     "k": "g",
+     "q": "You ___ (musst nicht) help me, I can do it alone.",
+     "a": [
+      "needn't",
+      "need not",
+      "don't have to"
+     ],
+     "id": "modals-4"
+    },
+    {
+     "k": "f",
+     "q": "She can swims very fast.",
+     "a": [
+      "She can swim very fast."
+     ],
+     "id": "modals-5"
+    },
+    {
+     "k": "f",
+     "q": "He musts do his homework.",
+     "a": [
+      "He must do his homework."
+     ],
+     "id": "modals-6"
+    }
+   ]
+  },
+  {
+   "id": "present-perfect",
+   "title": "Present Perfect",
+   "info": "have / has + 3. Form (Past Participle): I have seen. She has finished.\nFür Erfahrungen und Ergebnisse, wenn der Zeitpunkt nicht wichtig ist: ever, never, already, just, yet, since, for.\nVerneinung: haven't / hasn't. Frage: Have you ever …?",
+   "ex": [
+    {
+     "k": "g",
+     "q": "I ___ (never / be) to London.",
+     "a": [
+      "have never been",
+      "'ve never been"
+     ],
+     "id": "present-perfect-1"
+    },
+    {
+     "k": "g",
+     "q": "She ___ (just / finish) her homework.",
+     "a": [
+      "has just finished",
+      "'s just finished"
+     ],
+     "id": "present-perfect-2"
+    },
+    {
+     "k": "g",
+     "q": "___ you ever ___ (see) a whale?",
+     "a": [
+      "Have … seen"
+     ],
+     "id": "present-perfect-3"
+    },
+    {
+     "k": "g",
+     "q": "We ___ (not / eat) yet.",
+     "a": [
+      "haven't eaten",
+      "have not eaten"
+     ],
+     "id": "present-perfect-4"
+    },
+    {
+     "k": "g",
+     "q": "They ___ (live) here since 2020.",
+     "a": [
+      "have lived",
+      "'ve lived"
+     ],
+     "id": "present-perfect-5"
+    },
+    {
+     "k": "g",
+     "q": "He ___ (already / buy) the tickets.",
+     "a": [
+      "has already bought",
+      "'s already bought"
+     ],
+     "id": "present-perfect-6"
+    },
+    {
+     "k": "f",
+     "q": "I have saw this film.",
+     "a": [
+      "I have seen this film.",
+      "I've seen this film."
+     ],
+     "id": "present-perfect-7"
+    },
+    {
+     "k": "f",
+     "q": "She have finished.",
+     "a": [
+      "She has finished.",
+      "She's finished."
+     ],
+     "id": "present-perfect-8"
+    }
+   ]
+  },
+  {
+   "id": "past-vs-perfect",
+   "title": "Simple Past oder Present Perfect?",
+   "info": "Simple Past: Zeitpunkt in der Vergangenheit ist genannt (yesterday, last week, in 2019, ago).\nPresent Perfect: kein Zeitpunkt / bis jetzt (ever, never, already, yet, just, since, for).",
+   "ex": [
+    {
+     "k": "g",
+     "q": "I ___ (see) that film last week.",
+     "a": [
+      "saw"
+     ],
+     "id": "past-vs-perfect-1"
+    },
+    {
+     "k": "g",
+     "q": "I ___ (never / see) that film.",
+     "a": [
+      "have never seen",
+      "'ve never seen"
+     ],
+     "id": "past-vs-perfect-2"
+    },
+    {
+     "k": "g",
+     "q": "We ___ (go) to Spain in 2022.",
+     "a": [
+      "went"
+     ],
+     "id": "past-vs-perfect-3"
+    },
+    {
+     "k": "g",
+     "q": "___ you ___ (finish) your homework yet?",
+     "a": [
+      "Have … finished"
+     ],
+     "id": "past-vs-perfect-4"
+    },
+    {
+     "k": "g",
+     "q": "She ___ (lose) her key two days ago.",
+     "a": [
+      "lost"
+     ],
+     "id": "past-vs-perfect-5"
+    },
+    {
+     "k": "f",
+     "q": "I have been in Paris last year.",
+     "a": [
+      "I was in Paris last year."
+     ],
+     "id": "past-vs-perfect-6"
+    },
+    {
+     "k": "f",
+     "q": "Did you ever eat sushi?",
+     "a": [
+      "Have you ever eaten sushi?"
+     ],
+     "id": "past-vs-perfect-7"
+    }
+   ]
+  },
+  {
+   "id": "will-future",
+   "title": "will-Future",
+   "info": "will + Grundform für Vorhersagen, spontane Entscheidungen und Versprechen: It will be sunny tomorrow. I'll help you!\nVerneinung: won't = will not.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "I think it ___ (snow) tomorrow.",
+     "a": [
+      "will snow",
+      "'ll snow"
+     ],
+     "id": "will-future-1"
+    },
+    {
+     "k": "g",
+     "q": "Don't worry, I ___ (help) you.",
+     "a": [
+      "will help",
+      "'ll help"
+     ],
+     "id": "will-future-2"
+    },
+    {
+     "k": "g",
+     "q": "She ___ (not / come) to the party.",
+     "a": [
+      "won't come",
+      "will not come"
+     ],
+     "id": "will-future-3"
+    },
+    {
+     "k": "g",
+     "q": "Maybe we ___ (win) the match.",
+     "a": [
+      "will win",
+      "'ll win"
+     ],
+     "id": "will-future-4"
+    },
+    {
+     "k": "f",
+     "q": "I will to call you later.",
+     "a": [
+      "I will call you later.",
+      "I'll call you later."
+     ],
+     "id": "will-future-5"
+    }
+   ]
+  },
+  {
+   "id": "past-progressive",
+   "title": "Past Progressive",
+   "info": "was / were + Verb mit -ing: Was in einem Moment der Vergangenheit gerade im Gang war.\nOft mit when: I was reading when the phone rang.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "At eight o'clock I ___ (watch) TV.",
+     "a": [
+      "was watching"
+     ],
+     "id": "past-progressive-1"
+    },
+    {
+     "k": "g",
+     "q": "They ___ (play) football when it started to rain.",
+     "a": [
+      "were playing"
+     ],
+     "id": "past-progressive-2"
+    },
+    {
+     "k": "g",
+     "q": "What ___ you ___ (do) at 6 pm yesterday?",
+     "a": [
+      "were … doing"
+     ],
+     "id": "past-progressive-3"
+    },
+    {
+     "k": "g",
+     "q": "I ___ (read) when the lights went out.",
+     "a": [
+      "was reading"
+     ],
+     "id": "past-progressive-4"
+    },
+    {
+     "k": "f",
+     "q": "We was walking home when we saw him.",
+     "a": [
+      "We were walking home when we saw him."
+     ],
+     "id": "past-progressive-5"
+    }
+   ]
+  },
+  {
+   "id": "adverbs",
+   "title": "Adverbien der Art und Weise",
+   "info": "Adverbien sagen, WIE jemand etwas tut: quick → quickly, careful → carefully, happy → happily.\nUnregelmäßig: good → well, fast → fast, hard → hard.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "She sings very ___ (good).",
+     "a": [
+      "well"
+     ],
+     "id": "adverbs-1"
+    },
+    {
+     "k": "g",
+     "q": "Please drive ___ (careful).",
+     "a": [
+      "carefully"
+     ],
+     "id": "adverbs-2"
+    },
+    {
+     "k": "g",
+     "q": "He ran ___ (quick) to the bus.",
+     "a": [
+      "quickly"
+     ],
+     "id": "adverbs-3"
+    },
+    {
+     "k": "g",
+     "q": "The children played ___ (happy).",
+     "a": [
+      "happily"
+     ],
+     "id": "adverbs-4"
+    },
+    {
+     "k": "g",
+     "q": "We worked ___ (hard).",
+     "a": [
+      "hard"
+     ],
+     "id": "adverbs-5"
+    },
+    {
+     "k": "f",
+     "q": "He speaks English very good.",
+     "a": [
+      "He speaks English very well."
+     ],
+     "id": "adverbs-6"
+    }
+   ]
+  },
+  {
+   "id": "reflexive",
+   "title": "Reflexivpronomen",
+   "info": "myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.\nI hurt myself. Enjoy yourselves!",
+   "ex": [
+    {
+     "k": "g",
+     "q": "I cut ___ with a knife.",
+     "a": [
+      "myself"
+     ],
+     "id": "reflexive-1"
+    },
+    {
+     "k": "g",
+     "q": "She looked at ___ in the mirror.",
+     "a": [
+      "herself"
+     ],
+     "id": "reflexive-2"
+    },
+    {
+     "k": "g",
+     "q": "We made the cake ___.",
+     "a": [
+      "ourselves"
+     ],
+     "id": "reflexive-3"
+    },
+    {
+     "k": "g",
+     "q": "The children can look after ___.",
+     "a": [
+      "themselves"
+     ],
+     "id": "reflexive-4"
+    },
+    {
+     "k": "g",
+     "q": "Did you hurt ___, Tom?",
+     "a": [
+      "yourself"
+     ],
+     "id": "reflexive-5"
+    },
+    {
+     "k": "f",
+     "q": "He taught hisself the guitar.",
+     "a": [
+      "He taught himself the guitar."
+     ],
+     "id": "reflexive-6"
+    }
+   ]
+  },
+  {
+   "id": "relative",
+   "title": "Relativsätze (who, which, that)",
+   "info": "who für Personen, which für Dinge und Tiere, that für beides.\nThe girl who lives next door is nice. The book which I read was great.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "The boy ___ sits next to me is funny.",
+     "a": [
+      "who",
+      "that"
+     ],
+     "id": "relative-1"
+    },
+    {
+     "k": "g",
+     "q": "This is the bike ___ I got for my birthday.",
+     "a": [
+      "which",
+      "that"
+     ],
+     "id": "relative-2"
+    },
+    {
+     "k": "g",
+     "q": "I have a friend ___ speaks three languages.",
+     "a": [
+      "who",
+      "that"
+     ],
+     "id": "relative-3"
+    },
+    {
+     "k": "g",
+     "q": "The film ___ we saw was boring.",
+     "a": [
+      "which",
+      "that"
+     ],
+     "id": "relative-4"
+    },
+    {
+     "k": "f",
+     "q": "The woman which works here is nice.",
+     "a": [
+      "The woman who works here is nice.",
+      "The woman that works here is nice."
+     ],
+     "id": "relative-5"
+    }
+   ]
+  },
+  {
+   "id": "if-1",
+   "title": "if-Sätze Typ 1",
+   "info": "If + Simple Present, … will + Grundform: If it rains, we will stay at home.\nNie will im if-Teil!",
+   "ex": [
+    {
+     "k": "g",
+     "q": "If it ___ (rain), we will stay at home.",
+     "a": [
+      "rains"
+     ],
+     "id": "if-1-1"
+    },
+    {
+     "k": "g",
+     "q": "If you study, you ___ (pass) the test.",
+     "a": [
+      "will pass",
+      "'ll pass"
+     ],
+     "id": "if-1-2"
+    },
+    {
+     "k": "g",
+     "q": "If we ___ (not / hurry), we will miss the bus.",
+     "a": [
+      "don't hurry",
+      "do not hurry"
+     ],
+     "id": "if-1-3"
+    },
+    {
+     "k": "g",
+     "q": "She ___ (be) angry if you are late.",
+     "a": [
+      "will be",
+      "'ll be"
+     ],
+     "id": "if-1-4"
+    },
+    {
+     "k": "f",
+     "q": "If it will be sunny, we go swimming.",
+     "a": [
+      "If it is sunny, we will go swimming.",
+      "If it's sunny, we'll go swimming.",
+      "If it is sunny, we'll go swimming."
+     ],
+     "id": "if-1-5"
+    }
+   ]
+  },
+  {
+   "id": "quantity",
+   "title": "much, many, a lot of",
+   "info": "many + zählbare Nomen (many friends). much + nicht zählbare Nomen (much money) – meist in Fragen und Verneinungen.\na lot of / lots of geht bei beidem.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "How ___ brothers have you got?",
+     "a": [
+      "many"
+     ],
+     "id": "quantity-1"
+    },
+    {
+     "k": "g",
+     "q": "I don't have ___ time.",
+     "a": [
+      "much"
+     ],
+     "id": "quantity-2"
+    },
+    {
+     "k": "g",
+     "q": "How ___ money do you need?",
+     "a": [
+      "much"
+     ],
+     "id": "quantity-3"
+    },
+    {
+     "k": "g",
+     "q": "There are ___ people at the concert.",
+     "a": [
+      "a lot of",
+      "lots of",
+      "many"
+     ],
+     "id": "quantity-4"
+    },
+    {
+     "k": "f",
+     "q": "How much friends do you have?",
+     "a": [
+      "How many friends do you have?"
+     ],
+     "id": "quantity-5"
+    }
+   ]
+  },
+  {
+   "id": "have-to",
+   "title": "have to / be allowed to",
+   "info": "have to = müssen (auch für andere Zeiten): I had to wait. She has to go.\ndon't have to = nicht müssen. be allowed to = dürfen: We aren't allowed to eat in class.",
+   "ex": [
+    {
+     "k": "g",
+     "q": "Yesterday I ___ (müssen) wait for an hour.",
+     "a": [
+      "had to"
+     ],
+     "id": "have-to-1"
+    },
+    {
+     "k": "g",
+     "q": "She ___ (muss) get up early tomorrow.",
+     "a": [
+      "has to"
+     ],
+     "id": "have-to-2"
+    },
+    {
+     "k": "g",
+     "q": "We ___ (dürfen nicht) eat in class.",
+     "a": [
+      "aren't allowed to",
+      "are not allowed to",
+      "'re not allowed to"
+     ],
+     "id": "have-to-3"
+    },
+    {
+     "k": "g",
+     "q": "You ___ (musst nicht) come if you don't want to.",
+     "a": [
+      "don't have to",
+      "do not have to",
+      "needn't"
+     ],
+     "id": "have-to-4"
+    },
+    {
+     "k": "f",
+     "q": "He have to go now.",
+     "a": [
+      "He has to go now."
+     ],
+     "id": "have-to-5"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "stages": [
+  {
+   "n": 1,
+   "title": "Sätze bilden",
+   "tasks": [
+    {
+     "id": "e1-held",
+     "title": "Real heroes",
+     "task": "Schreib 4 Sätze über einen Menschen, der für dich ein Held ist. Benutze mindestens ein Adjektiv aus Unit 2.",
+     "size": "4 Sätze",
+     "must": [
+      "hero",
+      "confident",
+      "role model"
+     ],
+     "gram": [
+      "present-simple"
+     ],
+     "tips": [
+      "he/she/it → Verb mit -s.",
+      "Adjektive: confident, reliable, hard-working, brave, patient."
+     ],
+     "starts": [
+      "My role model is …",
+      "He/She is …",
+      "He/She never …"
+     ],
+     "example": "My role model is my coach. He is very confident and patient. He never shouts at us. He always helps us to get better."
+    },
+    {
+     "id": "e1-erfahrungen",
+     "title": "Have you ever …?",
+     "task": "Schreib 4 Sätze über Dinge, die du schon gemacht oder noch nie gemacht hast.",
+     "size": "4 Sätze",
+     "must": [
+      "never",
+      "already",
+      "ever"
+     ],
+     "gram": [
+      "present-perfect"
+     ],
+     "tips": [
+      "have/has + 3. Form: I have seen, I have been.",
+      "Kein Zeitpunkt (yesterday, last year) beim Present Perfect!"
+     ],
+     "starts": [
+      "I have never …",
+      "I have already …",
+      "Have you ever …?"
+     ],
+     "example": "I have never been to London. I have already seen the sea many times. My sister has never eaten sushi. Have you ever climbed a mountain?"
+    },
+    {
+     "id": "e1-wenn",
+     "title": "If …",
+     "task": "Schreib 4 if-Sätze über deine Woche oder das Wochenende.",
+     "size": "4 Sätze",
+     "must": [
+      "if",
+      "will"
+     ],
+     "gram": [
+      "if-1"
+     ],
+     "tips": [
+      "If + Simple Present, … will + Grundform.",
+      "Nie will im if-Teil!"
+     ],
+     "starts": [
+      "If it rains, …",
+      "If I have time, …",
+      "If we win the match, …"
+     ],
+     "example": "If it rains on Saturday, I will play video games. If I have time, I will meet my friends. If we win the match, we will have a party. If I get up late, I will miss the bus."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Kurze Beschreibung",
+   "tasks": [
+    {
+     "id": "e2-freund",
+     "title": "My best friend",
+     "task": "Beschreibe deinen besten Freund oder deine beste Freundin: Aussehen, Charakter, gemeinsame Hobbys. Erkläre, warum ihr Freunde seid.",
+     "size": "60–80 Wörter",
+     "must": [
+      "reliable",
+      "trust",
+      "because",
+      "who"
+     ],
+     "gram": [
+      "present-simple",
+      "relative"
+     ],
+     "tips": [
+      "Relativsatz: He is a person who …",
+      "Charakter mit Beispiel begründen: He is reliable – he always …"
+     ],
+     "starts": [
+      "My best friend is …",
+      "He/She is a person who …",
+      "We often …",
+      "I can trust him/her because …"
+     ],
+     "example": "My best friend is Leon. He is tall and has short dark hair. Leon is a person who always tells the truth, so I can trust him. He is very reliable: when he says he will come, he comes. We often play football and video games together. Sometimes we argue, but we never stay angry for long. I think we are friends because we laugh a lot together."
+    },
+    {
+     "id": "e2-nachricht",
+     "title": "Eine Nachricht an eine neue Mitschülerin",
+     "task": "Eine neue Mitschülerin aus England kommt in deine Klasse. Schreib ihr eine Nachricht: Stell dich vor, beschreibe die Klasse und die Schule und gib ihr zwei Tipps.",
+     "size": "70–90 Wörter",
+     "must": [
+      "classmate",
+      "you have to",
+      "you aren't allowed to"
+     ],
+     "gram": [
+      "have-to",
+      "present-simple"
+     ],
+     "tips": [
+      "Regeln: have to / don't have to / be allowed to.",
+      "Freundlicher Schluss: See you on Monday!"
+     ],
+     "starts": [
+      "Hi …, welcome to our class!",
+      "My name is …",
+      "Our school …",
+      "You have to …",
+      "You aren't allowed to …"
+     ],
+     "example": "Hi Amy, welcome to our class! My name is Emil and I'm thirteen. Our class has 28 students and most of them are really nice. Our English teacher is strict, but she is fair. Here are two tips: you have to bring your own lunch on Mondays because the canteen is closed. And you aren't allowed to use your phone during the breaks. If you need help, just ask me. See you on Monday!"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Erlebnis erzählen",
+   "tasks": [
+    {
+     "id": "e3-erlebnis",
+     "title": "The best day of my holidays",
+     "task": "Erzähl vom schönsten Tag deiner letzten Ferien: Wo warst du, mit wem, was ist passiert? Warum war es der beste Tag?",
+     "size": "80–100 Wörter",
+     "must": [
+      "first",
+      "after that",
+      "while",
+      "in the end"
+     ],
+     "gram": [
+      "simple-past",
+      "past-progressive"
+     ],
+     "tips": [
+      "Simple Past für die Handlungen, Past Progressive für den Hintergrund: While we were walking, …",
+      "Reihenfolge-Wörter benutzen."
+     ],
+     "starts": [
+      "Last summer …",
+      "First we …",
+      "While we were …",
+      "Suddenly …",
+      "In the end …"
+     ],
+     "example": "Last summer my family and I went to the coast in Denmark. On the best day we rented kayaks. First our guide showed us how to paddle. After that we went along the coast. While we were paddling, a seal suddenly appeared next to my kayak! We stopped and watched it for a few minutes. In the evening we made a fire on the beach and ate sausages. In the end I was really tired, but very happy."
+    },
+    {
+     "id": "e3-konflikt",
+     "title": "A conflict with a friend",
+     "task": "Erzähl von einem Streit mit einem Freund oder einer Freundin (echt oder ausgedacht): Worum ging es? Wie habt ihr das Problem gelöst?",
+     "size": "80–100 Wörter",
+     "must": [
+      "argument",
+      "say sorry",
+      "conflict",
+      "deal with"
+     ],
+     "gram": [
+      "simple-past"
+     ],
+     "tips": [
+      "Gefühle beschreiben: I was angry / sad / ashamed.",
+      "Lösung am Ende: We said sorry to each other."
+     ],
+     "starts": [
+      "Last month …",
+      "We had an argument about …",
+      "I felt …",
+      "The next day …",
+      "Now …"
+     ],
+     "example": "Last month my friend Max and I had an argument about a football match. He said that I was a bad player and I called him names. I was really angry and we didn't talk for three days. Then I felt ashamed because Max is my best friend. The next day I went to his house and said sorry. He said sorry too. We talked about how to deal with conflicts in the future. Now we are friends again."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Meinung schreiben",
+   "tasks": [
+    {
+     "id": "e4-meinung",
+     "title": "Should students be allowed to use phones at school?",
+     "task": "Schreib deine Meinung zu der Frage. Nenne mindestens zwei Gründe und ein Gegenargument.",
+     "size": "100–120 Wörter",
+     "must": [
+      "I think",
+      "because",
+      "on the other hand",
+      "in my opinion"
+     ],
+     "gram": [
+      "present-simple",
+      "modals",
+      "if-1"
+     ],
+     "tips": [
+      "Aufbau: Einleitung (Thema) – Gründe – Gegenargument – Schluss (deine Meinung).",
+      "Verbindungswörter: firstly, secondly, on the other hand, finally."
+     ],
+     "starts": [
+      "Many students think …",
+      "In my opinion …",
+      "Firstly …",
+      "Secondly …",
+      "On the other hand …",
+      "To sum up …"
+     ],
+     "example": "Many students want to use their phones at school, but most schools don't allow it. In my opinion, students should be allowed to use phones in the breaks. Firstly, they can call their parents if there is a problem. Secondly, phones are useful for school work, for example to look up words. On the other hand, some students play games all the time and don't talk to their classmates. If phones are allowed in class, students won't listen to the teacher. To sum up, I think phones should be allowed in the breaks, but not in the lessons."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Bericht und Brief",
+   "tasks": [
+    {
+     "id": "e5-brief",
+     "title": "Brief an einen Austauschpartner in Schottland",
+     "task": "Du fährst bald zum Schüleraustausch nach Schottland. Schreib deinem Austauschpartner: Stell dich vor, erzähl, was du schon über Schottland weißt und was du schon gemacht hast, und schreib, was du dort machen möchtest. Stell drei Fragen.",
+     "size": "120–150 Wörter",
+     "must": [
+      "I have never",
+      "I'm going to",
+      "I hope",
+      "Have you ever"
+     ],
+     "gram": [
+      "present-perfect",
+      "going-to",
+      "will-future"
+     ],
+     "tips": [
+      "Mehrere Zeiten mischen: Present Perfect (Erfahrungen), going to (Pläne), will (Hoffnungen, Vermutungen).",
+      "Absätze: Vorstellung – Schottland – Pläne – Fragen.",
+      "Schluss: I'm looking forward to meeting you. Best wishes,"
+     ],
+     "starts": [
+      "Dear …,",
+      "My name is …",
+      "I have never been to …",
+      "I have heard that …",
+      "When I'm in Scotland, I'm going to …",
+      "I hope …",
+      "Have you ever …?",
+      "I'm looking forward to …"
+     ],
+     "example": "Dear Callum, my name is Emil and I'm thirteen years old. I live in a small town in the north of Germany with my parents and my sister. I'm going to be your exchange partner next month! I have never been to Scotland, but I have read a lot about it. I have heard that the landscape is beautiful and that there are lots of old castles. When I'm in Scotland, I'm going to try kayaking because I have never done that before. I hope it won't rain all the time! Have you ever been to Germany? What do you do in your free time? Which food should I try? I'm looking forward to meeting you. Best wishes, Emil"
+    }
+   ]
+  }
+ ]
+}

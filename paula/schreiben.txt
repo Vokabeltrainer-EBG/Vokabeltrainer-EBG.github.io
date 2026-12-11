@@ -1,0 +1,94 @@
+# Stufe 1: Sätze bilden
+@ p1-saetze-held
+Titel: Mein Held
+Aufgabe: Schreib 3 Sätze über einen Menschen, den du toll findest (Familie, Freund/in, Sportler/in …).
+Umfang: 3 Sätze
+Pflichtwörter: hero, strong, help
+Grammatik: present-simple
+Tipps: Jeder Satz braucht ein Verb. | he/she/it → Verb mit -s (She helps …).
+Satzanfänge: My hero is … | He/She is … | He/She always …
+Beispiel: My hero is my grandma. She is very strong. She always helps me with my homework.
+
+@ p1-saetze-aussehen
+Titel: So sieht er/sie aus
+Aufgabe: Beschreibe in 4 Sätzen, wie eine Person aus deiner Klasse oder Familie aussieht.
+Umfang: 4 Sätze
+Pflichtwörter: hair, glasses, tall
+Grammatik: present-simple
+Tipps: has got / has für Aussehen: She has long hair. | Adjektiv vor dem Nomen: long straight hair.
+Satzanfänge: He/She has … | He/She is … | He/She wears …
+Beispiel: My cousin is tall. He has short curly hair. He wears glasses. He has got blue eyes.
+
+@ p1-saetze-gestern
+Titel: Gestern
+Aufgabe: Schreib 4 Sätze darüber, was du gestern gemacht hast.
+Umfang: 4 Sätze
+Pflichtwörter: yesterday, went, played
+Grammatik: simple-past
+Tipps: Simple Past: regelmäßig -ed, unregelmäßig lernen (go → went, have → had). | Fang einen Satz mit „Yesterday …“ an.
+Satzanfänge: Yesterday I … | After school I … | In the evening I …
+Beispiel: Yesterday I went to school by bike. After school I played football with Ben. In the evening I had pizza. Then I watched a film.
+
+# Stufe 2: Steckbrief und Postkarte
+@ p2-steckbrief
+Titel: Steckbrief: Mein bester Freund / meine beste Freundin
+Aufgabe: Schreib einen Steckbrief: Name, Alter, Aussehen, Charakter, Hobbys. Schreib zu jedem Punkt einen ganzen Satz.
+Umfang: 6–8 Sätze
+Pflichtwörter: reliable, shy, funny
+Grammatik: present-simple
+Tipps: Charakter-Wörter aus Unit 2: hard-working, patient, confident, reliable, shy. | Hobbys: He/She likes + Verb-ing (She likes swimming).
+Satzanfänge: My best friend is called … | He/She is … years old. | He/She likes … | I like him/her because …
+Beispiel: My best friend is called Mia. She is twelve years old. She has long straight hair. Mia is very reliable and funny. She likes dancing and reading. I like her because she always listens to me.
+
+@ p2-postkarte
+Titel: Postkarte aus den Ferien
+Aufgabe: Du bist im Urlaub. Schreib eine Postkarte an deine Freundin oder deinen Freund: Wo bist du? Wie ist das Wetter? Was hast du gestern gemacht?
+Umfang: 50–60 Wörter
+Pflichtwörter: beach, yesterday, weather
+Grammatik: simple-past
+Tipps: Anrede: Dear … / Hi …! | Schluss: See you soon, … / Love, … | Gestern → Simple Past.
+Satzanfänge: Hi …! I'm in … | The weather is … | Yesterday we … | See you soon,
+Beispiel: Hi Lena! I'm in Spain with my family. The weather is great – it's very hot. Yesterday we went to the beach and swam in the sea. In the evening we ate pizza. Tomorrow we are going to visit a castle. See you soon, Paula
+
+# Stufe 3: Kurzer Text
+@ p3-held
+Titel: A hero in my life
+Aufgabe: Wer ist ein Held / eine Heldin für dich? Beschreibe die Person und erkläre, warum sie ein Held ist.
+Umfang: 50–70 Wörter
+Pflichtwörter: hero, because, help, brave
+Grammatik: present-simple
+Tipps: Gliederung: 1. Wer? 2. Wie ist die Person? 3. Warum ein Held? | Verbinde Sätze mit and, but, because.
+Satzanfänge: My hero is … | He/She is … | I think he/she is a hero because … | One day …
+Beispiel: My hero is my older brother Jonas. He is tall and very strong, but he is also patient. He always helps me when I have problems at school. One day a big boy laughed at me. Jonas came and talked to him. I think he is a hero because he is brave and kind.
+
+@ p3-wochenende
+Titel: My last weekend
+Aufgabe: Erzähl von deinem letzten Wochenende: Was hast du am Samstag und Sonntag gemacht? Was war am schönsten?
+Umfang: 60–80 Wörter
+Pflichtwörter: first, then, after that
+Grammatik: simple-past
+Tipps: Reihenfolge-Wörter: first, then, after that, in the end. | Alles im Simple Past!
+Satzanfänge: On Saturday I … | First … | Then … | After that … | The best thing was …
+Beispiel: On Saturday I got up late. First I had breakfast with my family. Then I met my friends in the park and we played basketball. After that we bought ice cream. On Sunday it rained, so I stayed at home and read a book. The best thing was the ice cream – it was delicious!
+
+# Stufe 4: Geschichte erzählen
+@ p4-unfall
+Titel: An accident
+Aufgabe: Schreib eine Geschichte: Jemand hat einen Unfall (zum Beispiel beim Klettern oder mit dem Fahrrad), und ein anderer Mensch hilft. Erzähle, was passiert ist und wie es ausgeht.
+Umfang: 80–100 Wörter
+Pflichtwörter: accident, fell off, ambulance, suddenly
+Grammatik: simple-past, was-were
+Tipps: Anfang – Mitte (das Problem) – Ende. | Simple Past für alle Ereignisse. | Wörter wie suddenly, then, in the end machen die Geschichte spannend.
+Satzanfänge: Last summer … | Suddenly … | Luckily … | In the end …
+Beispiel: Last summer Finn and I went to the park by bike. Finn rode very fast. Suddenly a dog ran onto the path and Finn fell off his bike. He hurt his leg and he couldn't stand up. I called his mum and she called an ambulance. The ambulance came quickly and took Finn to hospital. Luckily his leg wasn't broken. In the end we laughed about the dog.
+
+# Stufe 5: E-Mail an einen Brieffreund
+@ p5-email
+Titel: E-Mail an deinen neuen Brieffreund
+Aufgabe: Du hast einen neuen Brieffreund in England. Stell dich vor (Familie, Schule, Hobbys), erzähl, was du letztes Wochenende gemacht hast, und schreib, was du in den Ferien vorhast. Stell ihm am Ende zwei Fragen.
+Umfang: 100–120 Wörter
+Pflichtwörter: going to, last weekend, What about you?
+Grammatik: present-simple, simple-past, going-to
+Tipps: Aufbau: Anrede – Vorstellung – Wochenende – Pläne – Fragen – Gruß. | Drei Zeiten: Gegenwart (ich bin), Vergangenheit (letztes Wochenende), Zukunft (going to). | Fragen: Do you …? What's your …?
+Satzanfänge: Dear … / Hi …, | My name is … and I'm … years old. | Last weekend … | In the holidays I'm going to … | What about you? | Best wishes,
+Beispiel: Hi Sam, my name is Paula and I'm twelve years old. I live in a small town in Germany with my parents and my two brothers. I like reading, swimming and playing with my cat. Last weekend I went to a concert with my friend. It was great! In the holidays I'm going to visit my aunt in Berlin. We are going to see the zoo. What about you? Have you got any pets? What do you do in your free time? Best wishes, Paula

@@ -111,6 +111,10 @@ body.printdoc{background:#fff}
 .tbar{display:grid;grid-template-columns:110px 1fr 70px;gap:10px;align-items:center;font-size:14px;margin:4px 0}
 .tbar .fbar{margin:0}
 .turbo .fbar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.turbo .fbar i{display:block;height:100%;background:var(--accent)}
+.merk{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;line-height:1.5}
+.gbar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.gbar i{display:block;height:100%;background:var(--accent)}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:2px;background:var(--surface2)}
+.card.locked{opacity:.55}
 .gate{max-width:420px;margin:12vh auto 0;display:flex;flex-direction:column;gap:14px;text-align:center}
 .gate .in{text-align:center;font-size:22px;letter-spacing:.05em}
 .gate .err{color:var(--bad);font-weight:700;min-height:1.4em}
@@ -253,8 +257,8 @@ label.btn{user-select:none;-webkit-user-select:none}
 (function(){
 "use strict";
 const PROFILES = {
-  emil:  {name:"Emil",  title:"Emils Wortkasten",  short:"Emils Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",match:"Unit 2",until:"2026-12-11"}},
-  paula: {name:"Paula", title:"Paulas Wortkasten", short:"Paulas Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",ids:["lighthouse-1-s-219","lighthouse-1-s-220","lighthouse-1-s-221","lighthouse-1-s-222","lighthouse-1-s-223","lighthouse-1-s-224"],until:"2026-12-14"}}
+  emil:  {name:"Emil",  title:"Emils Wortkasten",  short:"Emils Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",match:"Unit 2",until:"2026-12-11"}, gram:["present-simple","present-progressive","present-vs-progressive","simple-past","was-were","past-progressive","present-perfect","past-vs-perfect","going-to","will-future","if-1","plural","pronouns","possessive","reflexive","relative","comparison","adverbs","some-any","quantity","modals","have-to"]},
+  paula: {name:"Paula", title:"Paulas Wortkasten", short:"Paulas Wörter", langs:["en","fr"], turbo:{title:"Turbo Unit 2",ids:["lighthouse-1-s-219","lighthouse-1-s-220","lighthouse-1-s-221","lighthouse-1-s-222","lighthouse-1-s-223","lighthouse-1-s-224"],until:"2026-12-14"}, gram:["present-simple","present-progressive","present-vs-progressive","simple-past","was-were","going-to","plural","pronouns","possessive","comparison","some-any","modals"]}
 };
 const LANGS = {
   en: {code:"EN", name:"Englisch",    adj:"englisch",    voice:/en[-_]GB/i, voice2:/^en/i, tts:"en-GB", dir:"",    formsDir:"Grundform → Past-Formen"},
@@ -707,8 +711,10 @@ function vHome(){
   <div class="grid3 g4">
     <button class="btn tile-btn" data-act="go" data-v="practice">Gezielt üben<span>Lektion und Lernmodus selbst wählen</span></button>
     <button class="btn tile-btn" data-act="go" data-v="testsetup">Vokabeltest<span>Buchseiten wählen, Test schreiben, sofort korrigiert</span></button>
+    ${LANG==="en"&&PROF.gram?`<button class="btn tile-btn" data-act="go" data-v="grammatik">Grammatik<span>Merkkasten lesen und Formen üben</span></button>
+    <button class="btn tile-btn" data-act="go" data-v="schreiben">Texte schreiben<span>Aufgaben mit Tipps – vom Satz bis zum Brief</span></button>`:""}
     <button class="btn tile-btn" data-act="go" data-v="own">Meine Wörter<span>Eigene Vokabeln hinzufügen</span></button>
-    <button class="btn tile-btn" data-act="go" data-v="fotos">Vokabeln fotografieren<span>${ui.photos.length?`${ui.photos.length} ${ui.photos.length===1?"Foto":"Fotos"} bereit zum Senden`:"Buchseiten an deine Eltern schicken"}</span></button>
+    <button class="btn tile-btn" data-act="go-fotos">Vokabeln fotografieren<span>${ui.photos.length?`${ui.photos.length} ${ui.photos.length===1?"Foto":"Fotos"} bereit zum Senden`:"Buchseiten an deine Eltern schicken"}</span></button>
   </div>
   <section class="card">
     <h2>Lektionen</h2>
@@ -951,9 +957,10 @@ function vOwn(){
 function vFotos(){
   const ph=ui.photos, n=ph.length;
   return `<header class="top"><button class="btn ghost" data-act="go" data-v="home">← Zurück</button></header>
-  <h1>Vokabeln fotografieren</h1>
-  <p class="muted">Fotografiere die Vokabelseiten aus deinem Buch und schick sie an deine Eltern. Die neuen Wörter erscheinen danach automatisch hier in der App.</p>
-  ${ui.photoSent?`<div class="fb ok"><b class="t">Fotos verschickt</b><span>Sobald die Lektion fertig ist, siehst du sie auf der Startseite.</span></div>`:""}
+  ${ui.photoCtx?`<h1>Text fotografieren</h1>
+  <p class="muted">„${esc(ui.photoCtx.title)}“: Fotografiere deinen Text gerade von oben und schick ihn an deine Eltern. Du bekommst ein Korrekturblatt zurück.</p>`:`<h1>Vokabeln fotografieren</h1>
+  <p class="muted">Fotografiere die Vokabelseiten aus deinem Buch und schick sie an deine Eltern. Die neuen Wörter erscheinen danach automatisch hier in der App.</p>`}
+  ${ui.photoSent?`<div class="fb ok"><b class="t">Fotos verschickt</b><span>${ui.photoCtx?"Gut gemacht! Deine Korrektur kommt bald.":"Sobald die Lektion fertig ist, siehst du sie auf der Startseite."}</span></div>`:""}
   <section class="card">
     <div class="grid2">
       <label class="btn primary" for="ph-cam">Foto aufnehmen</label>
@@ -972,7 +979,8 @@ async function sendPhotos(){
   const files=ui.photos.map(x=>x.file);
   try{
     if(!navigator.canShare||!navigator.canShare({files})) throw {name:"NotSupported"};
-    await navigator.share({files,title:"Vokabelfotos"});
+    await navigator.share({files,title:ui.photoCtx?`Text: ${ui.photoCtx.title} (${PROF.name})`:"Vokabelfotos"});
+    if(ui.photoCtx){S.write=S.write||{};S.write[ui.photoCtx.id]=Object.assign({},wS(ui.photoCtx.id),{sent:Date.now()});save()}
     ui.photos.forEach(x=>{try{URL.revokeObjectURL(x.url)}catch(e){}});
     ui.photos=[]; ui.photoSent=true; ui.photoErr=false;
   }catch(e){
@@ -1011,7 +1019,7 @@ function vParent(){
 function pOverview(){
   const st=stats(), mx=Math.max(60000,...st.days.map(d=>d.ms));
   const kids=S.words.filter(w=>w.src==="kind");
-  return `${turboCard(true)}${weekCard(true)}
+  return `${turboCard(true)}${weekCard(true)}${extrasParent()}
   <div class="kpis">
     <div class="kpi"><b>${st.secure}<small style="font-size:16px;color:var(--muted)">/${st.total}</small></b><span>Wörter sicher</span></div>
     <div class="kpi"><b>${st.acc7==null?"–":st.acc7+" %"}</b><span>Trefferquote 7 Tage</span></div>
@@ -1377,6 +1385,105 @@ function printShare(){
   download(file);
 }
 
+/* ---------- Grammatik & Schreiben (nur Englisch) ---------- */
+let GX={topics:[],stages:[],ok:false};
+async function loadExtras(){
+  if(LANG!=="en"||!PROF.gram)return;
+  try{
+    const [g,w]=await Promise.all([fetch("grammatik/themen.json?t="+Date.now()).then(r=>r.json()),fetch(PID+"/schreiben.json?t="+Date.now()).then(r=>r.json())]);
+    GX.topics=g.topics.filter(t=>PROF.gram.includes(t.id)).sort((a,b)=>PROF.gram.indexOf(a.id)-PROF.gram.indexOf(b.id));
+    GX.stages=w.stages||[]; GX.ok=true; if(["home","grammatik","schreiben"].includes(ui.view))render();
+  }catch(e){}
+}
+const gTopic=id=>GX.topics.find(t=>t.id===id);
+const gP=id=>{S.gram=S.gram||{};return S.gram[id]||{box:0,due:0,r:0,f:0}};
+function gProgress(t){const n=t.ex.length,ok=t.ex.filter(e=>gP(e.id).box>=2).length;return {n,ok,pct:n?Math.round(100*ok/n):0,due:t.ex.filter(e=>{const p=gP(e.id);return p.box>0&&p.due<=today()}).length}}
+const gNorm=s=>String(s||"").toLowerCase().replace(/[’`´]/g,"'").replace(/…|\.\.\./g," ").replace(/[.,!?;:]/g," ").replace(/\s+/g," ").trim();
+function gCheck(e,inp){const n=gNorm(inp);if(!n)return{ok:false};const vs=e.a.map(gNorm);if(vs.includes(n))return{ok:true};
+  // Kurzformen gleichwertig
+  const ex=s=>s.replace(/\bdoesn't\b/g,"does not").replace(/\bdon't\b/g,"do not").replace(/\bdidn't\b/g,"did not").replace(/\bisn't\b/g,"is not").replace(/\baren't\b/g,"are not").replace(/\bwasn't\b/g,"was not").replace(/\bweren't\b/g,"were not").replace(/\bhaven't\b/g,"have not").replace(/\bhasn't\b/g,"has not").replace(/\bwon't\b/g,"will not").replace(/\bmustn't\b/g,"must not").replace(/\bneedn't\b/g,"need not").replace(/\bcan't\b/g,"cannot").replace(/\bi'm\b/g,"i am").replace(/\b(he|she|it|that)'s\b/g,"$1 is").replace(/\b(you|we|they)'re\b/g,"$1 are").replace(/\b(i|you|we|they)'ve\b/g,"$1 have").replace(/\b(i|you|he|she|it|we|they)'ll\b/g,"$1 will");
+  if(vs.map(ex).includes(ex(n)))return{ok:true};
+  return{ok:false,near:vs.some(v=>v.length>=4&&lev(v,n)<=1)}}
+function gBuild(t){
+  const ex=t.ex.slice(), td=today();
+  const due=shuffle(ex.filter(e=>{const p=gP(e.id);return p.box>0&&p.due<=td}));
+  const neu=ex.filter(e=>gP(e.id).box===0);
+  const rest=shuffle(ex.filter(e=>!due.includes(e)&&!neu.includes(e))).sort((a,b)=>gP(a.id).box-gP(b.id).box);
+  return due.concat(neu,rest).slice(0,8).map(e=>({e}));
+}
+function gGrade(e,ok){const p=Object.assign({},gP(e.id));if(ok){p.r++;p.box=Math.min(5,p.box+1)}else{p.f++;p.box=1}p.due=today()+(ok?INTERVAL[p.box]:0);S.gram[e.id]=p;save()}
+function vGrammar(){
+  if(!GX.ok)return `<header class="top"><button class="btn ghost" data-act="go" data-v="home">← Zurück</button></header><p class="muted">Wird geladen …</p>`;
+  return `<header class="top"><button class="btn ghost" data-act="go" data-v="home">← Zurück</button></header>
+  <h1>Grammatik</h1><p class="muted">Lies den Merkkasten und übe danach. Was du falsch machst, kommt beim nächsten Mal wieder.</p>
+  ${GX.topics.map(t=>{const g=gProgress(t),open=ui.gOpen===t.id;return `<section class="card">
+    <div class="row" style="justify-content:space-between;align-items:center"><b>${esc(t.title)}</b><span class="small muted tnum">${g.ok}/${g.n} sicher${g.due?` · ${g.due} fällig`:""}</span></div>
+    <div class="tbar" style="grid-template-columns:1fr"><div class="fbar gbar"><i style="width:${g.pct}%"></i></div></div>
+    ${open?`<div class="merk">${esc(t.info).replace(/\n/g,"<br>")}</div>`:""}
+    <div class="row"><button class="btn ghost" data-act="g-info" data-id="${t.id}">${open?"Merkkasten zu":"Merkkasten"}</button><button class="btn primary" data-act="g-start" data-id="${t.id}">Üben</button></div></section>`}).join("")}`;
+}
+function vGramRun(){
+  const r=ui.g; if(!r)return vGrammar();
+  if(r.i>=r.items.length){const n=r.items.filter(x=>!x.retry).length;return `<header class="top"><div class="brand"><i>EN</i>${esc(r.t.title)}</div></header>
+    <section class="card hero"><div class="big tnum">${r.ok} von ${n} richtig</div><p class="muted">${r.ok===n?"Super, alles richtig!":"Die Fehler kommen beim nächsten Üben wieder."}</p>
+    <div class="row"><button class="btn primary" data-act="g-start" data-id="${r.t.id}">Noch einmal</button><button class="btn ghost" data-act="go" data-v="grammatik">Fertig</button></div></section>`}
+  const it=r.items[r.i],e=it.e,done=r.state==="done";
+  const head=e.k==="g"?"Setze die richtige Form ein.":e.k==="t"?esc(e.task):"Finde den Fehler und schreib den Satz richtig.";
+  const two=e.k==="g"&&(e.q.match(/___/g)||[]).length>1;
+  return `<header class="top"><div class="brand"><i>EN</i>${esc(r.t.title)}</div><button class="btn ghost" data-act="g-quit">Beenden</button></header>
+  <div class="small muted tnum">${Math.min(r.i+1,r.items.length)} / ${r.items.length}</div>
+  <section class="card"><p class="muted">${head}</p>
+    <div class="sent" style="font-size:22px;margin:8px 0 14px">${esc(e.q)}</div>
+    ${two?`<p class="small muted">Schreib beide Lücken hintereinander, z. B. „does play“.</p>`:""}
+    <form data-form="gans" class="stack"><input id="gans" class="ans" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" ${done?"disabled":""} value="${esc(it.given||"")}">
+    ${done?"":`<button class="btn primary wide" type="submit">Prüfen</button>`}</form>
+    ${done?`<div class="fb ${it.ok?"ok":"bad"}"><b class="t">${it.ok?"Richtig!":it.near?"Fast – achte auf die Schreibweise.":"Leider falsch."}</b>${it.ok&&e.a.length<2?"":`<span>Richtig: <b>${esc(e.a.join(" / "))}</b></span>`}</div>
+    <button class="btn primary wide" id="gnext" data-act="g-next">Weiter</button>`:""}
+    <details class="small" style="margin-top:10px"><summary class="muted">Merkkasten</summary><div class="merk">${esc(r.t.info).replace(/\n/g,"<br>")}</div></details>
+  </section>`;
+}
+function gSubmit(){const r=ui.g,it=r.items[r.i];const v=document.getElementById("gans").value;if(!v.trim())return;
+  const c=gCheck(it.e,v);it.given=v;it.ok=c.ok;it.near=c.near;r.state="done";
+  if(!it.retry){gGrade(it.e,c.ok);if(c.ok)r.ok++}
+  if(!c.ok&&!it.retry)r.items.push({e:it.e,retry:true});
+  if(c.ok)farmAdd(true);
+  render();setTimeout(()=>{const b=document.getElementById("gnext");if(b)b.focus()},50)}
+/* Schreiben */
+const wS=id=>{S.write=S.write||{};return S.write[id]||{}};
+const stageOpen=st=>st.n===1||(GX.stages.find(x=>x.n===st.n-1)||{tasks:[]}).tasks.some(t=>wS(t.id).sent);
+function vWriting(){
+  if(!GX.ok)return `<header class="top"><button class="btn ghost" data-act="go" data-v="home">← Zurück</button></header><p class="muted">Wird geladen …</p>`;
+  return `<header class="top"><button class="btn ghost" data-act="go" data-v="home">← Zurück</button></header>
+  <h1>Texte schreiben</h1><p class="muted">Schreib deinen Text auf Papier. Fotografiere ihn und schick ihn an deine Eltern – du bekommst ein Korrekturblatt zurück. Wenn du einen Text einer Stufe abgegeben hast, geht die nächste Stufe auf.</p>
+  ${GX.stages.map(st=>{const open=stageOpen(st);return `<section class="card ${open?"":"locked"}"><div class="eyebrow">Stufe ${st.n}</div><b>${esc(st.title)}</b>
+    <div class="stack" style="margin-top:8px">${st.tasks.map(t=>{const w=wS(t.id);return `<button class="btn ${open?"":"ghost"} wide rowbtn" data-act="w-open" data-id="${t.id}" ${open?"":"disabled"}><span>${esc(t.title)} <span class="small muted">· ${esc(t.size)}</span></span><b>${w.sent?"✓ abgegeben":open?"→":"🔒"}</b></button>`}).join("")}</div></section>`}).join("")}`;
+}
+function vWriteTask(){
+  const t=GX.stages.flatMap(s=>s.tasks).find(x=>x.id===ui.wTask); if(!t)return vWriting();
+  const w=wS(t.id), checks=w.checks||[];
+  const CL=[`Ich habe ${t.size} geschrieben.`,`Ich habe alle Pflichtwörter benutzt.`,...(t.gram||[]).map(g=>{const tp=gTopic(g);return tp?`Ich habe auf „${tp.title}“ geachtet.`:null}).filter(Boolean),"Jeder Satz beginnt groß und endet mit einem Punkt.","Ich habe meinen Text noch einmal langsam gelesen."];
+  return `<header class="top"><button class="btn ghost" data-act="go" data-v="schreiben">← Aufgaben</button></header>
+  <h1>${esc(t.title)}</h1>
+  <section class="card"><h3>Aufgabe</h3><p>${esc(t.task)}</p><p><b>Umfang:</b> ${esc(t.size)}</p>
+    <p><b>Pflichtwörter:</b> ${t.must.map(x=>`<span class="chip">${esc(x)}</span>`).join(" ")}</p>
+    ${(t.gram||[]).length?`<p><b>Grammatik:</b> ${t.gram.map(g=>{const tp=gTopic(g);return tp?`<button class="btn ghost" data-act="g-start" data-id="${g}">${esc(tp.title)} üben</button>`:""}).join(" ")}</p>`:""}
+  </section>
+  <section class="card"><h3>Tipps</h3><ul>${t.tips.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <h3>Satzanfänge</h3><ul>${t.starts.map(x=>`<li><i>${esc(x)}</i></li>`).join("")}</ul>
+    <details><summary><b>Beispieltext ansehen</b> <span class="small muted">(erst selbst versuchen!)</span></summary><p class="merk" style="font-style:italic">${esc(t.example)}</p></details></section>
+  <section class="card"><h3>Vor dem Abgeben prüfen</h3>${CL.map((c,i)=>`<label class="chk"><input type="checkbox" data-wcheck="${i}" ${checks.includes(i)?"checked":""}> <span>${esc(c)}</span></label>`).join("")}</section>
+  <button class="btn primary wide" data-act="w-photo" data-id="${t.id}" ${checks.length>=CL.length?"":"disabled"}>${checks.length>=CL.length?"Text fotografieren und schicken":"Erst alles abhaken"}</button>
+  ${w.sent?`<p class="small muted">Abgegeben am ${new Date(w.sent).toLocaleDateString("de-DE")}.</p>`:`<button class="btn ghost wide" data-act="w-done" data-id="${t.id}">Schon abgegeben (z. B. auf Papier)</button>`}`;
+}
+function extrasParent(){
+  if(!GX.ok||LANG!=="en")return "";
+  const sent=GX.stages.flatMap(s=>s.tasks).filter(t=>wS(t.id).sent);
+  const gt=GX.topics.map(t=>({t,g:gProgress(t)})).filter(x=>x.g.ok||x.g.due||Object.keys(S.gram||{}).some(k=>k.startsWith(x.t.id+"-")));
+  return `<section class="card"><h3>Schreiben und Grammatik</h3>
+    <p class="small"><b>Abgegebene Texte:</b> ${sent.length?sent.map(t=>`${esc(t.title)} (${new Date(wS(t.id).sent).toLocaleDateString("de-DE")})`).join(", "):"noch keine"}</p>
+    <p class="small"><b>Grammatik geübt:</b> ${gt.length?gt.map(x=>`${esc(x.t.title)} ${x.g.ok}/${x.g.n}`).join(" · "):"noch nichts"}</p></section>`;
+}
+
 /* ---------- toast & render ---------- */
 let toastT;
 function toast(t){ui.toast=t;clearTimeout(toastT);toastT=setTimeout(()=>{ui.toast=null;render()},2200);render()}
@@ -1390,6 +1497,10 @@ function render(){
   else if(ui.view==="test")h=ui.test?vTest():vTestSetup();
   else if(ui.view==="testresult")h=vTestResult();
   else if(ui.view==="print")h=vPrint();
+  else if(ui.view==="grammatik")h=vGrammar();
+  else if(ui.view==="grammar-run")h=vGramRun();
+  else if(ui.view==="schreiben")h=vWriting();
+  else if(ui.view==="schreibtask")h=vWriteTask();
   else if(ui.view==="own")h=vOwn();
   else if(ui.view==="fotos")h=vFotos();
   else if(ui.view==="lock")h=vLock();
@@ -1519,7 +1630,15 @@ document.addEventListener("click",e=>{
       toast(n?`${n} Vokabeln übernommen`:"Nichts übernommen"); break;
     }
     case "news-ok": ui.news=[]; render(); break;
+    case "go-fotos": ui.photoCtx=null; ui.photoSent=false; go("fotos"); break;
     case "ph-send": ui.photoErr=false; sendPhotos(); break;
+    case "g-info": ui.gOpen=ui.gOpen===b.dataset.id?null:b.dataset.id; render(); break;
+    case "g-start": {const t=gTopic(b.dataset.id);if(!t)break;ui.g={t,items:gBuild(t),i:0,ok:0,state:"ask"};go("grammar-run");setTimeout(()=>{const x=document.getElementById("gans");if(x)x.focus()},80);break}
+    case "g-next": ui.g.i++; ui.g.state="ask"; render(); setTimeout(()=>{const x=document.getElementById("gans");if(x)x.focus()},50); break;
+    case "g-quit": ui.g=null; go("grammatik"); break;
+    case "w-open": ui.wTask=b.dataset.id; go("schreibtask"); break;
+    case "w-done": {const w=Object.assign({},wS(b.dataset.id),{sent:Date.now()});S.write[b.dataset.id]=w;save();toast("Als abgegeben markiert");render();break}
+    case "w-photo": {const t=GX.stages.flatMap(s=>s.tasks).find(x=>x.id===b.dataset.id);ui.photoCtx=t?{id:t.id,title:t.title}:null;ui.photoSent=false;go("fotos");break}
     case "ph-del": { const x=ui.photos.splice(+b.dataset.i,1)[0]; if(x)try{URL.revokeObjectURL(x.url)}catch(err){} render(); break; }
     case "del-lesson": {
       const id=b.dataset.id;
@@ -1575,6 +1694,7 @@ function download(file){const a=document.createElement("a");a.href=URL.createObj
 function parseBackup(txt){txt=String(txt||"").trim();let o;try{o=JSON.parse(txt)}catch(e){o=JSON.parse(decodeURIComponent(escape(atob(txt))))}if(!o||!Array.isArray(o.words))throw 0;o.log=o.log||[];return o}
 function applyBackup(o,msg){if((o.lang||"en")!==LANG){toast(`Diese Sicherung ist für ${LANGS[o.lang]?LANGS[o.lang].name:"eine andere Sprache"}. Erst oben links die Sprache wechseln.`);ui.pending=null;render();return}S=fix(o);save();ui.pending=null;ui.confirm=null;lastSync=0;syncLessons();toast(msg)}
 document.addEventListener("change",e=>{
+  if(e.target.dataset.wcheck!==undefined){const w=Object.assign({},wS(ui.wTask));const i=+e.target.dataset.wcheck;let c=(w.checks||[]).filter(x=>x!==i);if(e.target.checked)c.push(i);w.checks=c;S.write[ui.wTask]=w;save();render();return}
   if(e.target.dataset.tsel){const id=e.target.dataset.tsel;let sel=ui.testSel||[];sel=e.target.checked?sel.concat(id):sel.filter(x=>x!==id);ui.testSel=S.lessons.map(l=>l.id).filter(x=>sel.includes(x));render();return}
   if(e.target.dataset.tans!==undefined&&ui.test){ui.test.ans[e.target.dataset.tans]=e.target.value}
 });
@@ -1608,6 +1728,7 @@ document.addEventListener("input",e=>{
 document.addEventListener("submit",e=>{
   e.preventDefault();
   const f=e.target.dataset.form;
+  if(f==="gans"){gSubmit();return}
   if(f==="ans") check();
   if(f==="own"){
     const v=id=>document.getElementById(id).value.trim();
@@ -1637,6 +1758,7 @@ function pinDigit(d){
 render();
 try{const t=sessionStorage.getItem("wk.langtoast");if(t){sessionStorage.removeItem("wk.langtoast");toast(t)}}catch(e){}
 syncLessons();
+loadExtras();
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)syncLessons()});
 })();
 </script>

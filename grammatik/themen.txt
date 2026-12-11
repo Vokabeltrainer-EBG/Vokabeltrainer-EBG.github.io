@@ -1,0 +1,199 @@
+# Format: "## id | Titel | Merkkasten (Zeilen mit \n)"
+# g | Satz mit ___ (Hinweis) | Lösung/Alternative
+# t | Arbeitsauftrag | Ausgangssatz | Lösung/Alternative
+# f | Satz mit Fehler | richtiger Satz/Alternative
+
+## present-simple | Simple Present | Für Gewohnheiten und Dinge, die immer so sind (every day, always, often, never).\nhe/she/it → -s: She plays. He goes. It watches.\nVerneinung: don't / doesn't + Grundform: He doesn't play.\nFrage: Do / Does …? – Does she like pizza?
+g | My sister ___ (play) football every Saturday. | plays
+g | We ___ (go) to school by bus. | go
+g | Tom ___ (watch) TV every evening. | watches
+g | He ___ (not like) spinach. | doesn't like/does not like
+g | ___ your brother ___ (play) the guitar? | Does … play
+g | My dad ___ (fly) to London twice a year. | flies
+t | Verneine den Satz. | I like cats. | I don't like cats./I do not like cats.
+t | Verneine den Satz. | She speaks French. | She doesn't speak French./She does not speak French.
+t | Mach eine Frage daraus. | They live in Hameln. | Do they live in Hameln?
+f | He go to school every day. | He goes to school every day.
+f | Does she likes chocolate? | Does she like chocolate?
+
+## present-progressive | Present Progressive | Für Dinge, die gerade jetzt passieren (now, at the moment, Look!, Listen!).\nam / is / are + Verb mit -ing: I am reading. She is running.\nAchtung: swim → swimming, make → making.\nVerneinung: I'm not reading. Frage: Are you reading?
+g | Look! The dog ___ (run) after the cat. | is running/'s running
+g | I ___ (read) a book at the moment. | am reading/'m reading
+g | Listen! The birds ___ (sing). | are singing/'re singing
+g | Be quiet, the baby ___ (sleep). | is sleeping/'s sleeping
+g | Tom ___ (swim) in the lake right now. | is swimming/'s swimming
+t | Verneine den Satz. | We are watching TV. | We are not watching TV./We aren't watching TV./We're not watching TV.
+t | Mach eine Frage daraus. | She is making a cake. | Is she making a cake?
+f | Look, it rain! | Look, it's raining!/Look, it is raining!
+f | I am play football now. | I am playing football now./I'm playing football now.
+
+## present-vs-progressive | Simple Present oder Present Progressive? | Simple Present: immer, oft, jeden Tag (always, usually, every day).\nPresent Progressive: genau jetzt (now, at the moment, Look!).
+g | I usually ___ (walk) to school, but today I ___ (take) the bus. | walk … am taking/walk … 'm taking
+g | Look! Mum ___ (dance) in the kitchen. | is dancing/'s dancing
+g | My brother ___ (play) the drums every evening. | plays
+g | Shh! I ___ (do) my homework. | am doing/'m doing
+g | We never ___ (eat) meat. | eat
+f | She is going to school every day. | She goes to school every day.
+f | Look! He plays with the ball. | Look! He is playing with the ball./Look! He's playing with the ball.
+
+## simple-past | Simple Past | Für Dinge, die in der Vergangenheit passiert und abgeschlossen sind (yesterday, last week, two days ago, in 2020).\nRegelmäßig: -ed: play → played, stop → stopped, study → studied.\nUnregelmäßig lernen: go → went, see → saw, have → had, buy → bought.\nVerneinung: didn't + Grundform. Frage: Did …? + Grundform.
+g | Yesterday we ___ (go) to the cinema. | went
+g | Last weekend I ___ (visit) my grandma. | visited
+g | She ___ (buy) a new bike two days ago. | bought
+g | We ___ (see) a dolphin on our holiday. | saw
+g | The film ___ (stop) at nine o'clock. | stopped
+g | He ___ (study) for the test all evening. | studied
+g | I ___ (not have) breakfast this morning. | didn't have/did not have
+t | Verneine den Satz. | They played football yesterday. | They didn't play football yesterday./They did not play football yesterday.
+t | Mach eine Frage daraus. | You met Sam at the station. | Did you meet Sam at the station?
+f | Yesterday I goed to the park. | Yesterday I went to the park.
+f | Did you saw the match? | Did you see the match?
+f | She didn't wanted to come. | She didn't want to come.
+
+## was-were | was / were | Simple Past von be: I / he / she / it → was. you / we / they → were.\nVerneinung: wasn't / weren't. Frage: Was he …? Were you …?
+g | I ___ at home yesterday. | was
+g | They ___ very tired after the trip. | were
+g | ___ you at the party on Saturday? | Were
+g | My brother ___ (not) at school last week. | wasn't/was not
+g | It ___ a great day. | was
+f | We was in London last year. | We were in London last year.
+f | He were very happy. | He was very happy.
+
+## going-to | going to-Future | Für Pläne und Absichten: am / is / are + going to + Grundform.\nI'm going to visit my aunt. Are you going to play?\nAuch, wenn man sieht, dass gleich etwas passiert: Look at the clouds! It's going to rain.
+g | Next summer we ___ (visit) Scotland. | are going to visit/'re going to visit
+g | I ___ (buy) a present for my mum. | am going to buy/'m going to buy
+g | Look at the sky! It ___ (rain). | is going to rain/'s going to rain
+g | She ___ (not play) in the match. | isn't going to play/is not going to play/'s not going to play
+t | Mach eine Frage daraus. | You are going to watch the film. | Are you going to watch the film?
+f | Tomorrow I going to play tennis. | Tomorrow I'm going to play tennis./Tomorrow I am going to play tennis.
+
+## plural | Plural der Nomen | Meist -s: a book → books.\n-es nach s, sh, ch, x: bus → buses, watch → watches.\nKonsonant + y → -ies: baby → babies. Aber: boy → boys.\nUnregelmäßig: man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice.
+g | two ___ (box) | boxes
+g | three ___ (baby) | babies
+g | five ___ (child) | children
+g | many ___ (bus) | buses
+g | two ___ (foot) | feet
+g | some ___ (boy) | boys
+g | lots of ___ (woman) | women
+g | ten ___ (tooth) | teeth
+
+## pronouns | Personalpronomen und Objektformen | Subjekt: I, you, he, she, it, we, they.\nObjekt: me, you, him, her, it, us, them – nach Verben und Präpositionen: Can you help me? I like them.
+g | This is my friend Lisa. I like ___ very much. | her
+g | Where are Tom and Sam? I can't see ___. | them
+g | Can you help ___? We don't understand the task. | us
+g | My brother is mean. I don't play with ___. | him
+g | That's my pen! Give it to ___! | me
+f | Me like football. | I like football.
+f | Can you call I tomorrow? | Can you call me tomorrow?
+
+## possessive | Possessivbegleiter und s-Genitiv | my, your, his, her, its, our, their: This is my bag.\ns-Genitiv für Personen: Tom's bike, my sister's room, the girls' room (Plural mit -s: nur Apostroph).
+g | Paul and Anna love ___ dog. | their
+g | I can't find ___ pencil. | my
+g | Lisa has a cat. ___ cat is black. | Her
+g | This is the bike of my brother. → This is my ___ bike. | brother's
+g | The room of the girls → the ___ room | girls'
+f | This is Toms bike. | This is Tom's bike.
+f | We love ours new house. | We love our new house.
+
+## comparison | Steigerung der Adjektive | Kurze Adjektive: -er / -est: tall – taller – the tallest. big – bigger – the biggest. happy – happier – the happiest.\nLange Adjektive: more / the most: interesting – more interesting – the most interesting.\nUnregelmäßig: good – better – the best. bad – worse – the worst.\nVergleich: than (als), as … as (so … wie).
+g | My brother is ___ (tall) than me. | taller
+g | This is the ___ (big) cake in the shop. | biggest
+g | English is ___ (interesting) than maths. | more interesting
+g | She is the ___ (good) player in our team. | best
+g | Today is ___ (bad) than yesterday. | worse
+g | My bag is as ___ (heavy) as yours. | heavy
+f | My dog is more big than your dog. | My dog is bigger than your dog.
+f | This is the most easy test. | This is the easiest test.
+
+## some-any | some / any | some: in bejahten Sätzen (und Angeboten): I have some apples.\nany: in Fragen und verneinten Sätzen: Do you have any pets? I don't have any money.
+g | We need ___ milk. | some
+g | Have you got ___ brothers or sisters? | any
+g | There aren't ___ chairs in the room. | any
+g | I'd like ___ water, please. | some
+g | Would you like ___ cake? | some
+f | I don't have some time. | I don't have any time.
+
+## modals | can, must, mustn't, needn't | can = kann/darf. must = muss. mustn't = darf nicht! needn't = muss nicht.\nDanach immer die Grundform: She can swim. You mustn't run.
+g | You ___ (darfst nicht) use your phone in the test. | mustn't/must not
+g | I ___ (kann) play the piano. | can
+g | It's late, I ___ (muss) go home now. | must
+g | You ___ (musst nicht) help me, I can do it alone. | needn't/need not/don't have to
+f | She can swims very fast. | She can swim very fast.
+f | He musts do his homework. | He must do his homework.
+
+## present-perfect | Present Perfect | have / has + 3. Form (Past Participle): I have seen. She has finished.\nFür Erfahrungen und Ergebnisse, wenn der Zeitpunkt nicht wichtig ist: ever, never, already, just, yet, since, for.\nVerneinung: haven't / hasn't. Frage: Have you ever …?
+g | I ___ (never / be) to London. | have never been/'ve never been
+g | She ___ (just / finish) her homework. | has just finished/'s just finished
+g | ___ you ever ___ (see) a whale? | Have … seen
+g | We ___ (not / eat) yet. | haven't eaten/have not eaten
+g | They ___ (live) here since 2020. | have lived/'ve lived
+g | He ___ (already / buy) the tickets. | has already bought/'s already bought
+f | I have saw this film. | I have seen this film./I've seen this film.
+f | She have finished. | She has finished./She's finished.
+
+## past-vs-perfect | Simple Past oder Present Perfect? | Simple Past: Zeitpunkt in der Vergangenheit ist genannt (yesterday, last week, in 2019, ago).\nPresent Perfect: kein Zeitpunkt / bis jetzt (ever, never, already, yet, just, since, for).
+g | I ___ (see) that film last week. | saw
+g | I ___ (never / see) that film. | have never seen/'ve never seen
+g | We ___ (go) to Spain in 2022. | went
+g | ___ you ___ (finish) your homework yet? | Have … finished
+g | She ___ (lose) her key two days ago. | lost
+f | I have been in Paris last year. | I was in Paris last year.
+f | Did you ever eat sushi? | Have you ever eaten sushi?
+
+## will-future | will-Future | will + Grundform für Vorhersagen, spontane Entscheidungen und Versprechen: It will be sunny tomorrow. I'll help you!\nVerneinung: won't = will not.
+g | I think it ___ (snow) tomorrow. | will snow/'ll snow
+g | Don't worry, I ___ (help) you. | will help/'ll help
+g | She ___ (not / come) to the party. | won't come/will not come
+g | Maybe we ___ (win) the match. | will win/'ll win
+f | I will to call you later. | I will call you later./I'll call you later.
+
+## past-progressive | Past Progressive | was / were + Verb mit -ing: Was in einem Moment der Vergangenheit gerade im Gang war.\nOft mit when: I was reading when the phone rang.
+g | At eight o'clock I ___ (watch) TV. | was watching
+g | They ___ (play) football when it started to rain. | were playing
+g | What ___ you ___ (do) at 6 pm yesterday? | were … doing
+g | I ___ (read) when the lights went out. | was reading
+f | We was walking home when we saw him. | We were walking home when we saw him.
+
+## adverbs | Adverbien der Art und Weise | Adverbien sagen, WIE jemand etwas tut: quick → quickly, careful → carefully, happy → happily.\nUnregelmäßig: good → well, fast → fast, hard → hard.
+g | She sings very ___ (good). | well
+g | Please drive ___ (careful). | carefully
+g | He ran ___ (quick) to the bus. | quickly
+g | The children played ___ (happy). | happily
+g | We worked ___ (hard). | hard
+f | He speaks English very good. | He speaks English very well.
+
+## reflexive | Reflexivpronomen | myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.\nI hurt myself. Enjoy yourselves!
+g | I cut ___ with a knife. | myself
+g | She looked at ___ in the mirror. | herself
+g | We made the cake ___. | ourselves
+g | The children can look after ___. | themselves
+g | Did you hurt ___, Tom? | yourself
+f | He taught hisself the guitar. | He taught himself the guitar.
+
+## relative | Relativsätze (who, which, that) | who für Personen, which für Dinge und Tiere, that für beides.\nThe girl who lives next door is nice. The book which I read was great.
+g | The boy ___ sits next to me is funny. | who/that
+g | This is the bike ___ I got for my birthday. | which/that
+g | I have a friend ___ speaks three languages. | who/that
+g | The film ___ we saw was boring. | which/that
+f | The woman which works here is nice. | The woman who works here is nice./The woman that works here is nice.
+
+## if-1 | if-Sätze Typ 1 | If + Simple Present, … will + Grundform: If it rains, we will stay at home.\nNie will im if-Teil!
+g | If it ___ (rain), we will stay at home. | rains
+g | If you study, you ___ (pass) the test. | will pass/'ll pass
+g | If we ___ (not / hurry), we will miss the bus. | don't hurry/do not hurry
+g | She ___ (be) angry if you are late. | will be/'ll be
+f | If it will be sunny, we go swimming. | If it is sunny, we will go swimming./If it's sunny, we'll go swimming./If it is sunny, we'll go swimming.
+
+## quantity | much, many, a lot of | many + zählbare Nomen (many friends). much + nicht zählbare Nomen (much money) – meist in Fragen und Verneinungen.\na lot of / lots of geht bei beidem.
+g | How ___ brothers have you got? | many
+g | I don't have ___ time. | much
+g | How ___ money do you need? | much
+g | There are ___ people at the concert. | a lot of/lots of/many
+f | How much friends do you have? | How many friends do you have?
+
+## have-to | have to / be allowed to | have to = müssen (auch für andere Zeiten): I had to wait. She has to go.\ndon't have to = nicht müssen. be allowed to = dürfen: We aren't allowed to eat in class.
+g | Yesterday I ___ (müssen) wait for an hour. | had to
+g | She ___ (muss) get up early tomorrow. | has to
+g | We ___ (dürfen nicht) eat in class. | aren't allowed to/are not allowed to/'re not allowed to
+g | You ___ (musst nicht) come if you don't want to. | don't have to/do not have to/needn't
+f | He have to go now. | He has to go now.
